@@ -320,7 +320,7 @@ Use KDE's KDialog to add files to playlist, subtitles to playing video or open U
   A simple mpv LUA script to auto change ytdl-format for Youtube and Twitch or the domains you desire, to 480p or the quality you desire.
 
 * **[mpvSockets](https://github.com/wis/mpvSockets)**  
-  creates one IPC sockets per mpv instance, instead of one socket for the last started instance.   _Supports_: Linux, most likely MacOS too.
+  creates one IPC sockets per mpv instance, instead of one socket for the last started instance.   _Supports_: Linux, MacOS and Windows.
 
 * **[mpv_sort_script](https://github.com/TheAMM/mpv_sort_script)**  
   Sort files and directories by name, age, size or randomly, recursively or when coming across a directory.
