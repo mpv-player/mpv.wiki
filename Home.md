@@ -32,7 +32,7 @@ See [mpv.io](http://mpv.io/installation/).
 * [[Applications using mpv]]:   
   GUI frontends and other software.
 
-## Contriburing
+## Contributing
 
 * [[Stuff-to-do]]
 * https://github.com/mpv-player/mpv/blob/master/DOCS/contribute.md
