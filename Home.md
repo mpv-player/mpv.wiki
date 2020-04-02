@@ -32,6 +32,12 @@ See [mpv.io](http://mpv.io/installation/).
 * [[Applications using mpv]]:   
   GUI frontends and other software.
 
+## Contriburing
+
+* [[Stuff-to-do]]
+* https://github.com/mpv-player/mpv/blob/master/DOCS/contribute.md
+* Visit the devel IRC channel
+
 ## Miscellaneous Technical Detail Articles
 
 * [[ALSA: Surround Sound and Upmixing]]
