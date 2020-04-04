@@ -220,7 +220,7 @@ Most of these scripts are **unofficial 3rd party scripts**. Anyone can add their
 * **[gallery-dl_hook](https://github.com/jgreco/mpv-scripts/blob/master/gallery-dl_hook.lua)**  
   Load online image galleries (imgur, etc) as playlists using [gallery-dl](https://github.com/mikf/gallery-dl/).
 
-* **[gpufreq](https://gist.github.com/CounterPillow/0b764ed14c609024c9188383f7dce033)**  
+* **[gpufreq](https://github.com/CounterPillow/mpv-gpufreq)**  
   Show current and maximum GPU frequencies for GPUs using the DRM stack on Linux.
 
 * **[groupwatch_sync](https://github.com/po5/groupwatch_sync)**  
