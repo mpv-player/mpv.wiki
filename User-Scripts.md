@@ -434,6 +434,9 @@ to be dynamically disabled without having to restart unlike the previous script.
 * **[redshift_toggle](http://repo.or.cz/q3cpma-dotfiles.git/blob_plain/HEAD:/.config/mpv/scripts/redshift_toggle.lua)**  
   Toggle redshift when loading a video file and when reaching the end of said file.
 
+* **[toggle-redshift-on-play](https://gist.github.com/CreamyCookie/d036b66af4e17ea527d08e303eb96145)
+Based on the above one, this one also re-enables redshift when pausing and disables it again when unpausing.
+
 * **[reload](https://github.com/4e6/mpv-reload)**  
   When an online video is stuck during buffering or got slow CDN source, restarting often helps. This script provides automatic reloading of videos that didn't have buffering progress for some time, keeping the current time position. It also adds `Ctrl+r` keybinding to reload video manually.
 
