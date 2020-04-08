@@ -47,7 +47,7 @@ It's important to note that this is a *static* change only, meaning that it only
 xrandr.lua
 ----------
 
-[This script](https://github.com/lvml/mpv-plugin-xrandr) aims at solving a completely different problem - video/monitor refresh rate incompatibility - by actually changing the rate at which the display updates, which mpv by itself does not touch at all.
+[This script](https://gitlab.com/lvml/mpv-plugin-xrandr) aims at solving a completely different problem - video/monitor refresh rate incompatibility - by actually changing the rate at which the display updates, which mpv by itself does not touch at all.
 
 For example, if your display is usually 60 Hz but has a 24 Hz mode, and you try playing back a 24 Hz file, then xrandr.lua would set your display to its 24 Hz mode - which affects *everything* on-screen, not just mpv. It also tries common multiples, eg. for a 24 Hz video it would also try setting your display to 48 Hz or 72 Hz modes, if available.
 
