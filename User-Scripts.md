@@ -506,7 +506,7 @@ to be dynamically disabled without having to restart unlike the previous script.
 * **[speed](https://github.com/vflorelle/mpv-scripts#speed)**  
   Always show current playback speed on the OSD
 
-* **[splice](https://github.com/pvpscript/mpv-video-splice)**
+* **[splice](https://github.com/pvpscript/mpv-video-splice)**  
   A script that helps you create a video out of cuts made in the current playing video. 
 
 * **[spotify](https://github.com/olivierlemoal/mpv-spotify-script)**  
