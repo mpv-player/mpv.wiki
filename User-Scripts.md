@@ -404,6 +404,9 @@ to be dynamically disabled without having to restart unlike the previous script.
 * **[mpv-peerflix-hook](https://github.com/noctuid/mpv-peerflix-hook)**  
   Alternate version of the above gist that works with multiple running peerflix instances and only kills the correct peerflix instance when exiting.
 
+* **[webtorrent-hook](https://github.com/noctuid/mpv-webtorrent-hook)**  
+  Allows streaming torrents using webtorrent (same as mpv-peerflix-hook but using webtorrent instead). Webtorrent-cli can play in mpv, but this script allows using torrent identifiers as the file argument to mpv or pasting them into the current playlist using one of the pasting scripts listed here.
+
 * **[persist-properties](https://github.com/d87/mpv-persist-properties)**  
   Keeps volume and other properties between sessions
 
