@@ -614,6 +614,9 @@ Use voice synthesis to read subtitles out-loud (Currently uses `say` on MacOS.  
 * **[youtube-quality](https://github.com/jgreco/mpv-youtube-quality)**  
   A menu for changing youtube video quality (ytdl-format) on the fly, as though you were using the web player.
 
+* **[youtube-upnext](https://github.com/cvzi/mpv-youtube-upnext)**  
+  A menu for (auto) playing youtube's "up next"/recommended videos, that show up on the right side on the website.
+
 * **[ytdl prefetch resolver](https://gist.github.com/bitingsock/f9a87ea158035d4a36899b559d611228)**  
   Resolves the next url in the playlist using ytdl before the current file reaches the end. Using --prefetch-playlist along side this it allows i.e. youtube data to begin loading into cache ahead of time.
 
