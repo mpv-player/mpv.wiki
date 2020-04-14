@@ -277,6 +277,9 @@ Use KDE's KDialog to add files to playlist, subtitles to playing video or open U
 * **[mpv-acestream](https://github.com/Digitalone1/mpv-acestream)**  
   Add AceStream protocol handler to mpv. Let the user open streams by dropping Acestream links into mpv GUI or by passing them as command line argument.
 
+* **[mpv-bluetooth-av-delay](https://github.com/fatihkaan22/mpv-bluetooth-av-delay)**  
+  Adds desired A-V delay automatically, if default audio sink is a bluetooth device.
+
 * **[mpv-bookmarker](https://github.com/nimatrueway/mpv-bookmark-lua-script)**  
   Bookmark your favorite time on media files
 
