@@ -124,6 +124,9 @@ Most of these scripts are **unofficial 3rd party scripts**. Anyone can add their
 * **[convert_script](https://gist.github.com/Zehkul/25ea7ae77b30af959be0)**  
   Script to quickly convert and crop videos from within mpv, with a GUI.
 
+* **[coverart](https://github.com/po5/mpv-scripts/blob/master/coverart.lua)**  
+  Automatically load external music cover art
+
 * **[copy-permalink](https://gist.github.com/olejorgenb/a5194d9bc183dbe0bfb02aac18fe37f9)**  
   Copy `mpv --time=<current-position> <path-playing>` to clipboard. Useful for sharing when playing URLs.
 
@@ -306,6 +309,9 @@ Use KDE's KDialog to add files to playlist, subtitles to playing video or open U
 
 * **[mpv-i3-floating-centered](https://github.com/mdnghtman/mpv-i3-floating-centered)**  
   Show mpv window in the center of the display when it is in floating mode (i3wm)
+
+* **[mpv_manager](https://github.com/po5/mpv_manager)**  
+  User script and shader manager for mpv
 
 * **[mpv-manga-reader](https://github.com/Dudemanguy911/mpv-manga-reader/tree/master)**  
   Script for using mpv as a manga reader.
