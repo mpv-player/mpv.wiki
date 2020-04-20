@@ -443,7 +443,7 @@ to be dynamically disabled without having to restart unlike the previous script.
 * **[radio-title](https://github.com/olivierlemoal/mpv-radio-title-script/)**  
   Automatically fetch current playing title from webradio website when not provided by stream.
 
-* **[recent](https://github.com/nightedt/mpv-scripts)**  
+* **[recent](https://github.com/hacel/mpv-scripts)**  
   Recently played menu using a history log file in `config` directory, display using a hotkey or automatically when idle.
 
 * **[redshift_toggle](http://repo.or.cz/q3cpma-dotfiles.git/blob_plain/HEAD:/.config/mpv/scripts/redshift_toggle.lua)**  
