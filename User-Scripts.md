@@ -635,6 +635,9 @@ Use voice synthesis to read subtitles out-loud (Currently uses `say` on MacOS.  
 * **[zones](https://github.com/wiiaboo/mpv-scripts/blob/master/zones.lua)**  
   Handles commands depending on where the mouse pointer is at, mostly for mouse wheel handling.
 
+* **[abs-screenshot](https://github.com/Thann/mpv-abs-screenshot/blob/master/abs-screenshot.lua)**  
+  Uses Exiftool to get the "Date/Time Original" and saves a screenshot with the name being the actual time the video was taken.
+
 * **[~~addfile~~](https://github.com/devnikor/mpv-conf/blob/master/scripts/addfile.lua)**  
   ~~(OS X) Add subtitle or audio track to playing video file~~
 
