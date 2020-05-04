@@ -43,7 +43,7 @@ This is not a list of recommendations, just something to give 3rd party projects
   A movie player based on mpv.
 
 * [mpv.net](https://mpv-net.github.io/mpv.net-web-site/):  
-  Windows player similar to the original, with context menu, settings dialog, key map editor and support for C# and Python extensions.
+  Windows player similar to the original mpv player plus modern GUI.
 
 * [OvoPlayer](http://ovoplayer.altervista.org):  
   Multi-platform audio player & manager using libmpv & other backends.
