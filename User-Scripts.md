@@ -392,6 +392,9 @@ to be dynamically disabled without having to restart unlike the previous script.
 * **[open-imdb-page](https://github.com/ctlaltdefeat/mpv-open-imdb-page)**  
   Opens the IMDb page that corresponds to the currently playing media file.
 
+* **[open-kinopoisk-page](https://github.com/WANDEX/mpv-open-kinopoisk-page)**  
+  Opens the kinopoisk page that corresponds to the currently playing media file.
+
 * **[open-file-dialog](https://github.com/rossy/mpv-open-file-dialog)**  
   (Windows) Launches a regular Windows file open dialog for loading videos.
 
