@@ -103,6 +103,9 @@ This is not a list of recommendations, just something to give 3rd party projects
 * [webm.py](https://github.com/Kagami/webm.py):  
   Converter which uses mpv for interactive cutting and cropping of videos being transcoded to WebM.
 
+* [Vidify](https://vidify.org/):
+  Cross-platform tool to reproduce music videos in real-time for the songs playing on any device. Mpv can be chosen as the embedded video player, and it's the default for pre-compiled binaries.
+
 ## See also
 
 * [List of packages requiring mpv](https://aur.archlinux.org/packages/mpv-full/) in AUR
