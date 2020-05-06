@@ -104,9 +104,7 @@ While Nvidia used to be recommended in the past (at least by the author), it kee
 
 === Mobile ===
 
-Why would you buy a device that was designed to spy on you for the purpose of making megacorps even richer? That's kind of stupid, you know.
-
-Anyway, all mobile GPUs are bad, both in the hardware implementation, drivers, and the fact that mobile devices are not very powerful, unless you're fine with them draining your battery in minutes.
+All mobile GPUs are bad, both in the hardware implementation, drivers, and the fact that mobile devices are not very powerful, unless you're fine with them draining your battery in minutes.
 
 === ARM/Linux ===
 
