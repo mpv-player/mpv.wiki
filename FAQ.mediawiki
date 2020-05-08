@@ -4,18 +4,6 @@ No. But there is the OSC (on-screen-controller), which lets you control playback
 
 There are some [https://github.com/mpv-player/mpv/wiki/Applications-using-mpv#gui-frontends 3rd party GUI frontends listed here].
 
-== How can I make mpv the default application to open movie files on MacOS (OSX)? ==
-
-<ul>
-<li><p>Install mpv as an app with Homebrew:</p>
-<source lang="bash">$ brew cask install mpv</source>
-<li><p>If you need alias in Applications/Launchpad, open Finder window at /usr/local/Caskroom/mpv/your_mpv_version/. In there the mpv.app bundle was generated. While holding Cmd+Alt drag this .app onto Applications folder.</p>
-<li><p>Use [https://github.com/moretension/duti <code>duti</code>] to associate files with application:</p>
-<source lang="bash">$ brew install duti
-$ duti -s io.mpv avi all
-$ duti -s io.mpv mkv all
-$ duti -s io.mpv mp4 all</source></li></ul>
-
 == Tearing ==
 
 [https://en.wikipedia.org/wiki/Screen_tearing Tearing] is a very annoying artifact that makes it look like the video has a horizontal line across the video. The video isn’t properly joining on that line. The line can be fixed or moving. Sometimes it’s not a line, but a bunch of blocks. It can be unnoticeable if there is no movement, but very apparent if the camera moves e.g. at low speed.
@@ -279,6 +267,18 @@ Run mpv in [http://mpv.io/manual/master/#options-input-test input test mode]:
 Generally FFmpeg, simply because it has more features. Don't expect subtitles to work on Libav. Libav support may be broken at times, because they did not yet add certain FFmpeg API changes which mpv relies on.
 
 Do not confuse Libav with e.g. libavcodec. libavcodec is a library that is provided by both the FFmpeg and Libav projects. Their APIs are almost the same, with subtle differences.
+
+== How can I make mpv the default application for opening movie files on macOS (OSX)? ==
+
+<ul>
+<li><p>Install mpv as an app with Homebrew:</p>
+<source lang="bash">$ brew cask install mpv</source>
+<li><p>If you need an alias in Applications/Launchpad, open a Finder window at /usr/local/Caskroom/mpv/your_mpv_version/. In there the mpv.app bundle has been generated. While holding Cmd+Alt, drag this .app into the Applications folder.</p>
+<li><p>Use [https://github.com/moretension/duti <code>duti</code>] to associate files with the application:</p>
+<source lang="bash">$ brew install duti
+$ duti -s io.mpv avi all
+$ duti -s io.mpv mkv all
+$ duti -s io.mpv mp4 all</source></li></ul>
 
 == I want the old PulseAudio volume control back on Linux ==
 
