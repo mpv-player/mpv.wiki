@@ -71,7 +71,8 @@ This is not a list of recommendations, just something to give 3rd party projects
 * [ff2mpv](https://github.com/woodruffw/ff2mpv):  
   A Firefox 52+ plugin for playing links in mpv.
 
-* [Karaoke Mugen](https://karaokes.moe): Karaoke management app aimed at parties and events using mpv for playback (video + .ass files)
+* [Karaoke Mugen](https://karaokes.moe): 
+  Karaoke management app aimed at parties and events using mpv for playback (video + .ass files)
 
 * [mpvQC](https://github.com/mpvqc/mpvQC):  
   libmpv based application for quality control of videos
