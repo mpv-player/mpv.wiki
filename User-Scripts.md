@@ -680,8 +680,8 @@ If you want to write your own Lua scripts, have a look at the [documentation of 
 * **[Nonlinear stretch](https://gist.github.com/benzrf/c9909aee70e3656895820f20ac395956)**  
   Non-linear stretch scaling. use with `--no-keepaspect`.
 
-* **[lensfix](https://gist.github.com/bjin/33ffbc0fbdbc00aefa21b2e44bbd27cd#file-lensfix-hook)**
-  Fix radial distortion commonly found in wide angle action cameras
+* **[lensfix](https://gist.github.com/bjin/33ffbc0fbdbc00aefa21b2e44bbd27cd#file-lensfix-hook)**  
+  Fix radial distortion commonly found in wide angle action cameras.
   
 ## VapourSynth Scripts
 
