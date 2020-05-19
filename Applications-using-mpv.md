@@ -83,7 +83,7 @@ This is not a list of recommendations, just something to give 3rd party projects
 * [Plaincast](https://github.com/aykevl/plaincast):  
   Plaincast emulates Chromecast and the YouTube app in it enough that you can play YouTube audio from the Android YouTube app. It is designed to run headless on the Raspberry Pi or similar devices.
 
-* [qtube](https://github.com/hdbhdb/qtube):  
+* [qtube](https://github.com/hdb/qtube):  
   A graphical interface for browsing and watching YouTube built with pyqt, youtube-dl and mpv.
 
 * [SpaceTV](https://github.com/IgnorantGuru/spacefm-plugins/wiki#wiki-ig-spacetv):  
