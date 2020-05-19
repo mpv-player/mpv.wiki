@@ -256,7 +256,7 @@ Use KDE's KDialog to add files to playlist, subtitles to playing video or open U
 * **[libass_sub_selector](https://github.com/po5/libass_sub_selector)**  
   Visually select individual subtitles a la PotPlayer.
 
-* **[live-filters](https://github.com/hdbhdb/mpv-live-filters)**  
+* **[live-filters](https://github.com/hdb/mpv-live-filters)**  
   Add, remove or toggle ffmpeg video filters during mpv playback.
 
 * **[local-language](https://github.com/422658476/MPV-EASY-Player/blob/master/portable-data/scripts/local-language.lua)**  
