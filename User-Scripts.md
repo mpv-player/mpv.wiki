@@ -331,6 +331,9 @@ Use KDE's KDialog to add files to playlist, subtitles to playing video or open U
 * **[mpv-ytdlAutoFormat](https://github.com/Samillion/mpv-ytdlautoformat)**  
   A simple mpv LUA script to auto change ytdl-format for Youtube and Twitch or the domains you desire, to 480p or the quality you desire.
 
+* **[mpv2anki](https://github.com/SenneH/mpv2anki)**
+A simple way to add notes to Anki with Audio, screenshots and/or subtitles, with few dependencies.
+
 * **[mpvSockets](https://github.com/wis/mpvSockets)**  
   creates one IPC sockets per mpv instance, instead of one socket for the last started instance.   _Supports_: Linux, MacOS and Windows.
 
