@@ -88,6 +88,9 @@ Most of these scripts are **unofficial 3rd party scripts**. Anyone can add their
 * **[autosub](https://github.com/vayan/autosub-mpv/blob/master/autosub.lua)**  
   Automatically download subtitles using **subliminal**.
 
+* **[autosubsync](https://github.com/joaquintorres/autosubsync-mpv)**  
+  Automatically sync subtitles using **ffsubsync**.
+
 * **[betterchapters](https://gist.github.com/Hakkin/4f978a5c87c31f7fe3ae) ([update](https://github.com/mpv-player/mpv/issues/4738#issuecomment-321298846))**  
   Loads the next or previous playlist entry if there are no more chapters in the seek direction.
 
