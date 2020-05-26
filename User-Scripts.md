@@ -446,6 +446,9 @@ to be dynamically disabled without having to restart unlike the previous script.
 * **[progressbar](https://github.com/torque/mpv-progressbar)**  
   A minimalistic OSC replacement. It provides a small, unintrusive progress bar that persists at the bottom of the video window.
 
+* **[quack](https://github.com/CounterPillow/mpv-quack)**
+  Temporarily lower the volume after a seek to save your ears from unpleasant sudden volume changes.
+
 * **[quick-scale](https://github.com/VideoPlayerCode/mpv-tools/)**  
   Quickly scale the video player to a target size, with full control over target scale and max scale. Helps you effortlessly resize a video to fit on your desktop, or any other video dimensions you need!
 
