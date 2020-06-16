@@ -627,7 +627,7 @@ Use voice synthesis to read subtitles out-loud (Currently uses `say` on MacOS.  
   (Linux) Choose the VO based on if the laptop is on battery or not.
 
 * **[vr-reversal](https://github.com/dfaker/VR-reversal)**  
-   3D side-by-side video as a 2D video, allows you to look around and zoom within the video, logs the head motions to a file for later rendering out to a 2D video with ffmpeg.
+   View 3D side-by-side video as a 2D video, allows you to look around and zoom within the video, logs the head motions to a file for later rendering out to a 2D video with ffmpeg.
 
 * **[webm](https://github.com/ekisu/mpv-webm)**  
   Simple WebM maker for mpv, with no external dependencies.
