@@ -661,6 +661,9 @@ If you want to write your own Lua scripts, have a look at the [documentation of 
 
 ## User Shaders
 
+* **[Anime4K](https://github.com/bloc97/Anime4K)**
+  A series of shaders designed to scale and enhance anime. Includes shaders for line sharpening, artefact removal, denoising, upscaling, and more.
+
 * **[LumaSharpenHook](https://gist.github.com/voltmtr/8b4404b4e23129b226b9e64863d3e28b)**  
   A sharpen filter similar to using Unsharp Mask in Photoshop ported from SweetFX shader pack.
 
