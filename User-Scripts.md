@@ -115,6 +115,9 @@ Most of these scripts are **unofficial 3rd party scripts**. Anyone can add their
 * **[chapterskip](https://github.com/po5/chapterskip)**  
   Automatically skip chapters based on title.
 
+* **[composition guides](https://github.com/Ares-0/mpv-composition-guides)**  
+  Overlay basic composition guides onto your video.
+
 * **[copyTime](https://github.com/Arieleg/mpv-copyTime)**  
   Get the current time of the video and copy it to the clipboard with the format HH:MM:SS.MS .
 
