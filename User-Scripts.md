@@ -641,6 +641,9 @@ Use voice synthesis to read subtitles out-loud (Currently uses `say` on MacOS.  
 * **[xrandr](https://gitlab.com/lvml/mpv-plugin-xrandr)**  
   Automatically sets the display refresh rate to the one best suitable for the video played
 
+* **[Yomichampv](https://github.com/laelnasan/yomichampv)**  
+  A simple solution for integration with Yomichan - a browser-based japanese dictionay.
+
 * **[youtube-quality](https://github.com/jgreco/mpv-youtube-quality)**  
   A menu for changing youtube video quality (ytdl-format) on the fly, as though you were using the web player.
 
