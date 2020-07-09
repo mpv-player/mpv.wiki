@@ -36,7 +36,7 @@ To list the available audio inputs on a PulseAudio system, use `pactl list sourc
 You can then use the name of your desired input with mpv's `--audio-file` option; in this example, the ffmpeg libraries mpv is built against must have been compiled with `--enable-libpulse` as the `pulse` input device won't exist otherwise:
 
 ```
-mpv av://v4l2:/dev/video0 --profile=low-latency --audio-file av://pulse:name-of-your-device
+mpv av://v4l2:/dev/video0 --profile=low-latency --audio-file=av://pulse:name-of-your-device
 ```
 
 where `name-of-your-device` should be the identifier after the `Name:` line of your pactl output.
