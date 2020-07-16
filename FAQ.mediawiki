@@ -149,6 +149,14 @@ On the other hand, the methods they provide for integrating with GNOME are techn
 
 Is GNOME's apparent behavior stupid or evil? You decide. The end result is that the "Linux Desktop" remains a dumb shit show. Writing software only for win32 or OSX is a much nicer experience, thus bad consequences for Linux.
 
+== Help mpv doesn't disable the screensaver during playback ==
+
+Apparently, some screensavers do not use standard APIs, and require weird mechanisms in ALL software that needs to inhibit the screensaver. I guess their thinking was, "there is a very popular way to inhibit the screensaver that we interoperate with well, so let's go out of our way to put a stop to that." These do not sound to me like people whose software you should trust on your computer.
+
+See for example: https://www.jwz.org/xscreensaver/faq.html#dvd
+
+Joke (?) aside, if you need to run xscreensaver-command (for XScreenSaver) or xdg-screensaver (for GNOME?), you can write a Lua script to do so. Also see: https://mpv.io/manual/master/#disabling-screensaver
+
 == Should I use X11 or Wayland? ==
 
 Only consider using Wayland with mpv if you pass the following criteria.
