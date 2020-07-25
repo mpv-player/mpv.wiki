@@ -37,6 +37,9 @@ Most of these scripts are **unofficial 3rd party scripts**. Anyone can add their
 
 * **[VideoPlayerCode's Modules.js (for developers)](https://github.com/VideoPlayerCode/mpv-tools/tree/master/scripts/modules.js)**  
   Tons of pre-written, open source JavaScript modules which helps you rapidly create your own JS user scripts (including a very helpful [script config](https://github.com/VideoPlayerCode/mpv-tools/blob/master/scripts/modules.js/Options.js) system based on mpv's Lua `mp.options` API). All modules are free to use (and extend) in your own scripts!
+
+* **[webtorrent-mpv-hook](https://github.com/mrxdst/webtorrent-mpv-hook)**  
+  Adds a hook that allows mpv to stream torrents. It also provides a osd overlay to show info/progress.
   
 
 
