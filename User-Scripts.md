@@ -32,8 +32,12 @@ Most of these scripts are **unofficial 3rd party scripts**. Anyone can add their
 * **[takeSsSequence](https://github.com/Arieleg/mpv-takeSsSequence)**  
   Take a sequence of equispaced screenshots.
 
+* **[TypeScript definitions (for developers)](https://www.npmjs.com/package/@types/mpv-script)**  
+  Type definitions for builtin `mp` modules and globals.
+
 * **[VideoPlayerCode's Modules.js (for developers)](https://github.com/VideoPlayerCode/mpv-tools/tree/master/scripts/modules.js)**  
   Tons of pre-written, open source JavaScript modules which helps you rapidly create your own JS user scripts (including a very helpful [script config](https://github.com/VideoPlayerCode/mpv-tools/blob/master/scripts/modules.js/Options.js) system based on mpv's Lua `mp.options` API). All modules are free to use (and extend) in your own scripts!
+  
 
 
 
