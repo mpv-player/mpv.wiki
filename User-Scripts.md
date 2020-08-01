@@ -140,7 +140,7 @@ Most of these scripts are **unofficial 3rd party scripts**. Anyone can add their
 * **[convert_script](https://gist.github.com/Zehkul/25ea7ae77b30af959be0)**  
   Script to quickly convert and crop videos from within mpv, with a GUI.
 
-* **[coverart](https://github.com/CogentRedTester/mpv-scripts/blob/master/coverart.lua)**  
+* **[coverart](https://github.com/CogentRedTester/mpv-coverart)**  
   Automatically load external music cover art
 
 * **[copy-permalink](https://gist.github.com/olejorgenb/a5194d9bc183dbe0bfb02aac18fe37f9)**  
