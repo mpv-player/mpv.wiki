@@ -80,6 +80,9 @@ This is not a list of recommendations, just something to give 3rd party projects
 * [Olivia](https://github.com/keshavbhatt/olivia):  
   Elegant cloud player for Linux using mpv in slave mode
 
+* [Orion](https://snapcraft.io/orion-desktop):  
+  Powerful torrent streamer and downloader with plugin support.
+
 * [Plaincast](https://github.com/aykevl/plaincast):  
   Plaincast emulates Chromecast and the YouTube app in it enough that you can play YouTube audio from the Android YouTube app. It is designed to run headless on the Raspberry Pi or similar devices.
 
