@@ -329,7 +329,7 @@ Use KDE's KDialog to add files to playlist, subtitles to playing video or open U
 * **[mpv_manager](https://github.com/po5/mpv_manager)**  
   User script and shader manager for mpv
 
-* **[mpv-manga-reader](https://github.com/Dudemanguy911/mpv-manga-reader/tree/master)**  
+* **[mpv-manga-reader](https://github.com/Dudemanguy/mpv-manga-reader)**  
   Script for using mpv as a manga reader.
 
 * **[mpv-pdf](https://github.com/jgreco/mpv-pdf)**  
