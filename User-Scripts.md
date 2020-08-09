@@ -492,6 +492,9 @@ to be dynamically disabled without having to restart unlike the previous script.
 * **[scale-win](https://gist.github.com/garoto/920b7456d2bdd8f48aa8e7094a12ce47)**  
   Restore old "window-scale" behavior, so to make "add window-scale +/-<value>" keybinds work again when any of the autofit-* options are defined.
 
+* **[search-page](https://github.com/CogentRedTester/mpv-search-page)**  
+  Allows users to search for keybinds, commands, options, and properties, and have the results display on the OSD. Good for reminding oneself about   forgotten keybinds without leaving the player.
+
 * **[show-filename](https://github.com/yuukidach/mpv-scripts)**  
   Show the name of the current playing file.
 
