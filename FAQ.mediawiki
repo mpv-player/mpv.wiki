@@ -146,15 +146,15 @@ In the past, mutter's wayland compositor had several serious issues, but these h
 <li>GNOME wayland has no server side decorations because they do deliberately do not support the [https://gitlab.gnome.org/GNOME/mutter/issues/217 xdg-decoration protocol]. mpv does have pseudo client side decorations (via the osc) if it is compiled with lua support which will automatically activate if it is detected that the compositor does not support xdg-decoration. The author of this document does personally prefer server side decorations, but in terms of functionality, nothing is seriously lost.
 </ul>
 
+== NVIDIA and Wayland ==
+
+NVIDIA is a terrible company that Linux users should stop supporting. Until then, we have to unfortunately deal with them. With regards to Wayland, NVIDIA came up with their own special snowflake "solution" called EGLStreams which has largely been rejected (not even NVIDIA really defends it anymore). Unfortunately, a couple of compositors (GNOME and Plasma) have added EGLStreams which gives you a sort-of-working wayland session with NVIDIA's proprietary graphics. However, EGLStreams is a fundamentally broken concept with Wayland because it was specifically designed to deal directly with buffers (which is why it uses GBM). All of mpv's Wayland code is based on the assumption that you are using GBM/Mesa since this is the only sane way to do Wayland. We have no idea what happens if you use EGLStreams, and we have no way to reasonably debug anything that happens with EGLStreams. We will not add any strange, EGLStream-specific hacks either. If you use NVIDIA proprietary graphics, just stay on Xorg and consider a different company the next time you upgrade your GPU.
+
 == Should I use X11 or Wayland? ==
 
-Only consider using Wayland with mpv if you pass the following criteria.
-<ul>
-<li> You don't use a NVIDIA graphics card. No GBM means no real wayland support (EGLStreams doesn't count).
-<li> You (probably) need to be on at least EGL 1.5. Users on EGL 1.4 have had several reports of [https://github.com/mpv-player/mpv/issues/7063 performance issues] and [https://github.com/mpv-player/mpv/issues/7106 mistimed frames/jitter spikes]. It isn't 100% certain that this is the cause, but it's probably safer to just use X11 if your hardware is EGL 1.4. If you really need Wayland, you can give <code>--vo=wlshm</code> a try although it will have worse quality.
-</ul>
+mpv will support X11 and Wayland until the end of civilization (well maybe there will be a new windowing system before then). Provided you have working drivers/hardware (i.e. not [https://github.com/mpv-player/mpv/wiki/FAQ#NVIDIA_and_Wayland NVIDIA]) and aren't using some broken window manager/compositor, the X11 and Wayland backends should perform equally well. Any advantages one has over the other one has to do with the windowing system itself. You can just pick whichever implementation you like better.
 
-If you pass all of that, then Wayland <em>should</em> perform just as well as X11 and you can pick whatever you like better. mpv does its best to be independent of specific desktop environments and compositors, so we only support upstream wayland-protocols and not other desktop specific libraries or compositor specific protocols. Certain wayland compositors only support certain wayland-protocols, so they may not have every feature the mpv wayland backend supports. Here's a quick list of some notable protocols mpv uses and what compositors support what.
+mpv does its best to be independent of specific desktop environments and compositors, so we only support upstream wayland-protocols and not other desktop specific libraries or compositor specific protocols. Certain wayland compositors only support certain wayland-protocols, so they may not have every feature the mpv wayland backend supports. Here's a quick list of some notable protocols mpv uses and what compositors support what.
 
 <ul>
 <li>[https://gitlab.freedesktop.org/wayland/wayland-protocols/tree/master/unstable/xdg-decoration xdg-decoration] (used for server side decorations): Plasma and Sway/wlroots
