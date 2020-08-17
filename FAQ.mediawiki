@@ -129,26 +129,6 @@ Also note that the OSC is invisible by default, but it should appear once you mo
 
 Use <code>--force-window</code>.
 
-== I use GNOME Wayland and I have x/y/z problem! ==
-
-GNOME is most likely the most popular desktop environment on linux, and it defaults to Wayland on most distributions. This is unfortunate because there are many GNOME Wayland-specific issues with mpv that users mistake for being mpv or wayland bugs when in fact it's a GNOME problem. Until these are issues are fixed upstream, GNOME mpv users should specifically use the Xorg session or another Wayland compositor if they want a bug-free experience. Below is a short list of known issues.
-
-<ul>
-<li>GNOME wayland is known to potentially have [https://gitlab.gnome.org/GNOME/mutter/issues/957 random vsync spikes and mistimed frames]. This happens in both wayland and xwayland and <em>only</em> in GNOME. Until at least this is fixed, we can't even begin to consider recommending GNOME wayland.
-<li>GNOME wayland has no server side decorations because they do deliberately do not support the [https://gitlab.gnome.org/GNOME/mutter/issues/217 xdg-decoration protocol] which is a proper [https://cgit.freedesktop.org/wayland/wayland-protocols/tree/unstable/xdg-decoration/xdg-decoration-unstable-v1.xml upstream protocol]. Users can use <code>--gpu-context=x11egl</code> or <code>--gpu-context=x11</code> to get decorations on GNOME wayland or use another compositor that supports xdg-decoration.
-<li>GNOME wayland does not support the [https://gitlab.gnome.org/GNOME/mutter/issues/20 zwp idle inhibit manager protocol]. This means that screen blanking will occur during video playblack depending on the user's settings. A workaround is to use launch mpv with the gnome-specific <code>gnome-session-inhibit</code>.
-</ul>
-
-In short if you use GNOME Wayland and encounter an issue, please double check that it is actually an mpv issue before reporting it. A good rule of thumb is to check if it also occurs in both a wlroots-based compositor (i.e. sway) and weston. If so, it is probably our bug, but if not, GNOME is likely to blame.
-
-== Is GNOME actively sabotaging the Linux Desktop? ==
-
-Clearly they are, see previous FAQ entry. They consider their "desktop" to be a separate platform (they consider non-GNOME desktops like KDE on the same level as win32 and OSX). It's unknown why GNOME puts lots of effort into ensuring a very basic level of compatibility (like using Wayland instead of their own protocol), but stubbornly refuse to implement other very simple standard mechanisms that help with integration (like the window decoration or idle inhibit protocols).
-
-On the other hand, the methods they provide for integrating with GNOME are technically bad and unacceptable, such as depending on GTK and giving it control over your window just to render CSDs, or needing dbus for disabling the screensaver during playback.
-
-Is GNOME's apparent behavior stupid or evil? You decide. The end result is that the "Linux Desktop" remains a dumb shit show. Writing software only for win32 or OSX is a much nicer experience, thus bad consequences for Linux.
-
 == Help mpv doesn't disable the screensaver during playback ==
 
 Apparently, some screensavers do not use standard APIs, and require weird mechanisms in ALL software that needs to inhibit the screensaver. I guess their thinking was, "there is a very popular way to inhibit the screensaver that we interoperate with well, so let's go out of our way to put a stop to that." These do not sound to me like people whose software you should trust on your computer.
@@ -157,12 +137,20 @@ See for example: https://www.jwz.org/xscreensaver/faq.html#dvd
 
 Joke (?) aside, if you need to run xscreensaver-command (for XScreenSaver) or xdg-screensaver (for GNOME?), you can write a Lua script to do so. Also see: https://mpv.io/manual/master/#disabling-screensaver
 
+== I use GNOME Wayland and I have x/y/z problem! ==
+
+In the past, mutter's wayland compositor had several serious issues, but these have largely been fixed now and mpv playback works well. There are still some minor issues however.
+
+<ul>
+<li>GNOME wayland does not support the [https://gitlab.gnome.org/GNOME/mutter/issues/20 zwp idle inhibit manager protocol]. This means that screen blanking will occur during video playblack depending on the user's settings. There is a [https://gitlab.gnome.org/GNOME/mutter/-/merge_requests/111 merge request] in progress for adding this. A workaround is to use launch mpv with the gnome-specific <code>gnome-session-inhibit</code> command.
+<li>GNOME wayland has no server side decorations because they do deliberately do not support the [https://gitlab.gnome.org/GNOME/mutter/issues/217 xdg-decoration protocol]. mpv does have pseudo client side decorations (via the osc) if it is compiled with lua support which will automatically activate if it is detected that the compositor does not support xdg-decoration. The author of this document does personally prefer server side decorations, but in terms of functionality, nothing is seriously lost.
+</ul>
+
 == Should I use X11 or Wayland? ==
 
 Only consider using Wayland with mpv if you pass the following criteria.
 <ul>
 <li> You don't use a NVIDIA graphics card. No GBM means no real wayland support (EGLStreams doesn't count).
-<li> You don't use GNOME (see the [https://github.com/mpv-player/mpv/wiki/FAQ#I_use_GNOME_Wayland_and_I_have_xyz_problem above section]).
 <li> You (probably) need to be on at least EGL 1.5. Users on EGL 1.4 have had several reports of [https://github.com/mpv-player/mpv/issues/7063 performance issues] and [https://github.com/mpv-player/mpv/issues/7106 mistimed frames/jitter spikes]. It isn't 100% certain that this is the cause, but it's probably safer to just use X11 if your hardware is EGL 1.4. If you really need Wayland, you can give <code>--vo=wlshm</code> a try although it will have worse quality.
 </ul>
 
