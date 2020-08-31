@@ -40,7 +40,7 @@ The solution that fpsadjust.lua uses is to make the video file play slightly fas
 
 (This has the side-effect of making the audio play slightly faster, which requires additional resampling - and may also result in artifacts if using an option like ``--audio-pitch-correction``, which is unfortunately on by default)
 
-Note: Conversely, if you had a 59.95 Hz display and, say, a 30.00 Hz or 60.00 Hz clip (which are relatively common), then this script would set ``--speed=0.999``, thus preventing dropped frames (again every ≈16s).
+Note: Conversely, if you had a 59.94 Hz display and, say, a 30.00 Hz or 60.00 Hz clip (which are relatively common), then this script would set ``--speed=0.999``, thus preventing dropped frames (again every ≈16s).
 
 It's important to note that this is a *static* change only, meaning that it only sets the speed once, at the beginning of playback. This means it's potentially useless for VFR content, or if your video header/container has incorrect or missing FPS tags. (And, in such cases, it might actually make the problem worse.)
 
@@ -51,7 +51,7 @@ xrandr.lua
 
 For example, if your display is usually 60 Hz but has a 24 Hz mode, and you try playing back a 24 Hz file, then xrandr.lua would set your display to its 24 Hz mode - which affects *everything* on-screen, not just mpv. It also tries common multiples, eg. for a 24 Hz video it would also try setting your display to 48 Hz or 72 Hz modes, if available.
 
-Note: This would also automatically toggle between eg. 60.00 Hz and 59.95 Hz, if your display can do both, so it can eliminate (in an entirely different way) some of what **fpsadjust.lua** was needed for.
+Note: This would also automatically toggle between eg. 60.00 Hz and 59.94 Hz, if your display can do both, so it can eliminate (in an entirely different way) some of what **fpsadjust.lua** was needed for.
 
 This is also a static adjustment, since it again only updates at the beginning of playback, and also relies on accurate FPS information being available prior to playback - but it's important to understand the differences to **fpsadjust.lua**. Whereas **xrandr.lua** is more of a large-scale adjustment (eg. 60 Hz -> 48 Hz), **fpsadjust.lua** is only for fine adjustments (eg. 23.976 Hz -> 24.000 Hz) - and additionally, **xrandr.lua** only affects the display, whereas **fpsadjust.lua** only affects the video.
 
