@@ -438,7 +438,7 @@ to be dynamically disabled without having to restart unlike the previous script.
 * **[peerflix-hook](https://gist.github.com/ekisu/bba287693830055a6bad90081c1ad4e2)**  
   Allows streaming of magnet links using peerflix, similar to youtube-dl.
 
-* **[mpv-peerflix-hook](https://github.com/noctuid/mpv-peerflix-hook)**  
+* **[mpv-peerflix-hook](https://github.com/noctuid/mpv-peerflix-hook)**
   Alternate version of the above gist that works with multiple running peerflix instances and only kills the correct peerflix instance when exiting.
 
 * **[webtorrent-hook](https://github.com/noctuid/mpv-webtorrent-hook)**  
@@ -477,8 +477,10 @@ to be dynamically disabled without having to restart unlike the previous script.
 * **[redshift_toggle](http://repo.or.cz/q3cpma-dotfiles.git/blob_plain/HEAD:/.config/mpv/scripts/redshift_toggle.lua)**  
   Toggle redshift when loading a video file and when reaching the end of said file.
 
-* **[toggle-redshift-on-play](https://gist.github.com/CreamyCookie/d036b66af4e17ea527d08e303eb96145)**  
+* **[toggle-redshift-on-play](https://gist.github.com/CreamyCookie/d036b66af4e17ea527d08e303eb96145)** (**[kill-restart-version](https://gist.github.com/CreamyCookie/079570ad0dd27d322421f6637c828ab8)**)  
   Based on the above one, this one also re-enables redshift when pausing and disables it again when unpausing.
+
+  The alternative version achieves the same by killing and restarting redshift (more consistent).
 
 * **[reload](https://github.com/4e6/mpv-reload)**  
   When an online video is stuck during buffering or got slow CDN source, restarting often helps. This script provides automatic reloading of videos that didn't have buffering progress for some time, keeping the current time position. It also adds `Ctrl+r` keybinding to reload video manually.
