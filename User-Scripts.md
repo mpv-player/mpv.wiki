@@ -214,6 +214,9 @@ Most of these scripts are **unofficial 3rd party scripts**. Anyone can add their
 * **[filenavigator](https://github.com/jonniek/mpv-filenavigator)**  
   Navigate directories and open files from your system.
 
+* **[file-browser](https://github.com/CogentRedTester/mpv-file-browser)**  
+  Another script that allows for file system navigation from within the player and allows for opening or appending files and folders. Requires no extra dependencies or terminal calls.
+
 * **[filter-test](https://gitlab.com/mozbugbox/mpv-script-mozbugbox)**  
   Test mpv/FFmpeg video filter(vf) strings with editable popup dialog. 
 
