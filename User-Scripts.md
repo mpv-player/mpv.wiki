@@ -636,6 +636,9 @@ Use voice synthesis to read subtitles out-loud (Currently uses `say` on MacOS.  
 * **[uosc](https://github.com/darsain/uosc)**  
   Minimalist proximity based UI replacement. [Video preview](https://darsain.github.io/uosc/preview.webm).
 
+* **[videoclip](https://github.com/Ajatt-Tools/videoclip)**  
+  Create video and audio clips with mpv.
+
 * **[visualizer](https://github.com/mfcc64/mpv-scripts/blob/master/visualizer.lua)**  
   Various audio visualization.
 
