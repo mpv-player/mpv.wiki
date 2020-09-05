@@ -350,6 +350,9 @@ Use KDE's KDialog to add files to playlist, subtitles to playing video or open U
 * **[mpv2anki](https://github.com/SenneH/mpv2anki)**
 A simple way to add notes to Anki with Audio, screenshots and/or subtitles, with few dependencies.
 
+* **[mpvacious](https://github.com/Ajatt-Tools/mpvacious)**
+Make subs2srs-style Anki cards with automatically generated audio-clips and snapshots. Media files are saved in `ogg/opus` and `webp` formats to save space on AnkiWeb.
+
 * **[mpvSockets](https://github.com/wis/mpvSockets)**  
   creates one IPC sockets per mpv instance, instead of one socket for the last started instance.   _Supports_: Linux, MacOS and Windows.
 
