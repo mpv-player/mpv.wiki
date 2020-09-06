@@ -285,10 +285,10 @@ Use KDE's KDialog to add files to playlist, subtitles to playing video or open U
   Automatically crop video using the Matroska PixelCrop properties. Includes optional workaround for hardware decoding.
 
 * **[mark-chapter](https://github.com/thebombzen/scripts/blob/master/src/lua/markchapter.lua)**  
-  Temporarily mark the current playback position as a chapter so you can seek to it later. Don't forget to edit input.conf to give it a keybinding.
+   Use `createchapter` instead. See below.
 
 * **[createchapter](https://github.com/shinchiro/mpv-createchapter)**  
-  Similar as `mark-chapter` but with ability to export valid xml file.
+  Temporarily mark the current playback position as a chapter so you can seek to it later. Also allows writing current chapters as XML. Based on `mark-chapter`.
 
 * **[minesweeper](https://github.com/wiiaboo/mpv-scripts/blob/master/mines.lua)**  
   Minesweeper game.
