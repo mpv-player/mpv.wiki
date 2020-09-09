@@ -18,7 +18,9 @@ Never seen it tearing.
 
 === Windows ===
 
-Whether tearing happens with OpenGL may depend on the backend and how it interacts with the GPU and the compositor via the swap chain. Try with playing the <code>--angle-</code> options, which configure the d3d swapchain. You can also try various with <code>--opengl-backend=NAME</code>, where <code>NAME</code> is the name of the backend. <code>dxinterop</code> seems to perform best generally, but it will crash randomly with some older buggy Intel drivers. The deprecated <code>--vo=direct3d</code> should roughly behave like <code>--angle-renderer=d3d9</code>.
+Windows uses the native d3d11 backend by default now. If you experience problems, try playing with any of the <code>--d3d11-...</code> options.
+
+You can try forcing other backends with <code>--gpu-context=</code>. <code>dxinterop</code> seems to perform best generally (might be outdated), but it will crash randomly with some older buggy Intel drivers. The deprecated <code>--vo=direct3d</code> should roughly behave like <code>--angle-renderer=d3d9</code>, but may be faster due to using fixed-function legacy APIs (but does not support hardware decoding without copy-back).
 
 === X11/Nvidia ===
 
@@ -70,7 +72,7 @@ Unfortunately, this can cause stability issues - GL applications sometimes rando
 <ul>
 <li> The official drivers (AMDGPU-PRO/fglrx) are completely broken; so just avoid them altogether.</li>
 <li> With amdgpu, you need to enable the TearFree option (either via <code>xrandr --set TearFree on</code> or via xorg.conf) to prevent tearing when not in fullscreen, unless you are using a compositor.</li>
-<li> If you still get tearing in fullscreen mode when using vulkan, add `option "EnablePageFlip" "off"` to the `Device` section of your `xorg.conf`.</li>
+<li> If you still get tearing in fullscreen mode when using vulkan, add <code>option "EnablePageFlip" "off"</code> to the <code>Device</code> section of your <code>xorg.conf</code>.</li>
 <li> Unrelated, but if you have performance issues, try <code>echo high > /sys/class/drm/card0/device/power_dpm_force_performance_level</code>.</li>
 </ul>
 
@@ -78,11 +80,11 @@ Unfortunately, this can cause stability issues - GL applications sometimes rando
 
 Since mpv normally renders video with shaders rather than fixed function video hardware (it does that for the sake of quality and consistency), the GPU hardware and the quality of its drivers is very important for mpv to function well.
 
-We're only portraying the situation on Linux. The author doesn't know the situation on Windows. Apple is completely incompetent and evil in the graphics area, please don't buy their products.
+We're only portraying the situation on Linux. The author doesn't know the situation on Windows. Apple is completely incompetent and evil in the graphics area, please don't buy their products. Most notably, mpv still uses portable APIs on macOS, which Apple has declared deprecated and which are seemingly only updated to continuously ruin performance.
 
 === amdgpu (open source) ===
 
-These seem to work pretty well. There are some consistent issues, but there is hope. Their discrete GPUs are usually powerful enough to handle even advanced render settings at high resolutions and frame rates.
+These seem to work pretty well. There are some consistent issues, but there is hope. Their discrete GPUs are usually powerful enough to handle even advanced render settings at high resolutions and frame rates. Newer models (Vega and later) seem to cause more problems. Some stability problems in various kernel releases, because they ported bad Windows code to the Linux kernel (FPU usage and improper context management).
 
 === amdgpu-pro (closed source) ===
 
@@ -106,11 +108,11 @@ While Nvidia used to be recommended in the past (at least by the author), it kee
 
 Why would you buy a device that was designed to spy on you for the purpose of making megacorps even richer? That's kind of stupid, you know.
 
-Anyway, all mobile GPUs are bad, both in the hardware implementation, drivers, and the fact that mobile devices are not very powerful, unless you're fine with them draining your battery in minutes.
+Anyway, all mobile GPUs are bad, both in the hardware implementation, drivers, and the fact that mobile devices are not very powerful, unless you're fine with them draining your battery in minutes. Mobile GPUs can be fairly efficient if you use their fixed function video decoding & rendering pipeline, but mpv does not attempt to do so.
 
 === ARM/Linux ===
 
-There are many "embedded" or "mini computer" boards with powerful ARM chips. Consumers usually run Linux on them. They are all trash in all aspects.
+There are many "embedded" or "mini computer" boards with powerful ARM chips. Consumers usually run Linux on them. They are all trash in all aspects. Roughly as bad or worse than mobile devices.
 
 Although mpv has some support for RPI and Rockchip devices, which may or may not work well for you.
 
