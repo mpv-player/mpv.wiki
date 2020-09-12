@@ -477,8 +477,8 @@ to be dynamically disabled without having to restart unlike the previous script.
 * **[recent](https://github.com/hacel/mpv-scripts)**  
   Recently played menu using a history log file in `config` directory, display using a hotkey or automatically when idle.
 
-* **[redshift_toggle](http://repo.or.cz/q3cpma-dotfiles.git/blob_plain/HEAD:/.config/mpv/scripts/redshift_toggle.lua)**  
-  Toggle redshift when loading a video file and when reaching the end of said file.
+* **[redshift_toggle](https://git.sr.ht/~q3cpma/dotfiles/tree/master/.config/mpv/scripts/redshift_toggle.lua)**  
+  Toggle redshift when loading a video file and when reaching the end of said file. Now also handles pause.
 
 * **[toggle-redshift-on-play](https://gist.github.com/CreamyCookie/d036b66af4e17ea527d08e303eb96145)** (**[kill-restart-version](https://gist.github.com/CreamyCookie/079570ad0dd27d322421f6637c828ab8)**)  
   Based on the above one, this one also re-enables redshift when pausing and disables it again when unpausing.
