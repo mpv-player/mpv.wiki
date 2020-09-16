@@ -55,6 +55,9 @@ Most of these scripts are **unofficial 3rd party scripts**. Anyone can add their
 * **[audio-balance](https://github.com/wiiaboo/mpv-scripts/blob/master/audio-balance.lua)**  
   Port of mpv's balance property to FFmpeg lavfi pan filter.
 
+* **[audio-dupe](https://gist.github.com/bitingsock/5e9714efff963c9689b0671d68f195ad)**
+  Runs a child process to play a second audio stream. Synced through named pipe formatted for Windows. Recommend using with https://gist.github.com/bitingsock/ad58ee5da560ecb922fa4a867ac0ecfd to change the output device of the parent process.
+
 * **[audio-file-keys](https://github.com/fbriere/mpv-scripts/blob/master/scripts/audio-file-keys.lua)**  
   Automatically apply key bindings when playing audio files.
 
