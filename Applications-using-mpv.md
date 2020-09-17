@@ -68,6 +68,9 @@ This is not a list of recommendations, just something to give 3rd party projects
 * [boram](https://github.com/Kagami/boram):  
   boram is a cross-platform WebM converter which embeds libmpv as Chromium PPAPI plugin in order to preview and interactively cut/crop media file to be encoded.
 
+* [DLNAmpvRenderer](https://github.com/PCigales/DLNAmpvRenderer):  
+  A Python 3 wrapper script to turn mpv into a DLNA/UPnP renderer (Windows).
+
 * [ff2mpv](https://github.com/woodruffw/ff2mpv):  
   A Firefox 52+ plugin for playing links in mpv.
 
