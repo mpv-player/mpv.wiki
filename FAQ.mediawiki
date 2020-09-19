@@ -394,9 +394,3 @@ The reason for this fork was disagreement over the direction of development. Whi
 We consider mpv's radical approach successful, making the code easier to work with, removing bugs, and making it easier to add new features. We added modern features wanted by users in exchange for removing large amounts of features barely anyone used anymore.
 
 One result is that mpv development has nothing to do with MPlayer development anymore. They are completely separate projects. The mplayer2 period might have contributed to the relative isolation between the two projects. After all these years of going separate directions, merging MPlayer and mpv back into one project wouldn't make sense.
-
-== How to invert colors in mpv ==
-How to negate colors in mpv:
-<code>
-mpv --vf=negate --hwdec=no <videofile>
-</code>
