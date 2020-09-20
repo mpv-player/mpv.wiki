@@ -76,9 +76,6 @@ Most of these scripts are **unofficial 3rd party scripts**. Anyone can add their
 * **[autoloop](https://github.com/zc62/mpv-scripts/blob/master/autoloop.lua)**  
   Automatically loops files that are under a given duration (default 5 seconds).
 
-* **[auto-profiles](https://github.com/wiiaboo/mpv-scripts/blob/master/auto-profiles.lua)**  
-  Automatically apply profiles based on predicates written as Lua expressions.
-
 * **[auto-save-state](https://github.com/AN3223/dotfiles/blob/master/.config/mpv/scripts/auto-save-state.lua)**  
   Periodically saves progress with write-watch-later-config, and also cleans up the watch later data after the file is finished playing (so playlists may continue at the correct file).
 
