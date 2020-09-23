@@ -338,6 +338,9 @@ Use KDE's KDialog to add files to playlist, subtitles to playing video or open U
 * **[mpv-manga-reader](https://github.com/Dudemanguy/mpv-manga-reader)**  
   Script for using mpv as a manga reader.
 
+* **[mpv-manga-script](https://gist.github.com/383605d9efb98833ceb00fb258365419)**  
+  alternative manga script (linux only)
+
 * **[mpv-pdf](https://github.com/jgreco/mpv-pdf)**  
   View PDFs in mpv using ImageMagick.   Supports: Linux, MacOS
 
