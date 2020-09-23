@@ -158,6 +158,9 @@ Most of these scripts are **unofficial 3rd party scripts**. Anyone can add their
 * **[cycle-audio-device](https://gist.github.com/bitingsock/ad58ee5da560ecb922fa4a867ac0ecfd)**  
   Cycle through available audio devices with key binds.
 
+* **[cycle-commands](https://github.com/CogentRedTester/mpv-scripts/blob/master/cycle-commands.lua)**  
+Allows input.conf commands to be cycled through with keybinds.
+
 * **[cycle-deinterlace-pullup](https://github.com/mpv-player/mpv/blob/master/TOOLS/lua/cycle-deinterlace-pullup.lua)**  
   Cycle between deinterlacing, pullup (IVTC), and both filters off.
 
