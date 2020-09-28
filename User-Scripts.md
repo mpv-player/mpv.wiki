@@ -128,6 +128,9 @@ Most of these scripts are **unofficial 3rd party scripts**. Anyone can add their
 * **[control](https://github.com/oe-d/control)**  
   Various features mainly for controlling playback.
 
+* **[copy to music](https://github.com/yazeed44/mpv-scripts)**  
+  Copies the current media file you're playing to a predefined directory, and plays the next entry in the playlist (Unix-like)
+
 * **[copyTime](https://github.com/Arieleg/mpv-copyTime)**  
   Get the current time of the video and copy it to the clipboard with the format HH:MM:SS.MS .
 
