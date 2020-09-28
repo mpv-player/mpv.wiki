@@ -173,6 +173,9 @@ Allows input.conf commands to be cycled through with keybinds.
 * **[cycle_messages](https://gist.github.com/rrooij/59f57ff5f5a952e56bbb)**  
   Cycle between custom OSD messages.
 
+* **[cicle-through-existing](https://github.com/viniciusbm/mpv-cycle-through-existing)**  
+  Cycle through existing video/audio/subtitle tracks, skipping the "none" option.
+
 * **[cycle-video-rotate](https://github.com/VideoPlayerCode/mpv-tools/)**  
   Allows you to perform video rotation which perfectly cycles through all 360 degrees without any glitches.
 
