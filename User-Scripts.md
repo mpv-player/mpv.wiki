@@ -591,7 +591,7 @@ to be dynamically disabled without having to restart unlike the previous script.
   make subtitles go in a browser window (linux only)
 
 * **[subcorner](https://gist.github.com/dbe057a82d4f5c8348cb12a593356ec1)**  
-  press a key to make the last few subtitle lines go in the corner (linux only). can also seek to the beginning of the current sentence like `sub-replay`
+  (linux only) press a key to make the last line(s) from your subtitle track of choosing temporarily seeable in the corner. you may then disable subtitles in mpv or switch it to different language ones or something. the script can also seek to the beginning of the current line like `sub-replay`
 
 * **[sub-cut](https://github.com/kelciour/mpv-scripts/blob/master/sub-cut.lua)**  
   Extract a part of the video as audio or video with subtitles.
