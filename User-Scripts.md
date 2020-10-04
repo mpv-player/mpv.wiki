@@ -202,6 +202,9 @@ Allows input.conf commands to be cycled through with keybinds.
 * **[drcbox](https://gist.github.com/richardpl/0c8011dc23d7ac7b7831b2e6d680114f)**  
   Dynamic Audio Normalizer filter with visual feedback.
 
+* **[dvd-browser](https://github.com/CogentRedTester/mpv-dvd-browser)**  
+  A script to browse and load DVD titles using the lsdvd command-line utility
+
 * **[easycrop](https://github.com/aidanholm/mpv-easycrop)**  
   Manually crop a video during playback.
 
