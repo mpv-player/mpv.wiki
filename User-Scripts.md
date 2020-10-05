@@ -503,6 +503,9 @@ to be dynamically disabled without having to restart unlike the previous script.
 
   The alternative version achieves the same by killing and restarting redshift (more consistent).
 
+* **[trakt-mpv](https://github.com/LiTO773/trakt-mpv)**  
+  Connects trakt.tv with mpv and automatically scrobbles movies/shows. (Python is also needed for this script to function)
+
 * **[reload](https://github.com/4e6/mpv-reload)**  
   When an online video is stuck during buffering or got slow CDN source, restarting often helps. This script provides automatic reloading of videos that didn't have buffering progress for some time, keeping the current time position. It also adds `Ctrl+r` keybinding to reload video manually.
 
