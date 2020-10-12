@@ -17,10 +17,10 @@ To find the specific formats, resolutions and framerates a device (in this examp
 For mpv to then set this input format, the right option needs to be passed to libavformat through `--demuxer-lavf-o`:
 
 ```
-mpv --demuxer-lavf-o=video_size=1280x720:input_format=mjpeg av://v4l2:/dev/video0 --profile=low-latency
+mpv --demuxer-lavf-o=video_size=1280x720,input_format=mjpeg av://v4l2:/dev/video0 --profile=low-latency
 ```
 
-Multiple options can be set separated by a colon (`:`), with the list of possible options for Video4Linux2 being listed on [ffmpeg's devices documentation](https://ffmpeg.org/ffmpeg-devices.html#Options-18). The important ones are:
+Multiple options can be set separated by a comma (`,`), with the list of possible options for Video4Linux2 being listed on [ffmpeg's devices documentation](https://ffmpeg.org/ffmpeg-devices.html#Options-18). The important ones are:
 * `video_size` - the resolution to pick
 * `input_format` - the format to pick, usually one of `mjpeg`, `h264` (if the camera supports it) or `rawvideo`
 * `framerate` - the framerate to set the camera to
