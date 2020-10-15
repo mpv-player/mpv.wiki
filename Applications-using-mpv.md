@@ -18,6 +18,9 @@ This is not a list of recommendations, just something to give 3rd party projects
 * [Celluloid](https://github.com/celluloid-player/celluloid):  
   A simple GTK+ frontend for libmpv. (formerly GNOME MPV)
 
+* [Haruna](https://github.com/g-fb/haruna):   
+  A video player built with Qt/QML on top of libmpv.
+
 * [IINA](https://lhc70000.github.io/iina/):  
   A media player for macOS 10.10+ based on mpv.
 
