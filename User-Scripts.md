@@ -1,7 +1,13 @@
 # User Scripts
 
 Here is a list of scripts that users of mpv have published, adding functionality that is not part of the core mpv player.
-Most of these scripts are **unofficial 3rd party scripts**. Anyone can add their own script by editing this wiki. Scripts are usually placed in `~/.config/.mpv/scripts/` (macOS/Linux) or `%AppData%\mpv\scripts\` (Windows).
+Most of these scripts are **unofficial 3rd party scripts**. Anyone can add their own script by editing this wiki. 
+
+Scripts are usually placed in:
+| OS | Location |
+| --- | --- |
+| GNU/Linux or macOS | `~/.config/mpv/scripts/` |
+| Windows | `C:/Users/Username/AppData/Roaming/mpv/scripts/` |
 
 ## JavaScript
 
