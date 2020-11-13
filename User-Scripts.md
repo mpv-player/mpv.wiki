@@ -632,6 +632,12 @@ to be dynamically disabled without having to restart unlike the previous script.
 * **[sub-voracious](https://github.com/kelciour/mpv-scripts/blob/master/sub-voracious.lua)**  
   Reading and listening practice.
 
+* **[sub-pause](https://github.com/Ben-Kerman/mpv-sub-scripts)**  
+  Automatically pause just before the end of each subtitle line. Also allows replaying the currently active line.
+
+* **[sub-skip](https://github.com/Ben-Kerman/mpv-sub-scripts)**  
+  Automatically skip parts of a video that don't contain any subtitles. Does so by either fast-forwarding or seeking.
+
 * **[subs2srs](https://github.com/kelciour/mpv-scripts/blob/master/subs2srs.lua)**  
   Automatically add new card in Anki with audio, picture and text.
 
