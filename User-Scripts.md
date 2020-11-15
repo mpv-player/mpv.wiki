@@ -278,6 +278,9 @@ Allows input.conf commands to be cycled through with keybinds.
 * **[KDialog-open-files](https://gist.github.com/ntasos/d1d846abd7d25e4e83a78d22ee067a22)**  
 Use KDE's KDialog to add files to playlist, subtitles to playing video or open URLs.
 
+* **[image-config](https://sr.ht/~guidocella/mpv-image-config)**  
+  A configuration to use mpv as an image viewer.
+
 * **[image-viewer](https://github.com/occivink/mpv-image-viewer)**  
    Configurations, scripts and tips for using mpv as an image viewer.
 
@@ -298,6 +301,9 @@ Use KDE's KDialog to add files to playlist, subtitles to playing video or open U
 
 * **[local-language](https://github.com/422658476/MPV-EASY-Player/blob/master/portable-data/scripts/local-language.lua)**  
   Let the text displayed by mpv osd become the language you are most familiar with, that is, language localization, such as 【volume: 100%】 becomes 【音量:100%】.
+
+* **[lrc](https://sr.ht/~guidocella/mpv-lrc)**  
+  Synchronize lyrics with mpv and vim.
 
 * **[lua-mpris](https://github.com/dodo/lua-mpris)**  
   Adds mpris support to mpv.
