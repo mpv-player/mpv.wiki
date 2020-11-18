@@ -716,8 +716,8 @@ Use voice synthesis to read subtitles out-loud (Currently uses `say` on MacOS.  
 * **[youtube-upnext](https://github.com/cvzi/mpv-youtube-upnext)**  
   A menu for (auto) playing youtube's "up next"/recommended videos, that show up on the right side on the website.
 
-* **[ytdl prefetch resolver](https://gist.github.com/bitingsock/f9a87ea158035d4a36899b559d611228)**  
-  Resolves the next url in the playlist using ytdl before the current file reaches the end. Using --prefetch-playlist along side this it allows i.e. youtube data to begin loading into cache ahead of time.
+* **[ytdl-preload](https://gist.github.com/bitingsock/f9a87ea158035d4a36899b559d611228)**  
+  Precache the next entry in your playlist if it is a network source by downloading it to a temp file ahead of time.
 
 * **[zones](https://github.com/wiiaboo/mpv-scripts/blob/master/zones.lua)**  
   Handles commands depending on where the mouse pointer is at, mostly for mouse wheel handling.
