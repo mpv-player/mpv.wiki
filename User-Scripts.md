@@ -716,7 +716,7 @@ Use voice synthesis to read subtitles out-loud (Currently uses `say` on MacOS.  
 * **[youtube-upnext](https://github.com/cvzi/mpv-youtube-upnext)**  
   A menu for (auto) playing youtube's "up next"/recommended videos, that show up on the right side on the website.
 
-* **[ytdl-preload](https://gist.github.com/bitingsock/f9a87ea158035d4a36899b559d611228)**  
+* **[ytdl-preload](https://gist.github.com/bitingsock/17d90e3deeb35b5f75e55adb19098f58)**  
   Precache the next entry in your playlist if it is a network source by downloading it to a temp file ahead of time.
 
 * **[zones](https://github.com/wiiaboo/mpv-scripts/blob/master/zones.lua)**  
