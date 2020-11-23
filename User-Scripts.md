@@ -263,6 +263,9 @@ Allows input.conf commands to be cycled through with keybinds.
 * **[gallery-dl_hook](https://github.com/jgreco/mpv-scripts/blob/master/gallery-dl_hook.lua)**  
   Load online image galleries (imgur, etc) as playlists using [gallery-dl](https://github.com/mikf/gallery-dl/).
 
+* **[gestures](https://github.com/omeryagmurlu/mpv-gestures)**  
+  Touchscreen and mouse gestures for mpv.
+
 * **[gpufreq](https://github.com/CounterPillow/mpv-gpufreq)**  
   Show current and maximum GPU frequencies for GPUs using the DRM stack on Linux.
 
