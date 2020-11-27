@@ -303,7 +303,7 @@ Use KDE's KDialog to add files to playlist, subtitles to playing video or open U
   Visually select individual subtitles a la PotPlayer.
 
 * **[List chapters](https://github.com/oltodosel/mpv-scripts#show_chapterslua)**  
-  Shows chapters and their time at the bottom left corner.
+  Shows chapters and their time at the bottom left corner. [example](https://github.com/oltodosel/mpv-scripts/raw/master/show_chapters.jpeg)
 
 * **[live-filters](https://github.com/hdb/mpv-live-filters)**  
   Add, remove or toggle ffmpeg video filters during mpv playback.
