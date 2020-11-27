@@ -302,6 +302,9 @@ Use KDE's KDialog to add files to playlist, subtitles to playing video or open U
 * **[libass_sub_selector](https://github.com/po5/libass_sub_selector)**  
   Visually select individual subtitles a la PotPlayer.
 
+* **[List chapters](https://github.com/oltodosel/mpv-scripts#show_chapterslua)**  
+  Shows chapters and their time at the bottom left corner.
+
 * **[live-filters](https://github.com/hdb/mpv-live-filters)**  
   Add, remove or toggle ffmpeg video filters during mpv playback.
 
@@ -595,6 +598,9 @@ to be dynamically disabled without having to restart unlike the previous script.
 
 * **[speed](https://github.com/vflorelle/mpv-scripts#speed)**  
   Always show current playback speed on the OSD
+
+* **[speed - adjusted timings](https://github.com/oltodosel/mpv-scripts#speed_osd3lua)**  
+  Recalculates osd-msg3 timecodes with speed != 1
 
 * **[splice](https://github.com/pvpscript/mpv-video-splice)**  
   A script that helps you create a video out of cuts made in the current playing video. 
