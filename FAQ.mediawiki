@@ -394,3 +394,23 @@ The reason for this fork was disagreement over the direction of development. Whi
 We consider mpv's radical approach successful, making the code easier to work with, removing bugs, and making it easier to add new features. We added modern features wanted by users in exchange for removing large amounts of features barely anyone used anymore.
 
 One result is that mpv development has nothing to do with MPlayer development anymore. They are completely separate projects. The mplayer2 period might have contributed to the relative isolation between the two projects. After all these years of going separate directions, merging MPlayer and mpv back into one project wouldn't make sense.
+
+== How do I create a Conditional auto profile that applies to all videos (or all audio)? ==
+
+As per the mpv manual, https://mpv.io/manual/master/, you can create auto-profiles that will automatically apply specific options if specific conditions are met.
+
+The following profiles (added to your config file) should automatically apply to all videos files and all audio files, respectively:
+
+```
+# This (should) apply to all videos
+[video]
+profile-cond=container_fps > 1
+# Replace this line with the options you want to apply
+```
+
+```
+# This (should) apply to all audio
+[audio]
+profile-cond=audio_codec and (container_fps == nil or container_fps == 1)
+# Replace this line with the options you want to apply
+```
