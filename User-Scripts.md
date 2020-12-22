@@ -67,6 +67,9 @@ Scripts are usually placed in:
 * **[audio-file-keys](https://github.com/fbriere/mpv-scripts/blob/master/scripts/audio-file-keys.lua)**  
   Automatically apply key bindings when playing audio files.
 
+* **[Audio WebDAV & Sub WebDAV](https://github.com/Kibakus/mpv-scripts)**  
+  Auto connection of external subtitles and sound, using the "WEBDAV" protocol. The connection is explicit due to explicitly specifying folders on the WebDAV server.
+
 * **[autocrop](https://github.com/mpv-player/mpv/blob/master/TOOLS/lua/autocrop.lua)**  
   Automatically crop the video by using lavfi's cropdetect filter to detect black bars.
 
@@ -406,6 +409,11 @@ Make subs2srs-style Anki cards with automatically generated audio-clips and snap
 
 * **[mpv_thumbnail_script](https://github.com/TheAMM/mpv_thumbnail_script)**  
   Show preview thumbnails when hovering over the seekbar, without the need for external dependencies.
+
+* **[mpv-scripts](https://github.com/dya-tel/mpv-scripts)**  
+  * blackout - Couldn't find the "Boss key", but you don't want someone (or simply anyone) to see what you are watching?
+  * fuzzydir - This script will read your paths from `mpv.conf`, find those which end with `**` and explode them for good! For example, imagine we have a directory named `subs`, which contains `a` and `b` subdirectories.
+  * reload - Sometimes you have unstable internet connection, or YouTube server dies, or your computer was sleeping for too long, or whatever. The thing is: you were watching something, you lost the connection, MPV doesn't want to play it further, you don't want to find the video again and then seek it to the moment you were watching. 
 
 * **[mpv-txt](https://github.com/jgreco/mpv-txt)**  
   Play text files using text-to-speech (TTS). (Works on Linux, MacOS; see Dependencies).
