@@ -293,6 +293,9 @@ Use KDE's KDialog to add files to playlist, subtitles to playing video or open U
 * **[image-viewer](https://github.com/occivink/mpv-image-viewer)**  
    Configurations, scripts and tips for using mpv as an image viewer.
 
+* **[Immersive](https://github.com/Ben-Kerman/immersive)**  
+  Versatile language learning script for generating Anki notes/cards with dictionary definitions, audio clips and screenshots from the current video, and word pronunciation audio. Also includes some other features that are useful for language immersion.
+
 * **[interactive-video](https://github.com/mosquito-byte/mpv-interactive-video)**  
   Script for watching interactive videos (such as Netflix's *Black Mirror: Bandersnatch*).
 
