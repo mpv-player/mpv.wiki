@@ -631,9 +631,6 @@ to be dynamically disabled without having to restart unlike the previous script.
 * **[subselect Tk](https://github.com/zenyd/mpv-scripts)**  
   Download subtitles with a GUI - select the one you want and automatically load them up in mpv. Supports searching for arbitrary names and different subtitle languages. Works on Windows and Linux, possibly macOS.
 
-* **[subside](https://archive.vn/M2ArX)**  
-  make subtitles go in a browser window (linux only) <sup>(currently unmaintained. i don't have enough motivation juice to fix bugs in a script i haven't used in months. feel free to fork it do whatever with the code)</sup>
-
 * **[subcorner](https://gist.github.com/dbe057a82d4f5c8348cb12a593356ec1)**  
   press a key to reveal the last subtitle line(s) (linux only). meant as a less distracting alternative to having them visible all the time. can also seek to the beginning of the current line like `sub-replay`
 
