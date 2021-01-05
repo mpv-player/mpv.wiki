@@ -11,20 +11,8 @@ Scripts are usually placed in:
 
 ## JavaScript
 
-* **[Blackbox](https://github.com/VideoPlayerCode/mpv-tools/)**  
-  Advanced, modular media browser, file manager and playlist manager for mpv.
-
-* **[Colorbox](https://github.com/VideoPlayerCode/mpv-tools/)**  
-  Apply color correction presets.
-
 * **[copyTime](https://github.com/Arieleg/mpv-copyTime)**  
   Get the current time of the video and copy it to the clipboard with the format HH:MM:SS.MS .
-
-* **[Gallerizer](https://github.com/VideoPlayerCode/mpv-tools/)**  
-  Image gallery autoloader for mpv.
-
-* **[Leapfrog](https://github.com/VideoPlayerCode/mpv-tools/)**  
-  Effortlessly jump through your playlist, with your own custom jump size and direction, including the ability to jump randomly. Excellent when queuing lots of images and using mpv as an image viewer.
 
 * **[mpv-assrt](https://github.com/AssrtOSS/mpv-assrt)**  
   Download subtitles from [assrt.net](http://assrt.net), with interactive OSD menu.
@@ -41,13 +29,46 @@ Scripts are usually placed in:
 * **[TypeScript definitions (for developers)](https://www.npmjs.com/package/@types/mpv-script)**  
   Type definitions for builtin `mp` modules and globals.
 
-* **[VideoPlayerCode's Modules.js (for developers)](https://github.com/VideoPlayerCode/mpv-tools/tree/master/scripts/modules.js)**  
-  Tons of pre-written, open source JavaScript modules which helps you rapidly create your own JS user scripts (including a very helpful [script config](https://github.com/VideoPlayerCode/mpv-tools/blob/master/scripts/modules.js/Options.js) system based on mpv's Lua `mp.options` API). All modules are free to use (and extend) in your own scripts!
-
 * **[webtorrent-mpv-hook](https://github.com/mrxdst/webtorrent-mpv-hook)**  
   Adds a hook that allows mpv to stream torrents. It also provides a osd overlay to show info/progress.
   
+* **VideoPlayerCode scripts** (see Install-Notes below)
 
+  * **[Blackbox](https://github.com/VideoPlayerCode/mpv-tools/)** - Advanced,
+    modular media browser, file manager and playlist manager for mpv.
+
+  * **[Colorbox](https://github.com/VideoPlayerCode/mpv-tools/)** - Apply color
+    correction presets.
+
+  * **[Gallerizer](https://github.com/VideoPlayerCode/mpv-tools/)** - Image
+    gallery autoloader for mpv.
+
+  * **[Leapfrog](https://github.com/VideoPlayerCode/mpv-tools/)**  - Effortlessly
+    jump through your playlist, with your own custom jump size and direction,
+    including the ability to jump randomly. Excellent when queuing lots of
+    images and using mpv as an image viewer.
+  
+  * **[JS Modules for developers](https://github.com/VideoPlayerCode/mpv-tools/tree/master/scripts/modules.js)**
+    Tons of pre-written, open source JavaScript modules which helps you
+    rapidly create your own JS user scripts (including a very helpful
+    [script config](https://github.com/VideoPlayerCode/mpv-tools/blob/master/scripts/modules.js/Options.js)
+    system based on mpv's Lua `mp.options` API). All modules are free to use
+    (and extend) in your own scripts!
+
+  **VideoPlayerCode Install-Notes**
+
+    * The VideoPlayerCode scripts and modules use options at the dir
+      ``~~/script-settings/`` (instead of the standard ``~~/script-opts/`` which
+      is used by the builtin ``mp.options.read_options``).
+  
+    * The original installation instructions for the scripts are outdated. To
+      install one of the VideoPlayerCode scripts, e.g. ``Blackbox.js``, do the
+      following:
+      * Inside your ``scripts`` dir create a dir ``Blackbox``, and into it copy
+        the file ``Blackbox.js`` from the original distribution, as well as the
+        directory ``modules.js`` (with all the files it contains).
+      * Inside the ``Blackbox`` dir: rename the file ``Blackbox.js`` to
+        ``main.js``, and rename the dir ``modules.js`` to ``modules``.
 
 
 ## Lua Scripts
