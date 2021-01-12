@@ -149,6 +149,9 @@ Scripts are usually placed in:
 * **[btfs-hook](https://github.com/aitet/mpv-btfs-hook)**  
   Allows streaming torrents using FUSE via btfs. 
 
+* **[btfs-script](https://gist.github.com/4c68bc40661b6701ca5fc6ce1157f192)**  
+  alternate btfs script (better than the other one)
+
 * **[channel mixer](https://gist.github.com/bitingsock/1e7ef04a151963b38e347a723d7e3201)**  
   A set of keybindings using a modifier (Shift or Ctrl) and the function keys (F8-F12) to can adjust the mixing level of surround channels on the fly.
 
