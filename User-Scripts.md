@@ -658,6 +658,9 @@ to be dynamically disabled without having to restart unlike the previous script.
 * **[subcorner](https://gist.github.com/dbe057a82d4f5c8348cb12a593356ec1)**  
   press a key to reveal the last subtitle line(s) (linux only). meant as a less distracting alternative to having them visible all the time. can also seek to the beginning of the current line like `sub-replay`
 
+* **[subcorner2](https://gist.github.com/aae2d66313e3e16a428008014e175a1c)**  
+  rewrite of `subcorner` using mpv's `sub-text` property to collect subtitles. loads faster and now works with streaming files. (cross-platform with no dependencies)
+
 * **[sub-cut](https://github.com/kelciour/mpv-scripts/blob/master/sub-cut.lua)**  
   Extract a part of the video as audio or video with subtitles.
 
