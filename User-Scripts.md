@@ -682,7 +682,7 @@ to be dynamically disabled without having to restart unlike the previous script.
 * **[sub-search](https://github.com/kelciour/mpv-scripts/blob/master/sub-search.lua)**  
   Search for phrase in subtitles and skip to it.
 
-* **[sub-select](https://github.com/CogentRedTester/mpv-sub-select)**
+* **[sub-select](https://github.com/CogentRedTester/mpv-sub-select)**  
   An advanced subtitle track selector that utilises the current audio language, and the language and titles of the subtitle tracks. 
 
 * **[sub-sentences](https://github.com/kelciour/mpv-scripts/blob/master/sub-sentences.lua)**  
