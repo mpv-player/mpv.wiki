@@ -386,6 +386,9 @@ Use KDE's KDialog to add files to playlist, subtitles to playing video or open U
 * **[mpv_discordRPC](https://github.com/cniw/mpv-discordRPC) *(alternative version)***  
   Discord Rich Presence integration for mpv Media Player. Added some features and support: Linux, MacOS and Windows.
 
+* **[mpv-discord](https://github.com/tnychn/mpv-discord)**  
+  A cross-platform Discord Rich Presence integration for mpv with no external dependencies. Consists of a Go binary for updating the presence and a Lua script for launching it.
+
 * **[mpv_frame_info](https://github.com/Kagami/mpv_frame_info)**  
   Show frame info, similar to ffdshow's OSD.
 
