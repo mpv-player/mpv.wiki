@@ -489,7 +489,7 @@ Ontop is only active during video playback. Ontop is automatically disabled duri
 to be dynamically disabled without having to restart unlike the previous script.
 
 * **[ontop-window](https://github.com/wishyu/mpv-ontop-window/blob/main/ontop-window.lua)**  
-  Disables the ontop property when in fullscreen, and enables it again when in window mode, if it was disabled. Heavily inspired by [ontop-window](https://github.com/mpv-player/mpv/blob/master/TOOLS/lua/ontop-playback.lua).
+  Disables the ontop property when in fullscreen, and enables it again when in window mode, if it was disabled. Heavily inspired by [ontop-playback](https://github.com/mpv-player/mpv/blob/master/TOOLS/lua/ontop-playback.lua).
 
 * **[open-anilist-page](https://github.com/ehoneyse/mpv-open-anilist-page)**  
   Opens the Anilist page that corresponds to the currently playing (anime) file.
