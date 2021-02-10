@@ -769,6 +769,9 @@ Use voice synthesis to read subtitles out-loud (Currently uses `say` on MacOS.  
 * **[Yomichampv](https://github.com/laelnasan/yomichampv)**  
   A simple solution for integration with Yomichan - a browser-based japanese dictionay.
 
+* **[youtube-download](https://github.com/cvzi/mpv-youtube-download)**  
+  Download youtube video or audio with one key press
+
 * **[youtube-quality](https://github.com/jgreco/mpv-youtube-quality)**  
   A menu for changing youtube video quality (ytdl-format) on the fly, as though you were using the web player.
 
