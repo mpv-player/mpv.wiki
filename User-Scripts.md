@@ -776,7 +776,7 @@ Use voice synthesis to read subtitles out-loud (Currently uses `say` on MacOS.  
   A menu for changing youtube video quality (ytdl-format) on the fly, as though you were using the web player.
 
 * **[youtube-search](https://github.com/CogentRedTester/mpv-scripts/blob/master/youtube-search.lua)**  
-  A script that allows users to search youtube and open results from within mpv. Requires a couple of my API scripts, along with curl and a personal youtube API key.
+  A script that allows users to search youtube and open results from within mpv. Requires a couple of extra API scripts, along with curl and a personal youtube API key.
 
 * **[youtube-upnext](https://github.com/cvzi/mpv-youtube-upnext)**  
   A menu for (auto) playing youtube's "up next"/recommended videos, that show up on the right side on the website.
