@@ -23,6 +23,12 @@ Scripts are usually placed in:
 * **[seek-show-position](https://github.com/stax76/mpv.net/blob/master/scripts/examples/seek-show-position.js)**  
   Shows the position and duration when seeking formatted as 70:00 / 80:00 instead the built in 01:10:00 / 01:20:00.
 
+* **[store-shaders](https://github.com/butterw/bShaders/blob/master/mpv/settings/scripts/store-shaders.js)**  
+  Store current glsl-shaders config on first run, this config will then be restored by subsequent calls.
+
+* **[switch-shader](https://github.com/butterw/bShaders/blob/master/mpv/settings/scripts/switch-shader.js)**  
+  Provide a switch to disable/restore shaders and vf filters.
+
 * **[takeSsSequence](https://github.com/Arieleg/mpv-takeSsSequence)**  
   Take a sequence of equispaced screenshots.
 
