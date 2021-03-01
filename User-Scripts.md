@@ -734,7 +734,7 @@ to be dynamically disabled without having to restart unlike the previous script.
 Automatically apply profiles to certain directories or files.
 
 * **[trim.lua](https://github.com/aerobounce/trim.lua)**  
-Create a trim of video files without transcoding. Utilizes ffprobe to fetch accurate keyframes.
+Adds trim mode for mpv — turn mpv into Lossless Audio / Video Editor.
 
 * **[total_playtime](https://github.com/oltodosel/mpv-scripts/blob/master/total_playtime.lua)**  
 Shows total playtime of current playlist.
