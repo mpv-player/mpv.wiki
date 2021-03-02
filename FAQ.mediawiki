@@ -414,3 +414,12 @@ profile-cond=container_fps > 1
 profile-cond=audio_codec and (container_fps == nil or container_fps == 1)
 # Replace this line with the options you want to apply
 ```
+
+== How do I rotate videos? ==
+
+Cycle through <code>video-rotate</code> values in 90° steps. Example for <code>input.conf</code>:
+
+```
+r cycle-values video-rotate 270 180 90 0
+t cycle-values video-rotate 90 180 270 0
+```
