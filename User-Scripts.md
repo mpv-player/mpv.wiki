@@ -49,12 +49,12 @@ Scripts are usually placed in:
   * **[Gallerizer](https://github.com/VideoPlayerCode/mpv-tools/)** - Image
     gallery autoloader for mpv.
 
-  * **[Leapfrog](https://github.com/VideoPlayerCode/mpv-tools/)**  - Effortlessly
+  * **[Leapfrog](https://github.com/VideoPlayerCode/mpv-tools/)** - Effortlessly
     jump through your playlist, with your own custom jump size and direction,
     including the ability to jump randomly. Excellent when queuing lots of
     images and using mpv as an image viewer.
   
-  * **[JS Modules for developers](https://github.com/VideoPlayerCode/mpv-tools/tree/master/scripts/modules.js)**
+  * **[JS Modules for developers](https://github.com/VideoPlayerCode/mpv-tools/tree/master/scripts/modules.js)** -
     Tons of pre-written, open source JavaScript modules which helps you
     rapidly create your own JS user scripts (including a very helpful
     [script config](https://github.com/VideoPlayerCode/mpv-tools/blob/master/scripts/modules.js/Options.js)
@@ -88,7 +88,7 @@ Scripts are usually placed in:
 * **[audio-balance](https://github.com/wiiaboo/mpv-scripts/blob/master/audio-balance.lua)**  
   Port of mpv's balance property to FFmpeg lavfi pan filter.
 
-* **[audio-dupe](https://gist.github.com/bitingsock/5e9714efff963c9689b0671d68f195ad)**
+* **[audio-dupe](https://gist.github.com/bitingsock/5e9714efff963c9689b0671d68f195ad)**  
   Runs a child process to play a second audio stream. Synced through named pipe. Recommend using with [cycle-adevice](https://gist.github.com/bitingsock/5e9714efff963c9689b0671d68f195ad) to change the output device of the parent process.
 
 * **[audio-file-keys](https://github.com/fbriere/mpv-scripts/blob/master/scripts/audio-file-keys.lua)**  
@@ -197,18 +197,18 @@ Scripts are usually placed in:
 * **[copy-permalink](https://gist.github.com/olejorgenb/a5194d9bc183dbe0bfb02aac18fe37f9)**  
   Copy `mpv --time=<current-position> <path-playing>` to clipboard. Useful for sharing when playing URLs.
 
-* **[copy-subtitle](https://github.com/linguisticmind/mpv-scripts/tree/master/copy-subtitle)**<br>
-  Copies currently displayed subtitle line to clipboard. Cross-platform (Mac, Windows, Linux)<br>
+* **[copy-subtitle](https://github.com/linguisticmind/mpv-scripts/tree/master/copy-subtitle)**  
+  Copies currently displayed subtitle line to clipboard. Cross-platform (Mac, Windows, Linux)  
   [Video demonstration](https://www.youtube.com/watch?v=b-5XOZpXZMg&t=1h8m16s)
 
-* **[copy-time](https://github.com/linguisticmind/mpv-scripts/tree/master/copy-time)**<br>
-  Copies current timecode in HH:MM:SS.MS format to clipboard. Cross-platform (Mac, Windows, Linux)<br>
-  Based on [Arieleg's mpv-copyTime](https://github.com/Arieleg/mpv-copyTime)<br>
+* **[copy-time](https://github.com/linguisticmind/mpv-scripts/tree/master/copy-time)**  
+  Copies current timecode in HH:MM:SS.MS format to clipboard. Cross-platform (Mac, Windows, Linux)  
+  Based on [Arieleg's mpv-copyTime](https://github.com/Arieleg/mpv-copyTime)  
   [Video demonstration](https://www.youtube.com/watch?v=b-5XOZpXZMg&t=1h9m37s)
 
-* **[copy-time-in-seconds](https://github.com/linguisticmind/mpv-scripts/tree/master/copy-time-in-seconds)**<br>
-  Copies current playback position in seconds with milliseconds to clipboard. Cross-platform (Mac, Windows, Linux)<br>
-  Based on [Arieleg's mpv-copyTime](https://github.com/Arieleg/mpv-copyTime)<br>
+* **[copy-time-in-seconds](https://github.com/linguisticmind/mpv-scripts/tree/master/copy-time-in-seconds)**  
+  Copies current playback position in seconds with milliseconds to clipboard. Cross-platform (Mac, Windows, Linux)  
+  Based on [Arieleg's mpv-copyTime](https://github.com/Arieleg/mpv-copyTime)  
   [Video demonstration](https://www.youtube.com/watch?v=b-5XOZpXZMg&t=1h9m37s)
 
 * **[crop](https://github.com/occivink/mpv-scripts#croplua)**  
@@ -247,7 +247,7 @@ Allows input.conf commands to be cycled through with keybinds.
 * **[locate-file](https://github.com/nimatrueway/mpv-locatefile-lua-script)**  
   Locate current media file on your OS file browser 
 
-* **[delogo](https://github.com/b4zz4/mpv-delogo)**
+* **[delogo](https://github.com/b4zz4/mpv-delogo)**  
  *** deprecated according to project page. tested and does not work.  
   It removes the logo of the channels in a video (press n)
 
@@ -445,10 +445,10 @@ Use KDE's KDialog to add files to playlist, subtitles to playing video or open U
 * **[mpv-ytdlAutoFormat](https://github.com/Samillion/mpv-ytdlautoformat)**  
   A simple mpv LUA script to auto change ytdl-format for Youtube and Twitch or the domains you desire, to 480p or the quality you desire.
 
-* **[mpv2anki](https://github.com/SenneH/mpv2anki)**
+* **[mpv2anki](https://github.com/SenneH/mpv2anki)**  
 A simple way to add notes to Anki with Audio, screenshots and/or subtitles, with few dependencies.
 
-* **[mpvacious](https://github.com/Ajatt-Tools/mpvacious)**
+* **[mpvacious](https://github.com/Ajatt-Tools/mpvacious)**  
 Make subs2srs-style Anki cards with automatically generated audio-clips and snapshots. Media files are saved in `ogg/opus` and `webp` formats to save space on AnkiWeb.
 
 * **[mpvSockets](https://github.com/wis/mpvSockets)**  
@@ -532,8 +532,8 @@ to be dynamically disabled without having to restart unlike the previous script.
 * **[osc-style](https://github.com/422658476/MPV-EASY-Player/tree/master/mpv-easy-data/osc-style)**  
   Change the mpv osc to a more beautiful and practical look, which is the osc theme feature, a variety of styles to choose from,this is a [tutorial and a preview](https://github.com/422658476/MPV-EASY-Player#%E7%9C%8B%E5%88%B0%E4%B8%8A%E9%9D%A2%E5%9B%BE%E4%B8%8A%E8%BF%99%E4%BA%9Bosc%E6%A0%B7%E5%BC%8F%E4%BA%86%E5%90%97%E5%AE%83%E4%BB%AC%E4%B8%8D%E4%BB%85%E5%8F%AF%E4%BB%A5%E5%AD%98%E5%9C%A8%E4%BA%8Empv-easy-player%E4%B8%AD%E4%BD%A0%E4%BD%BF%E7%94%A8%E7%9A%84mpv%E7%9A%84osc%E4%B9%9F%E5%8F%AF%E4%BB%A5%E5%8F%98%E6%88%90%E8%BF%99%E6%A0%B7).
 
-* **[osc-show-hide-hotkey](https://github.com/linguisticmind/mpv-scripts/tree/master/osc-show-hide-hotkey)**<br>
-  Toggles the on-screen controller with a hotkey<br>
+* **[osc-show-hide-hotkey](https://github.com/linguisticmind/mpv-scripts/tree/master/osc-show-hide-hotkey)**  
+  Toggles the on-screen controller with a hotkey  
   [Video demonstration](https://www.youtube.com/watch?v=b-5XOZpXZMg&t=1h7m17s)
 
 * **[osd-bar](https://github.com/422658476/MPV-EASY-Player/blob/master/portable-data/scripts/osd-bar.lua)**  
@@ -551,7 +551,7 @@ to be dynamically disabled without having to restart unlike the previous script.
 * **[peerflix-hook](https://gist.github.com/ekisu/bba287693830055a6bad90081c1ad4e2)**  
   Allows streaming of magnet links using peerflix, similar to youtube-dl.
 
-* **[mpv-peerflix-hook](https://github.com/noctuid/mpv-peerflix-hook)**
+* **[mpv-peerflix-hook](https://github.com/noctuid/mpv-peerflix-hook)**  
   Alternate version of the above gist that works with multiple running peerflix instances and only kills the correct peerflix instance when exiting.
 
 * **[webtorrent-hook](https://github.com/noctuid/mpv-webtorrent-hook)**  
