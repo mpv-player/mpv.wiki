@@ -176,6 +176,9 @@ Scripts are usually placed in:
 * **[copyTime](https://github.com/Arieleg/mpv-copyTime)**  
   Get the current time of the video and copy it to the clipboard with the format HH:MM:SS.MS .
 
+* **[copy-paste-URL](https://github.com/zenyd/mpv-scripts)**  
+  Paste URLs directly from clipboard into mpv
+
 * **[Tcl/Tk context menu](https://gist.github.com/avih/bee746200b5712220b8bd2f230e535de)**  
   Configurable context-menu based on Tcl/Tk, for *nix/Windows and probably macOS too.
 
