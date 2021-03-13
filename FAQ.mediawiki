@@ -8,7 +8,7 @@ There are some [https://github.com/mpv-player/mpv/wiki/Applications-using-mpv#gu
 
 [https://en.wikipedia.org/wiki/Screen_tearing Tearing] is a very annoying artifact that makes it look like the video has a horizontal line across the video. The video isn’t properly joining on that line. The line can be fixed or moving. Sometimes it’s not a line, but a bunch of blocks. It can be unnoticeable if there is no movement, but very apparent if the camera moves e.g. at low speed.
 
-Tearing is generally not something a video player can do anything about. It depends on the hardware, drivers, the video output selected in mpv (VO), and possibly the desktop environment / compositor.
+Tearing is generally not something a video player can do anything about. It depends on the hardware, drivers, the video output selected in mpv (VO), and possibly the desktop environment/compositor.
 
 Changing the compositor settings can sometimes help with tearing.
 
@@ -19,6 +19,17 @@ Never seen it tearing.
 === Windows ===
 
 Windows uses the native d3d11 backend by default now. If you experience problems, try playing with any of the <code>--d3d11-...</code> options.
+
+Use <code>--d3d11-adapter=help</code> to see the description name of all GPU in your system.  
+<pre>Example;
+Available D3D11 adapters:
+description: Intel(R) HD Graphics 630
+description: NVIDIA GeForce GTX 1080 Ti
+description: AMD Radeon RX 5700 XT
+description: Radeon (TM) RX 470 Graphics
+description: Microsoft Basic Render Driver
+</pre>
+Windows always use IntelHD as default when you are using Intel with i-GPU Processor, you can try switching to another GPU for utilize D3D11 rendering, <code>--vo=gpu</code>, <code>--gpu-api=d3d11</code>, <code>--d3d11-adapter=...</code>. Example; <code>--d3d11-adapter=Radeon (TM) RX 470 Graphics</code>.
 
 You can try forcing other backends with <code>--gpu-context=</code>. <code>dxinterop</code> seems to perform best generally (might be outdated), but it will crash randomly with some older buggy Intel drivers. The deprecated <code>--vo=direct3d</code> should roughly behave like <code>--angle-renderer=d3d9</code>, but may be faster due to using fixed-function legacy APIs (but does not support hardware decoding without copy-back).
 
@@ -42,7 +53,7 @@ export __GL_YIELD=USLEEP</pre></li>
 
 === X11/Nvidia with PRIME ===
 
-If your Xorg-server is older than ABI version 23, or your kernel is older than version 4.5, or your nvidia driver is not up to date, then you will inevitably get tearing due to the lack of [https://devtalk.nvidia.com/default/topic/957814/linux/prime-and-prime-synchronization/1 PRIME buffer synchronisation]. You cannot fix this tearing with any of the other methods described on this page. Assume fetal position and cry, or switch to using your Intel GPU instead.
+If your Xorg-server is older than ABI version 23, or your kernel is older than version 4.5, or your Nvidia driver is not up to date, then you will inevitably get tearing due to the lack of [https://devtalk.nvidia.com/default/topic/957814/linux/prime-and-prime-synchronization/1 PRIME buffer synchronization]. You cannot fix this tearing with any of the other methods described on this page. Assume the fetal position and cry, or switch to using your Intel GPU instead.
 
 === X11/Intel ===
 
@@ -78,7 +89,7 @@ Unfortunately, this can cause stability issues - GL applications sometimes rando
 
 == Recommended GPU hardware ==
 
-Since mpv normally renders video with shaders rather than fixed function video hardware (it does that for the sake of quality and consistency), the GPU hardware and the quality of its drivers is very important for mpv to function well.
+Since mpv normally renders video with shaders rather than fixed-function video hardware (it does that for the sake of quality and consistency), the GPU hardware and the quality of its drivers is very important for mpv to function well.
 
 We're only portraying the situation on Linux. The author doesn't know the situation on Windows. Apple is completely incompetent and evil in the graphics area, please don't buy their products. Most notably, mpv still uses portable APIs on macOS, which Apple has declared deprecated and which are seemingly only updated to continuously ruin performance.
 
@@ -88,19 +99,19 @@ These seem to work pretty well. There are some consistent issues, but there is h
 
 === amdgpu-pro (closed source) ===
 
-Unknown. Might work well, but may cause additional problems in theory. Since open source amdgpu drivers work pretty well (and supposedly better than amdgpu-pro in some cases), it's possible that they only provide an additional source of problems.
+Unknown. Might work well, but may cause additional problems in theory. Since open-source amdgpu drivers work pretty well (and supposedly better than amdgpu-pro in some cases), it's possible that they only provide an additional source of problems.
 
 In any case, you can switch to amdgpu drivers without losing much.
 
 === Intel ===
 
-Their hardware is relatively weak, and their drivers are chaotic. If you manage to pick the right driver versions, things will probably work very well up to medium settings. However, there are frequent problems (some of them seemingly never being fixed), and it is known that driver release versions have bugs not present in git. Also, they always start new drivers instead of improving what they have, which will make your life as Intel user stressful.
+Their hardware is relatively weak, and their drivers are chaotic. If you manage to pick the right driver versions, things will probably work very well up to medium settings. However, there are frequent problems (some of them seemingly never being fixed), and it is known that driver release versions have bugs not present in git. Also, they always start new drivers instead of improving what they have, which will make your life as an Intel user stressful.
 
 Not recommended. However, if your PC is a laptop, you should probably prefer pure Intel over hybrid graphics, at least at this time.
 
 === Nvidia ===
 
-No. Their hardware may be pretty good, but their drivers are problematic. They are closed source and tend to replace system libraries at installation. In addition, they tend to be behind the open source APIs (for example, there is still no presentation feedback at all in their GL implementation). Nvidia drivers also seem to cause frequent system stability problems. There are weird quirks like huge user-noticeable timeouts at initialization, which shouldn't exist at all.
+No. Their hardware may be pretty good, but their drivers are problematic. They are closed source and tend to replace system libraries at installation. In addition, they tend to be behind the open-source APIs (for example, there is still no presentation feedback at all in their GL implementation). Nvidia drivers also seem to cause frequent system stability problems. There are weird quirks like huge user-noticeable timeouts at initialization, which shouldn't exist at all.
 
 While Nvidia used to be recommended in the past (at least by the author), it keeps getting worse.
 
@@ -108,7 +119,7 @@ While Nvidia used to be recommended in the past (at least by the author), it kee
 
 Why would you buy a device that was designed to spy on you for the purpose of making megacorps even richer? That's kind of stupid, you know.
 
-Anyway, all mobile GPUs are bad, both in the hardware implementation, drivers, and the fact that mobile devices are not very powerful, unless you're fine with them draining your battery in minutes. Mobile GPUs can be fairly efficient if you use their fixed function video decoding & rendering pipeline, but mpv does not attempt to do so.
+Anyway, all mobile GPUs are bad, both in the hardware implementation, drivers, and the fact that mobile devices are not very powerful unless you're fine with them draining your battery in minutes. Mobile GPUs can be fairly efficient if you use their fixed-function video decoding & rendering pipeline, but mpv does not attempt to do so.
 
 === ARM/Linux ===
 
@@ -135,17 +146,17 @@ Use <code>--force-window</code>.
 
 Apparently, some screensavers do not use standard APIs, and require weird mechanisms in ALL software that needs to inhibit the screensaver. I guess their thinking was, "there is a very popular way to inhibit the screensaver that we interoperate with well, so let's go out of our way to put a stop to that." These do not sound to me like people whose software you should trust on your computer.
 
-See for example: https://www.jwz.org/xscreensaver/faq.html#dvd
+See for example https://www.jwz.org/xscreensaver/faq.html#dvd
 
 Joke (?) aside, if you need to run xscreensaver-command (for XScreenSaver) or xdg-screensaver (for GNOME?), you can write a Lua script to do so. Also see: https://mpv.io/manual/master/#disabling-screensaver
 
 == I use GNOME Wayland and I have x/y/z problem! ==
 
-In the past, mutter's wayland compositor had several serious issues, but these have largely been fixed now and mpv playback works well. There are still some minor issues however.
+In the past, mutter's wayland compositor had several serious issues, but these have largely been fixed now and mpv playback works well. There are still some minor issues, however.
 
 <ul>
-<li>GNOME wayland does not support the [https://gitlab.gnome.org/GNOME/mutter/issues/20 zwp idle inhibit manager protocol]. This means that screen blanking will occur during video playblack depending on the user's settings. There is a [https://gitlab.gnome.org/GNOME/mutter/-/merge_requests/111 merge request] in progress for adding this. A workaround is to use launch mpv with the gnome-specific <code>gnome-session-inhibit</code> command.
-<li>GNOME wayland has no server side decorations because they do deliberately do not support the [https://gitlab.gnome.org/GNOME/mutter/issues/217 xdg-decoration protocol]. mpv does have pseudo client side decorations (via the osc) if it is compiled with lua support which will automatically activate if it is detected that the compositor does not support xdg-decoration. The author of this document does personally prefer server side decorations, but in terms of functionality, nothing is seriously lost.
+<li>GNOME wayland does not support the [https://gitlab.gnome.org/GNOME/mutter/issues/20 zwp idle inhibit manager protocol]. This means that screen blanking will occur during video playback depending on the user's settings. There is a [https://gitlab.gnome.org/GNOME/mutter/-/merge_requests/111 merge request] in progress for adding this. A workaround is to use launch mpv with the gnome-specific <code>gnome-session-inhibit</code> command.
+<li>GNOME wayland has no server-side decorations because they do deliberately do not support the [https://gitlab.gnome.org/GNOME/mutter/issues/217 xdg-decoration protocol]. mpv does have pseudo-client-side decorations (via the osc) if it is compiled with lua support which will automatically activate if it is detected that the compositor does not support xdg-decoration. The author of this document does personally prefer server-side decorations, but in terms of functionality, nothing is seriously lost.
 </ul>
 
 == NVIDIA and Wayland ==
@@ -154,7 +165,7 @@ NVIDIA is a terrible company that Linux users should stop supporting. Until then
 
 == Should I use X11 or Wayland? ==
 
-mpv will support X11 and Wayland until the end of civilization (well maybe there will be a new windowing system before then). Provided you have working drivers/hardware (i.e. not [https://github.com/mpv-player/mpv/wiki/FAQ#NVIDIA_and_Wayland NVIDIA]) and aren't using some broken window manager/compositor, the X11 and Wayland backends should perform equally well. Any advantages one has over the other one has to do with the windowing system itself. You can just pick whichever implementation you like better.
+mpv will support X11 and Wayland until the end of civilization (well maybe there will be a new windowing system before then). Provided you have working drivers/hardware (i.e. not [https://github.com/mpv-player/mpv/wiki/FAQ#NVIDIA_and_Wayland NVIDIA]) and aren't using some broken window manager/compositor, the X11 and Wayland backends should perform equally well. Any advantages one has over the other one have to do with the windowing system itself. You can just pick whichever implementation you like better.
 
 mpv does its best to be independent of specific desktop environments and compositors, so we only support upstream wayland-protocols and not other desktop specific libraries or compositor specific protocols. Certain wayland compositors only support certain wayland-protocols, so they may not have every feature the mpv wayland backend supports. Here's a quick list of some notable protocols mpv uses and what compositors support what.
 
@@ -166,7 +177,7 @@ mpv does its best to be independent of specific desktop environments and composi
 
 == What's the difference between opengl-hq, gpu-hq, etc.? ==
 
-The VO (video output) using GPU shader based rendering was renamed and updated a few times. Currently, the following things hold true:
+The VO (video output) using GPU shader-based rendering was renamed and updated a few times. Currently, the following things hold true:
 
 * --vo=gpu is essentially the default (replaces --vo=opengl)
 * --profile=gpu-hq is for selecting a preset with advanced scaling and so on (replaces --vo=opengl-hq and --profile=opengl-hq)
@@ -176,7 +187,7 @@ The VO (video output) using GPU shader based rendering was renamed and updated a
 
 * use --hwdec=auto or --hwdec=auto-copy instead of anything else
 * make sure all hwdec backends are compiled in
-* make sure the file you're playing can be hardware decoded at all (this is for example not the case with 10 bit h264 video)
+* make sure the file you're playing can be hardware decoded at all (this is for example not the case with 10-bit h264 video)
 * some codecs need to be explicitly enabled with --hwdec-codecs
 
 == I'm using vo=vaapi or vo=vdpau, but there are problems ==
@@ -189,7 +200,7 @@ In some cases, using them might be justified for performance (they might use a h
 
 == Video on RPI doesn't work, or is too slow ==
 
-You need to build FFmpeg with mmal support - this is not enabled by default in FFmpeg. mpv also needs to be compiled with mmal, and the Broadcom firmware libEGL. Otherwise hardware decoding and scaling cannot be enabled.
+You need to build FFmpeg with mmal support - this is not enabled by default in FFmpeg. mpv also needs to be compiled with mmal, and the Broadcom firmware libEGL. Otherwise, hardware decoding and scaling cannot be enabled.
 
 You can check whether the FFmpeg (libavcodec) linked to mpv is built with mmal with <code>mpv --hwdec=help|grep mmal</code>. Before mpv 0,.28, this might have been called <code>rpi</code> instead of <code>mmal</code>, and the hwdec help output does not indicate whether FFmpeg actually was built with support. If the output is empty, FFmpeg was not correctly built. You can check whether mpv was built with mmal with <code>mpv --vo=help|grep rpi</code>.
 
@@ -247,7 +258,7 @@ For mp4 1080p video (3770k) and webm audio (149k, opus @160k):
 You can also use the special aliases '''bestvideo''' and '''bestaudio''', and also use conditionals. (See '''youtube-dl --help''' for a full documentation). As an example, if you always want to use the best video stream but only up to 1440p - and falling back to the best single-file format when not playing DASH streams - you can use something like this:
 
 <pre>ytdl-format=bestvideo[height<=?1440]+bestaudio/best</pre>
-== How can I change volume using the mouse wheel? ==
+== How can I change the volume using the mouse wheel? ==
 
 By default, volume is changed by scrolling horizontally. If you want to use vertical scrolling for that (rather than seeking), put this in your <code>input.conf</code>:
 
@@ -262,7 +273,7 @@ Run mpv in [http://mpv.io/manual/master/#options-input-test input test mode]:
 
 == Is FFmpeg or Libav preferred for use with mpv? ==
 
-Generally FFmpeg, simply because it has more features. Don't expect subtitles to work on Libav. Libav support may be broken at times, because they did not yet add certain FFmpeg API changes which mpv relies on.
+Generally, FFmpeg simply because it has more features. Don't expect subtitles to work on Libav. Libav support may be broken at times because they did not yet add certain FFmpeg API changes which mpv relies on.
 
 Do not confuse Libav with e.g. libavcodec. libavcodec is a library that is provided by both the FFmpeg and Libav projects. Their APIs are almost the same, with subtle differences.
 
@@ -289,7 +300,7 @@ With mpv 0.18.1, volume control was forced to softvol, and the <code>--softvol</
 
 It is recommended that you use a separate, non-mpv key binding to control your global volume.
 
-If you want the old behavior, you have to switch you key-bindings manually to the audio output volume controls:
+If you want the old behavior, you have to switch your key-bindings manually to the audio output volume controls:
 
 * open your input.conf (see [https://mpv.io/manual/master/#files here] for default location)
 * add the following lines:
@@ -305,7 +316,7 @@ If you want the old behavior, you have to switch you key-bindings manually to th
 
 You can also grab all volume bindings from the [https://raw.githubusercontent.com/mpv-player/mpv/master/etc/input.conf default input.conf] to change all <code>volume</code> bindings.
 
-Note this this also works on other audio outputs and platforms. Which kind of volume <code>ao-volume</code> controls depends entirely on the audio API. Some APIs make it the global system volume, some make it per-client or per-stream private volume.
+Note this also works on other audio outputs and platforms. Which kind of volume <code>ao-volume</code> controls depends entirely on the audio API. Some APIs make it the global system volume, some make it per-client or per-stream private volume.
 
 For technically inclined people: there was also a branch adding change that would have allowed to change all key bindings with a single option, but it hasn’t proven popular so far: https://github.com/mpv-player/mpv/commit/7621a028bf555c9ed0430501bc6eac2fa204114c
 
@@ -343,7 +354,7 @@ The reason for the stream cache removal was that it mainly wasted memory, reduce
 
 == On Windows, why does mpv.exe not attach to the console and what does mpv.com do? ==
 
-This is a limitation of the Windows platform. There are two so-called subsystems on Windows: the GUI subsystem and the CLI subsystem. A Windows executable can only use one of them. If a program uses the CLI subsystem, it can attach to the console, print messages there and receive input. However, such a program will always open a console window of its own if it is not already being run from one. A program using the GUI subsystem on the other hand will not attach to the console it is being called from, and control will immediately return to the command prompt. To work around that limitation, mpv has a separate executable, called mpv.com, which uses the CLI subsystem and redirects input and output for mpv.exe. Since Windows looks for executables with the .com suffix first (by default; defined by the %PATHEXT% variable), just typing mpv without a suffix on the command prompt will run mpv.com and you will get console output as expected.
+This is a limitation of the Windows platform. There are two so-called subsystems on Windows: the GUI subsystem and the CLI subsystem. A Windows executable can only use one of them. If a program uses the CLI subsystem, it can attach to the console, print messages there, and receive input. However, such a program will always open a console window of its own if it is not already being run from one. A program using the GUI subsystem on the other hand will not attach to the console it is being called from, and control will immediately return to the command prompt. To work around that limitation, mpv has a separate executable, called mpv.com, which uses the CLI subsystem and redirects input and output for mpv.exe. Since Windows looks for executables with the .com suffix first (by default; defined by the %PATHEXT% variable), just typing mpv without a suffix on the command prompt will run mpv.com and you will get console output as expected.
 
 == How do I automatically play the next file in the folder? ==
 
@@ -363,9 +374,9 @@ Supporting both languages for a time would be theoretically possible. But it wou
 
 RAR is an archive file format like zip. It is proprietary and there is not much code around that can handle it fully. Everyone should use the 7zip format instead - there is no reason to use rar. The time of proprietary file formats designed to sell software that handles it ought to be over. RAR is basically a relic of the past.
 
-Multimedia related, it is unfortunately somewhat common to distribute large video files in uncompressed multi-volume RAR archives. This is almost the absolutely worst way to distribute media anyone could come up with. It's stupid because it requires support in every media player (limiting your choices), _will_ be inefficient in some ways, and is an absolutely unnecessary relic from the past, where it was stupid too. Apparently the people creating these live in the past.
+Multimedia related, it is unfortunately somewhat common to distribute large video files in uncompressed multi-volume RAR archives. This is almost the absolutely worst way to distribute media anyone could come up with. It's stupid because it requires support in every media player (limiting your choices), _will_ be inefficient in some ways, and is an absolutely unnecessary relic from the past, where it was stupid too. Apparently, the people creating these live in the past.
 
-It is somewhat expected from media players to handle these. mpv currently does so through libarchive. Unfortunately its support for multi-volume archives is not very good.
+It is somewhat expected from media players to handle these. mpv currently does so through libarchive. Unfortunately, its support for multi-volume archives is not very good.
 
 Please do not report bugs about this to mpv. Pester libarchive for better uncompressed/multi-volume RAR support instead.
 
@@ -373,7 +384,7 @@ mpv before release 0.30.0 had some special code for uncompressed RAR for this pu
 
 == Why is there no DVD/Bluray menu support? And DVD/BD support in general. ==
 
-DVD menu support existed since early times, but was removed because it was a maintenance nightmare. It affected unrelated parts of the player deeply, and prevented improving more important features. In addition, it never worked well. Later, DVD menu support was added again using rewritten code (and then Bluray menu support). However, despite the rewrite, it still affected the player core (preventing improvements in other areas), and it still did not work well.
+DVD menu support existed since early times but was removed because it was a maintenance nightmare. It affected unrelated parts of the player deeply and prevented improving more important features. In addition, it never worked well. Later, DVD menu support was added again using rewritten code (and then Bluray menu support). However, despite the rewrite, it still affected the player core (preventing improvements in other areas), and it still did not work well.
 
 The opinion of the developers is that menu support is cursed, and not worth implementing anyway. In addition to the monumental effort required to make it work well, only very few users benefit from it. It is a fact that playing DVDs/BDs gives a much better user experienced when ripped to files, which precludes menu support.
 
@@ -385,15 +396,15 @@ If you are a developer and want to improve DVD/BD support in mpv, you are welcom
 
 The relation between the two projects is mostly historic. They should be considered two separate projects. mpv and MPlayer are different software, incompatible to each other. There is no overlap in developers and other project members between MPlayer and mpv. mpv is not a drop-in replacement for MPlayer, and the command line switches and behavior are different.
 
-MPlayer users should not expect that mpv is in any way similar to it. Both are CLI video players, and have common roots, but in some areas there are radical differences. An old and outdated summary of changes can be found here: https://github.com/mpv-player/mpv/blob/master/DOCS/mplayer-changes.rst
+MPlayer users should not expect that mpv is in any way similar to it. Both are CLI video players and have common roots, but in some areas, there are radical differences. An old and outdated summary of changes can be found here: https://github.com/mpv-player/mpv/blob/master/DOCS/mplayer-changes.rst
 
 mpv is based on MPlayer's code. At first, there was the mplayer2 project, which forked away from MPlayer roughly in 2008, and went different ways from it. (It was renamed to mplayer2 only a few years later, causing general confusion.) In 2012, some newer developers, who joined mplayer2 development around 2011, forked mplayer2 again. This second fork was then renamed to mpv.
 
-The reason for this fork was disagreement over the direction of development. While MPlayer focuses on maintenance and not breaking old code and features, mpv wanted to go into the other direction, modernization. This included merciless removal of code/features that were not considered worth maintaining due to being obscure and unused, or rewriting existing code to clean it up and to reduce bugs. Reducing maintenance burden by replacing MPlayer code with FFmpeg mechanisms was also a priority. mplayer2 was stuck between those positions - first going for mpv's direction, but then remaining stagnant with slow development. The mplayer2 project soon went inactive after the mpv fork, and is completely gone today.
+The reason for this fork was disagreement over the direction of development. While MPlayer focuses on maintenance and not breaking old code and features, mpv wanted to go into the other direction, modernization. This included merciless removal of code/features that were not considered worth maintaining due to being obscure and unused or rewriting existing code to clean it up and to reduce bugs. Reducing maintenance burden by replacing MPlayer code with FFmpeg mechanisms was also a priority. mplayer2 was stuck between those positions - first going for mpv's direction, but then remaining stagnant with slow development. The mplayer2 project soon went inactive after the mpv fork, and is completely gone today.
 
 We consider mpv's radical approach successful, making the code easier to work with, removing bugs, and making it easier to add new features. We added modern features wanted by users in exchange for removing large amounts of features barely anyone used anymore.
 
-One result is that mpv development has nothing to do with MPlayer development anymore. They are completely separate projects. The mplayer2 period might have contributed to the relative isolation between the two projects. After all these years of going separate directions, merging MPlayer and mpv back into one project wouldn't make sense.
+One result is that mpv development has nothing to do with MPlayer development anymore. They are completely separate projects. The mplayer2 period might have contributed to the relative isolation between the two projects. After all these years of going in separate directions, merging MPlayer and mpv back into one project wouldn't make sense.
 
 == How do I create a Conditional auto profile that applies to all videos (or all audio)? ==
 
