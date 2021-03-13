@@ -164,6 +164,9 @@ Scripts are usually placed in:
 * **[chapterskip](https://github.com/po5/chapterskip)**  
   Automatically skip chapters based on title.
 
+* **[censor](https://github.com/zenyd/mpv-scripts)**  
+  Skip over parts of videos you don't want (others) to view
+
 * **[composition guides](https://github.com/Ares-0/mpv-composition-guides)**  
   Overlay basic composition guides onto your video.
 
