@@ -29,7 +29,7 @@ description: AMD Radeon RX 5700 XT
 description: Radeon (TM) RX 470 Graphics
 description: Microsoft Basic Render Driver
 </pre>
-Windows always use IntelHD as default when you are using Intel with i-GPU Processor, you can try switching to another GPU for utilize D3D11 rendering, <code>--vo=gpu</code>, <code>--gpu-api=d3d11</code>, <code>--angle-renderer=auto</code>, <code>--d3d11-adapter=...</code>. Example; <code>--d3d11-adapter=Radeon (TM) RX 470 Graphics</code>.
+Windows always use IntelHD as default when you are using Intel with i-GPU Processor, you can try switching to another GPU for utilize D3D11 rendering, <code>--vo=gpu</code>, <code>--gpu-api=d3d11</code>, <code>--angle-renderer=auto</code>, <code>--d3d11-adapter=...</code>, <code>--d3d11-sync-interval=1</code>. Example; <code>--d3d11-adapter=Radeon (TM) RX 470 Graphics</code>.
 
 You can try forcing other backends with <code>--gpu-context=...</code>. <code>dxinterop</code> seems to perform best generally (might be outdated), but it will crash randomly with some older buggy Intel drivers. The deprecated <code>--vo=direct3d</code> should roughly behave like <code>--angle-renderer=d3d9</code>, but may be faster due to using fixed-function legacy APIs (but does not support hardware decoding without copy-back).
 
