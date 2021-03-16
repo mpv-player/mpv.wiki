@@ -480,6 +480,10 @@ Choose one;                        # use "mobius" or "reinhard" or "hable" or "b
 --gamut-clipping
 # Similar to Reinhard but preserves both dark and bright details better (slightly sigmoidal), at the cost of slightly darkening/desaturating everything. Developed by John Hable for use in video games.
 ```
+You can change the parameter by yourself
+
+== Player freezing when switching to fullscreen? ==
+Try add line <code>angle-flip=no</code> or <code>d3d11-flip=no</code> for D3D11 backend.
 
 == How is mpv related to MPlayer? ==
 
