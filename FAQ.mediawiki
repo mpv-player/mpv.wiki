@@ -508,14 +508,14 @@ The following profiles (added to your config file) should automatically apply to
 ```
 # This (should) apply to all videos
 [video]
-profile-cond=container_fps > 1
+profile-cond=vid and not get("current-tracks/video/albumart")
 # Replace this line with the options you want to apply
 ```
 
 ```
 # This (should) apply to all audio
 [audio]
-profile-cond=audio_codec and (container_fps == nil or container_fps == 1)
+profile-cond=not vid or get("current-tracks/video/albumart")
 # Replace this line with the options you want to apply
 ```
 
