@@ -18,7 +18,7 @@ Never seen it tearing.
 
 === Windows ===
 
-Windows uses the native d3d11 backend by default now. If you experience problems, try playing with any of the <code>--d3d11-...</code> options.
+Windows uses the native d3d11 backend by default now. If you experience problems, try playing with any of the <code>--d3d11-...</code> options.https://mpv.io/manual/master/#options-d3d11-exclusive-fs.
 
 Use <code>--d3d11-adapter=help</code> to see the description name of all GPU in your system.  
 <pre>Example;
@@ -31,7 +31,7 @@ description: Microsoft Basic Render Driver
 </pre>
 Windows always use IntelHD as default when you are using Intel with i-GPU Processor, you can try switching to another GPU for utilize D3D11 rendering, <code>--vo=gpu</code>, <code>--gpu-api=d3d11</code>, <code>--angle-renderer=auto</code>, <code>--d3d11-adapter=...</code>, <code>--d3d11-sync-interval=1</code>. Example; <code>--d3d11-adapter=Radeon (TM) RX 470 Graphics</code>.
 
-You can try forcing other backends with <code>--gpu-context=...</code>. <code>dxinterop</code> seems to perform best generally (might be outdated), but it will crash randomly with some older buggy Intel drivers. The deprecated <code>--vo=direct3d</code> should roughly behave like <code>--angle-renderer=d3d9</code>, but may be faster due to using fixed-function legacy APIs (but does not support hardware decoding without copy-back).
+You can try forcing other backends with <code>--gpu-context=...</code>. <code>dxinterop</code> seems to perform best generally (might be outdated), but it will crash randomly with some older buggy Intel drivers. The deprecated <code>--vo=direct3d</code> should roughly behave like <code>--angle-renderer=d3d9</code>, but may be faster due to using fixed-function legacy APIs (but does not support hardware decoding without copy-back). https://mpv.io/manual/master/#options-angle-d3d11-feature-level
 
 === X11/Nvidia ===
 
@@ -404,12 +404,12 @@ See https://mpv.io/manual/master/#video-filters-format, https://mpv.io/manual/ma
                                   # use colorlevels "limited" or "auto"
                                   # use light "709-1886" or "hlg" or "gamma1.2" or "display" or "auto"
 
---video-output-levels=limited     # limited range [(16-235 per component), TV and studio levels]
+--video-output-levels=limited     # Limited range [(16-235 per component), TV and studio levels]
 --target-trc=bt.1886              # Use "pq" or "srgb" or "bt.1886"
 --target-prim=auto
 --dither-depth=auto               # Use "auto" or "8"/"10" depending on your display bitdepth
 
-# For PC just change "colorlevels=full or auto" and "video-output-levels=full or limited or auto"
+# For PC just change "colorlevels=full or auto" and "--video-output-levels=full or limited or auto"
 ```
 
 ```
@@ -420,12 +420,12 @@ See https://mpv.io/manual/master/#video-filters-format, https://mpv.io/manual/ma
                                   # use colorlevels "limited" or "auto"
                                   # use light "709-1886" or "hlg" or "gamma1.2" or "display" or "auto"
 
---video-output-levels=limited     # limited range [(16-235 per component), TV and studio levels]
+--video-output-levels=limited     # Limited range [(16-235 per component), TV and studio levels]
 --target-trc=bt.1886              # Use "pq" or "srgb" or "bt.1886"
 --target-prim=auto
 --dither-depth=auto               # Use "auto" or "8" depending on your display bitdepth
 
-# For PC just change "colorlevels=full or auto" and "video-output-levels=full or limited or auto"
+# For PC just change "colorlevels=full or auto" and "--video-output-levels=full or limited or auto"
 ```
 
 ```
@@ -436,13 +436,36 @@ See https://mpv.io/manual/master/#video-filters-format, https://mpv.io/manual/ma
                                   # use colorlevels "limited" or "auto"
                                   # use light "709-1886" or "hlg" or "gamma1.2" or "display" or "auto"
 
---video-output-levels=limited     # limited range [(16-235 per component), TV and studio levels]
+--video-output-levels=limited     # Limited range [(16-235 per component), TV and studio levels]
 --target-trc=pq                   # Use "pq" or "srgb" or "bt.1886"
 --target-prim=auto                # Use "bt.2020" or "bt.709" or "adobe" or "dci-p3" or "auto"
 --dither-depth=auto               # Use "auto" or "8"/"10"/"12"/"14"/"16" depending on your display bitdepth
 
-# For PC just change "colorlevels=full or auto" and "video-output-levels=full or limited or auto"
+# For PC just change "colorlevels=full or auto" and "--video-output-levels=full or limited or auto"
+
+
 ```
+
+```
+# This (might) practice to Apple TV
+--vf=format=colormatrix=bt.709:colorlevels=limited:primaries=apple:light=709-1886:gamma=1.8
+                                  # use colormatrix "bt.709" or "bt.2020-cl" or "bt.2020-ncl" or "bt.709" or "smpte-240m" or "auto"
+                                  # use primaries "bt.601-625" or "bt.601-525" or "bt.709" or "bt.2020" or "adobe" or "dci-p3" or "linear" or "auto"
+                                  # use colorlevels "limited" or "auto"
+                                  # use light "709-1886" or "hlg" or "gamma1.2" or "display" or "auto"
+                                  # use gamma "gamma1.8" or "gamma2.0" or "gamma2.2" or "linear" or "bt.1886" or "srgb" or "pq" or "auto"
+
+--video-output-levels=limited     # Limited range [(16-235 per component), TV and studio levels]
+--gamma-auto                      # Automatically corrects the gamma value depending on ambient lighting conditions
+--target-prim=apple               # Use "apple" or "bt.601-625" or "bt.601-525" or "bt.709" or "bt.2020" or "adobe" or "dci-p3" or "auto"
+--dither-depth=auto               # Use "auto" or "8"/"10"/"12"/"14"/"16" and bla..bla..bla.. depending on your display bitdepth
+
+# For Monitor just change "colorlevels=full or auto" and "--video-output-levels=full or limited or auto"
+
+# You can try force transfer characteristics (gamma) of the display just disable/remove "#--gamma-auto" and enable "--target trc=".
+#--target-trc=gamma1.8             # Use "gamma1.8" or "gamma2.0" or "gamma2.2" or "linear" or "bt.1886" or "srgb" or "pq" or "auto"
+```
+
 See https://mpv.io/manual/master/#options-tone-mapping
 For better display effects, you can use a tone mapping image onto the target display. This is relevant for both HDR->SDR conversion as well as gamut reduction (e.g. playing back BT.2020 content on a standard gamut display).
 ```
@@ -480,10 +503,12 @@ Choose one;                        # use "mobius" or "reinhard" or "hable" or "b
 --gamut-clipping
 # Similar to Reinhard but preserves both dark and bright details better (slightly sigmoidal), at the cost of slightly darkening/desaturating everything. Developed by John Hable for use in video games.
 ```
-You can change the parameter by yourself
+You can change the parameter by yourself.
+
+Trying set <code>--d3d11-output-format=...</code> and <code>--d3d11-output-csp=...</code> might help (*Windows). https://mpv.io/manual/master/#options-d3d11-output-format
 
 == Player freezing when switching to fullscreen? ==
-Try add line <code>angle-flip=no</code> or <code>d3d11-flip=no</code> for D3D11 backend.
+Try add line <code>--angle-flip=no</code> or <code>--d3d11-flip=no</code> for D3D11 backend.
 
 == How is mpv related to MPlayer? ==
 
