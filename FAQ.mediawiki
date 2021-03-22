@@ -398,43 +398,46 @@ Use this if you dislike the wrong color gamut, wrong luminance, and ugly effect 
 See https://mpv.io/manual/master/#video-filters-format, https://mpv.io/manual/master/#options-target-trc, https://mpv.io/manual/master/#options-target-prim, 
 ```
 # This (might) practice to HD-TV 8-bit or 8-bit+FRC (Fake 10-bit)
---vf=format=colormatrix=bt.709:colorlevels=limited:primaries=bt.709:light=709-1886
+--vf=format=colormatrix=bt.709:colorlevels=limited:primaries=bt.709:light=709-1886:gamma=srgb
                                   # use colormatrix "bt.709" or "bt.601" or "auto"
                                   # use primaries "bt.709" or "bt.601-625" or "bt.601-525" or "adobe" or "dci-p3" or "auto"
                                   # use colorlevels "limited" or "auto"
                                   # use light "709-1886" or "hlg" or "gamma1.2" or "display" or "auto"
+                                  # use gamma "bt.1886" or "srgb" or "pq" or "gamma1.8" or "gamma2.0" or "gamma2.2" or "linear" or "auto"
 
 --video-output-levels=limited     # Limited range [(16-235 per component), TV and studio levels]
---target-trc=bt.1886              # Use "pq" or "srgb" or "bt.1886"
+--target-trc=srgb             # Use "pq" or "srgb" or "bt.1886"
 --target-prim=auto
---dither-depth=auto               # Use "auto" or "8"/"10" depending on your display bitdepth
+--dither-depth=8               # Use "auto" or "8"/"10" depending on your display bitdepth
 
 # For PC just change "colorlevels=full or auto" and "--video-output-levels=full or limited or auto"
 ```
 
 ```
 # This (might) practice to SD-TV
---vf=format=colormatrix=bt.601:colorlevels=limited:primaries=bt.601-525:light=auto
+--vf=format=colormatrix=bt.601:colorlevels=limited:primaries=bt.601-525:light=auto:gamma=srgb
                                   # use colormatrix "bt.709" or "bt.601" or "auto"
                                   # use primaries "bt.709" or "bt.601-625" or "bt.601-525" or "adobe" or "dci-p3" or "auto"
                                   # use colorlevels "limited" or "auto"
                                   # use light "709-1886" or "hlg" or "gamma1.2" or "display" or "auto"
+                                  # use gamma "bt.1886" or "srgb" or "pq" or "gamma1.8" or "gamma2.0" or "gamma2.2" or "linear" or "auto"
 
 --video-output-levels=limited     # Limited range [(16-235 per component), TV and studio levels]
---target-trc=bt.1886              # Use "pq" or "srgb" or "bt.1886"
+--target-trc=srgb              # Use "pq" or "srgb" or "bt.1886"
 --target-prim=auto
---dither-depth=auto               # Use "auto" or "8" depending on your display bitdepth
+--dither-depth=8               # Use "auto" or "8" depending on your display bitdepth
 
 # For PC just change "colorlevels=full or auto" and "--video-output-levels=full or limited or auto"
 ```
 
 ```
 # This (should) apply to UHD-TV
---vf=format=colormatrix=bt.2020-ncl:colorlevels=limited:primaries=bt.2020:light=auto 
+--vf=format=colormatrix=bt.2020-ncl:colorlevels=limited:primaries=bt.2020:light=709-1886:gamma=bt.1886
                                   # use colormatrix "bt.2020-cl" or "bt.2020-ncl" or "bt.709" or "smpte-240m" or "auto"
                                   # use primaries "bt.2020" or "bt.709" or "adobe" or "dci-p3" or "auto"
                                   # use colorlevels "limited" or "auto"
                                   # use light "709-1886" or "hlg" or "gamma1.2" or "display" or "auto"
+                                  # use gamma "bt.1886" or "srgb" or "pq" or "gamma1.8" or "gamma2.0" or "gamma2.2" or "linear" or "auto"
 
 --video-output-levels=limited     # Limited range [(16-235 per component), TV and studio levels]
 --target-trc=pq                   # Use "pq" or "srgb" or "bt.1886"
