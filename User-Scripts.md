@@ -445,6 +445,9 @@ Use KDE's KDialog to add files to playlist, subtitles to playing video or open U
 * **[mpv_sponsorblock](https://github.com/po5/mpv_sponsorblock)**  
   Script to skip sponsored segments of YouTube videos.
 
+* **[mpv-webp-generator](https://github.com/DonCanjas/mpv-webp-generator)**  
+  Creates high quality animated webp using mpv hotkeys. (For windows only)
+
 * **[mpv-ytdlAutoFormat](https://github.com/Samillion/mpv-ytdlautoformat)**  
   A simple mpv LUA script to auto change ytdl-format for Youtube and Twitch or the domains you desire, to 480p or the quality you desire.
 
