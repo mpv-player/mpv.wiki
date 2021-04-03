@@ -267,6 +267,9 @@ Allows input.conf commands to be cycled through with keybinds.
 * **[dvd-browser](https://github.com/CogentRedTester/mpv-dvd-browser)**  
   A script to browse and load DVD titles using the lsdvd command-line utility
 
+* **[dynamic-crop](https://github.com/Ashyni/mpv-scripts#dynamic-croplua)**  
+  Dynamically crop the video by using lavfi's cropdetect filter to detect hard-coded black bars for Ultra Wide Screen (21:9) or any screen different from 16:9 (phone/old TV).
+
 * **[easycrop](https://github.com/aidanholm/mpv-easycrop)**  
   Manually crop a video during playback.
 
