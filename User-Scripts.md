@@ -23,6 +23,9 @@ Scripts are usually placed in:
 * **[screenshot-to-clipboard](https://github.com/zc62/mpv-scripts/blob/master/screenshot-to-clipboard.js)**  
   Generates a temp screenshot file on desktop then copy to clipboard. (Windows only)
 
+* **[seek-show-position](https://github.com/stax76/mpv.net/blob/master/scripts/javascript/seek-show-position.js)**  
+  Shows the position and duration when seeking formatted as 70:00 / 80:00 instead the built in 01:10:00 / 01:20:00.
+
 * **[store-shaders](https://github.com/butterw/bShaders/blob/master/mpv/settings/scripts/store-shaders.js)**  
   Store current glsl-shaders config on first run, this config will then be restored by subsequent calls.
 
