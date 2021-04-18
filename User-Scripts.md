@@ -358,7 +358,7 @@ Use KDE's KDialog to add files to playlist, subtitles to playing video or open U
 * **[interSubs](https://github.com/oltodosel/interSubs)**  
   Interactive subtitles. Instantly translate selected word/sentence. Works on Linux, macOS.
 
-* **[rikai-mpv](https://github.com/fxmarty/rikai-mpv)**
+* **[rikai-mpv](https://github.com/fxmarty/rikai-mpv)**  
   Integrated Japanese dictionary and parser to translate by hovering over words. Works on Linux.
 
 * **[last.fm scrobbler](https://github.com/l29ah/w3crapcli/blob/master/last.fm/mpv-lastfm.lua)**  
