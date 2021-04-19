@@ -343,6 +343,9 @@ Allows input.conf commands to be cycled through with keybinds.
 * **[KDialog-open-files](https://gist.github.com/ntasos/d1d846abd7d25e4e83a78d22ee067a22)**  
 Use KDE's KDialog to add files to playlist, subtitles to playing video or open URLs.
 
+* **[zenity-open-files](https://github.com/alifarazz/mpv-zenity-open-files)**  
+Use GTK's zenity to add files to playlist, subtitles to playing video or open URLs.
+
 * **[image-config](https://sr.ht/~guidocella/mpv-image-config)**  
   A configuration to use mpv as an image viewer.
 
