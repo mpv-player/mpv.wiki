@@ -20,6 +20,9 @@ Scripts are usually placed in:
 * **[mpv-chapters](https://github.com/zxhzxhz/mpv-chapters)**  
   Display chapters and allow you to jump to them with a mouse click. ([Preview](https://camo.githubusercontent.com/08bb8387691d54db07ed4100476bfd801403c26b73df81e49cf23e4ec314eb04/68747470733a2f2f692e696d6775722e636f6d2f663757744b594e2e706e67))
 
+* **[mpvDLNA](https://github.com/chachmu/mpvDLNA)**  
+  A plugin to allow mpv to browse and watch content hosted on DLNA servers. Also supports sending wake on lan packets by MAC Address.
+
 * **[screenshot-to-clipboard](https://github.com/zc62/mpv-scripts/blob/master/screenshot-to-clipboard.js)**  
   Generates a temp screenshot file on desktop then copy to clipboard. (Windows only)
 
