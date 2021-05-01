@@ -289,6 +289,8 @@ $ duti -s io.mpv avi all
 $ duti -s io.mpv mkv all
 $ duti -s io.mpv mp4 all</source></li></ul>
 
+For macOS Big Sur and later you can also use [https://github.com/jdek/openwith <code>openwith</code>].
+
 == I want the old PulseAudio volume control back on Linux ==
 
 With mpv 0.18.1, volume control was forced to softvol, and the <code>--softvol</code> option was removed. PulseAudio volume control (as in changing the per-client volume in the server) is not used anymore. The following things change with this as perceived by users with default settings:
