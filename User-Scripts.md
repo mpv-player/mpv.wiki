@@ -358,6 +358,9 @@ Use GTK's zenity to add files to playlist, subtitles to playing video or open UR
 * **[Immersive](https://github.com/Ben-Kerman/immersive)**  
   Versatile language learning script for generating Anki notes/cards with dictionary definitions, audio clips and screenshots from the current video, and word pronunciation audio. Also includes some other features that are useful for language immersion.
 
+* **[lang-learner](https://github.com/liberlanco/mpv-lang-learner)**
+  Turn MPV into language learner tool. Includes:  AB-loop current subtitle or auto loop each one, quick switch between lang you know and lang you are learning, forward to browser (dictionaries, translators), record for future extra learning, export to external script for integrations, and a bit more.
+
 * **[interactive-video](https://github.com/mosquito-byte/mpv-interactive-video)**  
   Script for watching interactive videos (such as Netflix's *Black Mirror: Bandersnatch*).
 
