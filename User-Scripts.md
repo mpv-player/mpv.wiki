@@ -646,6 +646,9 @@ to be dynamically disabled without having to restart unlike the previous script.
 * **[search-page](https://github.com/CogentRedTester/mpv-search-page)**  
   Allows users to search for keybinds, commands, options, and properties, and have the results display on the OSD. Good for reminding oneself about   forgotten keybinds without leaving the player.
 
+* **[segment-linking](https://github.com/CogentRedTester/mpv-segment-linking)**  
+  Adds support for matroska next/prev segment linking using the mkvinfo commandline tool.
+
 * **[show-filename](https://github.com/yuukidach/mpv-scripts)**  
   Show the name of the current playing file.
 
