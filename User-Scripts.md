@@ -920,6 +920,9 @@ If you want to write your own Lua scripts, have a look at the [documentation of 
 * **[shutup](https://github.com/AN3223/dotfiles/blob/master/.config/mpv/scripts/shutup.c)**  
   Set --quiet when stderr or stdout aren't connected to a terminal
 
+* **[mpv-limited-autoload](https://github.com/glubsy/mpv-limited-autoload)**  
+  Auto-load files in a lazy way by limiting how many are loaded into playlist at once
+
 ## Other
 
 * **[play-with](https://github.com/grmat/play-with)**  
