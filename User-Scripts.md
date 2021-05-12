@@ -466,7 +466,7 @@ Use GTK's zenity to add files to playlist, subtitles to playing video or open UR
 * **[mpv-webp-generator](https://github.com/DonCanjas/mpv-webp-generator)**  
   Creates high quality animated webp using mpv hotkeys. (For windows only)
 
-* **[mpv-yledl](https://github.com/pekkarr/mpv-yledl)**
+* **[mpv-yledl](https://github.com/pekkarr/mpv-yledl)**  
   Watch videos from YLE Areena in mpv using yle-dl
 
 * **[mpv-ytdlAutoFormat](https://github.com/Samillion/mpv-ytdlautoformat)**  
