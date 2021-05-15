@@ -614,7 +614,7 @@ to be dynamically disabled without having to restart unlike the previous script.
 * **[radio-title](https://github.com/olivierlemoal/mpv-radio-title-script/)**  
   Automatically fetch current playing title from webradio website when not provided by stream.
 
-* **[recent](https://github.com/hacel/mpv-scripts)**  
+* **[recent](https://github.com/hacel/recent)**  
   Recently played menu using a history log file in `config` directory, display using a hotkey or automatically when idle.
 
 * **[redshift_toggle](https://git.sr.ht/~q3cpma/dotfiles/tree/master/.config/mpv/scripts/redshift_toggle.lua)**  
