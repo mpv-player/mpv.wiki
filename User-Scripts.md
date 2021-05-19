@@ -490,8 +490,8 @@ Make subs2srs-style Anki cards with automatically generated audio-clips and snap
 * **[mpv_slicing_copying](https://github.com/snylonue/mpv_slicing_copy)**  
   A fork from [mpv_slicing](https://github.com/Kagami/mpv_slicing). It will cut fragments of the video in original format instead of RGB
 
-* **[mpv_thumbnail_script](https://github.com/TheAMM/mpv_thumbnail_script)** **⚠️ outdated release file**   
-  **[mpv_thumbnail_script](https://github.com/marzzzello/mpv_thumbnail_scrip)** **forked, updated release file**   
+* **[mpv_thumbnail_script](https://github.com/TheAMM/mpv_thumbnail_script)** *⚠️ original, outdated release file*   
+  **[mpv_thumbnail_script](https://github.com/marzzzello/mpv_thumbnail_scrip)** *fork, updated release file*   
   Show preview thumbnails when hovering over the seekbar, without the need for external dependencies.
 
 * **[mpv-scripts](https://github.com/dya-tel/mpv-scripts)**  
