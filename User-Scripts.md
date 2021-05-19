@@ -424,7 +424,7 @@ Use GTK's zenity to add files to playlist, subtitles to playing video or open UR
 * **[mpvcord](https://github.com/yutotakano/mpvcord)**  
   Discord integration for mpv, using the Game SDK instead of the deprecated Discord RPC. The SDK wrapper is written entirely in Lua, which means it requires no compilation when customizing the script to your personal use. Supports: MacOS and Windows. (Linux is not supported by Game SDK)
 
-* **[mpv_crop_script](https://github.com/marzzzello/mpv_thumbnail_script)**
+* **[mpv_crop_script](https://github.com/TheAMM/mpv_crop_script)**  
   Take cropped screenshots directly within mpv, without the need for external dependencies.
 
 * **[mpv_discordRPC](https://github.com/noaione/mpv-discordRPC)**  
