@@ -775,6 +775,9 @@ to be dynamically disabled without having to restart unlike the previous script.
 * **[streamcache](https://gitlab.com/lvml/mpv-plugin-streamcache)**  
   Provides for more network-glitch-robust caching of live streams by adjusting replay speed.
 
+* **[streamsave](https://github.com/Sagnac/streamsave)**  
+  Save live streams and clip videos without encoding.
+
 * **[time](https://github.com/mustaqimM/mpv-scripts/blob/master/time.lua)**  
   Shows the current time or the time at which playback will end.
 
