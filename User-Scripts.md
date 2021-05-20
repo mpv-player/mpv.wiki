@@ -606,6 +606,9 @@ to be dynamically disabled without having to restart unlike the previous script.
 * **[progressbar](https://github.com/torque/mpv-progressbar)**  
   A minimalistic OSC replacement. It provides a small, unintrusive progress bar that persists at the bottom of the video window.
 
+* **[profile-cycle](https://github.com/Funami580/dotfiles/blob/master/.config/mpv/scripts/profile-cycle.lua)**  
+  Cycle between your custom defined profiles while watching the video.
+
 * **[quack](https://github.com/CounterPillow/mpv-quack)**  
   Temporarily lower the volume after a seek to save your ears from unpleasant sudden volume changes.
 
