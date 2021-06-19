@@ -331,7 +331,7 @@ Allows input.conf commands to be cycled through with keybinds.
 * **[gestures](https://github.com/omeryagmurlu/mpv-gestures)**  
   Touchscreen and mouse gestures for mpv.
 
-* **[gnome-inhibit](https://gist.github.com/crazygolem/a7d3a2d3c0cee5d072c0cbbbdee69286)
+* **[gnome-inhibit](https://gist.github.com/crazygolem/a7d3a2d3c0cee5d072c0cbbbdee69286)**
   Prevent the screen from blanking under GNOME+Wayland while a video is playing.
 
 * **[gpufreq](https://github.com/CounterPillow/mpv-gpufreq)**  
