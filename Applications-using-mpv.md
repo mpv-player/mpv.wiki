@@ -33,6 +33,9 @@ This is not a list of recommendations, just something to give 3rd party projects
 * [libretro-mpv](https://github.com/libretro/libretro-mpv):  
   A libretro core based on libmpv.
 
+* [Macast](https://github.com/xfangfang/Macast):  
+  A crossplatform menubar application using mpv as DLNA AVTransport Media Renderer.
+
 * [MoonPlayer](https://github.com/coslyk/moonplayer):  
   Video player that can play online videos
 
@@ -62,9 +65,6 @@ This is not a list of recommendations, just something to give 3rd party projects
 
 * [xt7-player-mpv](https://github.com/kokoko3k/xt7-player-mpv):  
   A frontend to mpv with extra features.
-
-* [Macast](https://github.com/xfangfang/Macast):  
-  A menubar application using mpv as DLNA media renderer (Linux under Xorg, GNOME, Ubuntu and MacOS).
 
 ## Other
 
