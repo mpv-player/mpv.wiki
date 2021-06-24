@@ -342,7 +342,7 @@ Other options are available in the [https://mpv.io/manual/stable/#configurable-o
 
 == How does youtube-dl work? Does it download the stream to disk? ==
 
-The mpv youtube-dl wrapper script calls <code>youtube-dl -J</code> on URLs that begin with http(s). This returns a direct media link from which mpv streams directly. Nothing is downloaded to disk. Once playback starts, youtube-dl has exited and is not active anymore.
+The mpv youtube-dl wrapper script calls <code>youtube-dl --dump-single-json, -J</code> on URLs that begin with http(s). This returns a direct media link from which mpv streams directly. Nothing is downloaded to disk. Once playback starts, youtube-dl has exited and is not active anymore.
 
 See the manual for available options: https://mpv.io/manual/master/#options-ytdl
 
