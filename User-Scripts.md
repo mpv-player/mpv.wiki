@@ -288,6 +288,9 @@ Allows input.conf commands to be cycled through with keybinds.
 * **[excerpt](https://gitlab.com/lvml/mpv-plugin-excerpt)**  
   Allows you to quickly create excerpts from media files, you just have to set begin and end markers.
 
+* **[excessive-history](https://gist.github.com/Abject-Web/3f4f0e85dad73303b9dd1ef1f55c3147)**  
+  Excessive played media logger. Logs file name, time, and which parts were played. Will generate a `history.txt` in the mpv config folder. Only tested on Windows.
+
 * **[exit-fullscreen](https://github.com/zc62/mpv-scripts/blob/master/exit-fullscreen.lua)**  
   If you use `--keep-open=yes`, this script exits fullscreen mode when the playback reaches the end of file/playlist.
 
