@@ -39,8 +39,8 @@ This is not a list of recommendations, just something to give 3rd party projects
 * [MoonPlayer](https://github.com/coslyk/moonplayer):  
   Video player that can play online videos
 
-* [mpc-qt](https://github.com/cmdrkotori/mpc-qt-origin):  
-  A media player based on libmpv which aims to reproduce most of the interface and functionality of mpc-hc. (Possibly incomplete/low activity.)
+* [mpc-qt](https://github.com/mpc-qt/mpc-qt):  
+  A media player based on libmpv which aims to reproduce most of the interface and functionality of mpc-hc.
 
 * [mpv-android](https://github.com/mpv-android/mpv-android):  
   A media player for Android devices based on libmpv.
