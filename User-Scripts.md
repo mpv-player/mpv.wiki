@@ -644,6 +644,9 @@ to be dynamically disabled without having to restart unlike the previous script.
 * **[repl](https://github.com/rossy/mpv-repl)**  
   A REPL for input commands that is displayed on the video window.
 
+* **[review](https://gitlab.com/lvml/mpv-plugin-review)**  
+  Allows to remove files viewed quickly from within mpv
+
 * **[rubberband_helper](https://github.com/jgreco/mpv-scripts/blob/master/rubberband_helper.lua)**  
   [rubberband](https://github.com/lachs0r/rubberband) is great for keeping voices intelligible when the video playback is speed up, but it consumes a fair amount of CPU.  This script allows you to degrade the audio filter back to scaletempo when playback speeds are high enough to make rubberband pointless.  **Note:** mpv must be built with rubberband support; see `mpv --af=rubberband=help`
 
