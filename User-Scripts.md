@@ -164,7 +164,7 @@ Scripts are usually placed in:
 * **[btfs-script](https://gist.github.com/4c68bc40661b6701ca5fc6ce1157f192)**  
   alternate btfs script (better than the other one)
 
-* **[btfs-stream](https://github.com/noctuid/mpv-btfs-stream)**
+* **[btfs-stream](https://github.com/noctuid/mpv-btfs-stream)**  
   Allows streaming torrents using btfs. As far as I can tell, it is much simpler than the above scripts (no long shell script execution) and much more configurable (the other scripts have no settings). This is slower than webtorrent-hook but supports playing torrents with multiple videos or images.
 
 * **[channel mixer](https://gist.github.com/bitingsock/1e7ef04a151963b38e347a723d7e3201)**  
