@@ -164,6 +164,9 @@ Scripts are usually placed in:
 * **[btfs-script](https://gist.github.com/4c68bc40661b6701ca5fc6ce1157f192)**  
   alternate btfs script (better than the other one)
 
+* **[btfs-stream](https://github.com/noctuid/mpv-btfs-stream)**
+  Allows streaming torrents using btfs. As far as I can tell, it is much simpler than the above scripts (no long shell script execution) and much more configurable (the other scripts have no settings). This is slower than webtorrent-hook but supports playing torrents with multiple videos or images.
+
 * **[channel mixer](https://gist.github.com/bitingsock/1e7ef04a151963b38e347a723d7e3201)**  
   A set of keybindings using a modifier (Shift or Ctrl) and the function keys (F8-F12) to can adjust the mixing level of surround channels on the fly.
 
@@ -590,9 +593,6 @@ to be dynamically disabled without having to restart unlike the previous script.
 
 * **[webtorrent-hook](https://github.com/noctuid/mpv-webtorrent-hook)**  
   Allows streaming torrents using webtorrent (same as mpv-peerflix-hook but using webtorrent instead). Webtorrent-cli can play in mpv, but this script allows using torrent identifiers as the file argument to mpv or pasting them into the current playlist using one of the pasting scripts listed here.
-
-* **[btfs-hook](https://github.com/noctuid/mpv-btfs-hook)**
-  Allows streaming torrents using btfs. This is slower than webtorrent-hook but supports playing torrents with multiple videos or images.
 
 * **[persist-properties](https://github.com/d87/mpv-persist-properties)**  
   Keeps volume and other properties between sessions
