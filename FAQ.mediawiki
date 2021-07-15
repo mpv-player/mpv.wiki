@@ -538,7 +538,7 @@ The following profiles (added to your config file) should automatically apply to
 ```
 # This (should) apply to all videos
 [video]
-profile-cond=vid and not get("current-tracks/video/albumart")
+profile-cond=vo_configured and not get("current-tracks/video/albumart")
 # Replace this line with the options you want to apply
 ```
 
