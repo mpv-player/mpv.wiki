@@ -161,9 +161,6 @@ Scripts are usually placed in:
 * **[btfs-hook](https://github.com/aitet/mpv-btfs-hook)**  
   Allows streaming torrents using FUSE via btfs. 
 
-* **[btfs-script](https://gist.github.com/4c68bc40661b6701ca5fc6ce1157f192)**  
-  alternate btfs script (better than the other one)
-
 * **[btfs-stream](https://github.com/noctuid/mpv-btfs-stream)**  
   Allows streaming torrents using btfs. As far as I can tell, it is much simpler than the above scripts (no long shell script execution) and much more configurable (the other scripts have no settings). This is much slower than using webtorrent though, so I recommend using webtorrent-hook instead.
 
@@ -460,9 +457,6 @@ Use GTK's zenity to add files to playlist, subtitles to playing video or open UR
 * **[mpv-manga-reader](https://github.com/Dudemanguy/mpv-manga-reader)**  
   Script for using mpv as a manga reader.
 
-* **[mpv-manga-script](https://gist.github.com/383605d9efb98833ceb00fb258365419)**  
-  alternative manga script (linux only)
-
 * **[mpv-pdf](https://github.com/jgreco/mpv-pdf)**  
   View PDFs in mpv using ImageMagick.   Supports: Linux, MacOS
 
@@ -742,12 +736,6 @@ to be dynamically disabled without having to restart unlike the previous script.
 
 * **[subselect Tk](https://github.com/zenyd/mpv-scripts)**  
   Download subtitles with a GUI - select the one you want and automatically load them up in mpv. Supports searching for arbitrary names and different subtitle languages. Works on Windows and Linux, possibly macOS.
-
-* **[subcorner](https://gist.github.com/dbe057a82d4f5c8348cb12a593356ec1)**  
-  press a key to reveal the last subtitle line(s) (linux only). meant as a less distracting alternative to having them visible all the time. can also seek to the beginning of the current line like `sub-replay`
-
-* **[subcorner2](https://gist.github.com/aae2d66313e3e16a428008014e175a1c)**  
-  rewrite of `subcorner` using mpv's `sub-text` property to collect subtitles. loads faster and now works with streaming files. (cross-platform with no dependencies)
 
 * **[sub-cut](https://github.com/kelciour/mpv-scripts/blob/master/sub-cut.lua)**  
   Extract a part of the video as audio or video with subtitles.
