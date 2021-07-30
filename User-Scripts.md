@@ -247,6 +247,9 @@ Allows input.conf commands to be cycled through with keybinds.
 * **[cycle-video-rotate](https://github.com/VideoPlayerCode/mpv-tools/)**  
   Allows you to perform video rotation which perfectly cycles through all 360 degrees without any glitches.
 
+* **[dbvol](https://gist.github.com/Artefact2/0a9c87d6d0f0ef6a565e44d830943fff)**
+  Replaces the default volume controls with a decibel (dB) scale instead of arbitrary percentages.
+
 * **[dessubdb](https://github.com/demanuel/dessubdb/blob/master/mpv.lua)**  
   Download automatically subtitles from the thesubdb.com using [DESSubdb](https://github.com/demanuel/dessubdb).
 
