@@ -43,6 +43,9 @@ Scripts are usually placed in:
 
 * **[webtorrent-mpv-hook](https://github.com/mrxdst/webtorrent-mpv-hook)**  
   Adds a hook that allows mpv to stream torrents. It also provides a osd overlay to show info/progress.
+
+* **[writeedits](https://github.com/paradox460/mpv-scripts/tree/master/writeedits)**
+  Writes a selection of filters (crop, rotate, flip, delogo, start/end loop time) to a file for later batch processing with ffmpeg.
   
 * **VideoPlayerCode scripts** (see Install-Notes below)
 
@@ -835,6 +838,9 @@ Use voice synthesis to read subtitles out-loud (Currently uses `say` on MacOS.  
 
 * **[vr-reversal](https://github.com/dfaker/VR-reversal)**  
    View 3D side-by-side video as a 2D video, allows you to look around and zoom within the video, logs the head motions to a file for later rendering out to a 2D video with ffmpeg.
+
+* **[writename](https://github.com/paradox460/mpv-scripts/tree/master/writename)**
+  Write the currently playing filename/path to a file, optionally skipping/removing from current playlist and muting.
 
 * **[webm](https://github.com/ekisu/mpv-webm)**  
   Simple WebM maker for mpv, with no external dependencies.
