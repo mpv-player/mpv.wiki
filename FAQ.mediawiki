@@ -533,19 +533,19 @@ One result is that mpv development has nothing to do with MPlayer development an
 
 As per the mpv manual, https://mpv.io/manual/master/, you can create auto-profiles that will automatically apply specific options if specific conditions are met.
 
-The following profiles (added to your config file) should automatically apply to all videos files and all audio files, respectively:
+The following profiles (added to your config file) automatically apply to all videos files and all audio files, respectively:
 
 ```
-# This (should) apply to all videos
+# This applies to all videos
 [video]
-profile-cond=vo_configured and not get("current-tracks/video/albumart")
+profile-cond=get("current-tracks/video/albumart") == false or lavfi_complex:match('%[vo]') ~= nil
 # Replace this line with the options you want to apply
 ```
 
 ```
-# This (should) apply to all audio
+# This applies to all audio
 [audio]
-profile-cond=not vid or get("current-tracks/video/albumart")
+profile-cond=not vid and lavfi_complex:match('%[vo]') == nil or get("current-tracks/video/albumart")
 # Replace this line with the options you want to apply
 ```
 
