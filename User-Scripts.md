@@ -936,6 +936,9 @@ If you want to write your own Lua scripts, have a look at the [documentation of 
   Use [flash3kyuu](https://github.com/SAPikachu/flash3kyuu_deband) to deband the video, with reasonable (mildly grainy) default settings. 
 **Obsolete:** mpv now ships with a similar debanding filter as shader.
 
+* **[neo_f3kdb](https://github.com/DonCanjas/mpv-dotfiles/blob/main/vs/dither.py)**
+  Use [neo_f3kdb](https://github.com/HomeOfAviSynthPlusEvolution/neo_f3kdb) to dither the video, with dynamic grain as the default. 
+
 
 ## C Plugins
 
