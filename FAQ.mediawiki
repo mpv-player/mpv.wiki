@@ -133,7 +133,7 @@ This is likely caused by the way G-Sync interacts with Windows’ compositor. Us
 
 == I can’t see the OSC/OSD/GUI! ==
 
-The OSC requires Lua support. Install either one of Lua 5.1, 5.2, or LuaJIT, including development headers, and rebuild mpv. mpv does not and is unlikely to ever support Lua 5.3.<br />
+The OSC requires Lua support. Install either one of Lua 5.1, 5.2, or LuaJIT, including development headers, and rebuild mpv. mpv does not and is unlikely to ever support Lua 5.3 or newer.<br />
 If you didn’t build mpv yourself, ask the packager to enable Lua.
 
 Also, note that the OSC is invisible by default but it should appear once you move the mouse over the mpv window.
@@ -364,11 +364,11 @@ Either pass all files to mpv, e.g. run this in the directory with the files:
 <pre>mpv *.*</pre>
 Or use a script like https://github.com/mpv-player/mpv/blob/master/TOOLS/lua/autoload.lua .
 
-== Why does mpv not support Lua 5.3? ==
+== Why does mpv not support Lua 5.3 or newer? ==
 
-Lua 5.3 is a different language from 5.1 or 5.2. Simply switching to Lua 5.3 would probably break most user scripts. The changes that make 5.3 incompatible are larger and have a greater impact than the changes that were done from 5.1 to 5.2 (or between LuaJIT and 5.1/5.2). This is especially due to the introduction of the integer type. Moreover, this would mean dropping LuaJIT support, as LuaJIT supports the 5.1/5.2 language only.
+There are hundreds of mpv user scripts which target Lua 5.1/5.2/jit. Lua 5.3 is a different language from 5.1 or 5.2. Simply switching to Lua 5.3 or newer would probably break most user scripts. The changes that make 5.3 incompatible are larger and have a greater impact than the changes that were done from 5.1 to 5.2 (or between LuaJIT and 5.1/5.2). This is especially due to the introduction of the integer type. Moreover, this would mean dropping LuaJIT support, as LuaJIT supports the 5.1/5.2 language only.
 
-This is _not_ a matter of porting mpv's Lua code to 5.3. The problem is with the language the Lua interpreter accepts, and how it is incompatible with hundreds of 3rd party Lua scripts outside of the control of the mpv developers.
+This is _not_ a matter of porting mpv's Lua code to Lua 5.3 or newer. The problem is with the language the Lua interpreter accepts, and how it is incompatible with hundreds of 3rd party Lua scripts outside of the control of the mpv developers.
 
 Supporting both languages for a time would be theoretically possible. But it would require separate backends, and significant effort to avoid the symbol conflicts between Lua 5.2 and 5.3 (maybe even impossible to do with distro-provided libs), so it won't be done.
 
