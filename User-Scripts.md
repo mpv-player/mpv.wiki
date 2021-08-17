@@ -939,8 +939,8 @@ If you want to write your own Lua scripts, have a look at the [documentation of 
 * **[neo_f3kdb_dither](https://github.com/DonCanjas/mpv-dotfiles/blob/main/vs/neo_f3kdb_dither.py)**  
   Use [neo_f3kdb](https://github.com/HomeOfAviSynthPlusEvolution/neo_f3kdb) to dither the video, with dynamic grain as the default. 
 
-* **[ccd](https://github.com/DonCanjas/mpv-dotfiles/blob/main/vs/cam_corder_denoise.py)**  
-  Use [ccd](https://github.com/End-of-Eternity/vs-ccd) to apply chroma denoise/derainbow to video. 
+* **[CCD](https://github.com/DonCanjas/mpv-dotfiles/blob/main/vs/cam_corder_denoise.py)**  
+  Use [CCD](https://github.com/End-of-Eternity/vs-ccd) (Cam Corder Denoise) to apply chroma denoise/derainbow to video. 
 
 ## C Plugins
 
