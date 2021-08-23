@@ -833,6 +833,12 @@ Use voice synthesis to read subtitles out-loud (Currently uses `say` on MacOS.  
 * **[visualizer](https://github.com/mfcc64/mpv-scripts/blob/master/visualizer.lua)**  
   Various audio visualization.
 
+* **[vlcaspectratio](https://github.com/kism/mpvscripts/blob/main/scripts/vlcaspectratio.lua)**  
+  Implements a VLC style aspect ratio hotkey 'a' that stretches the video to different aspect ratios.
+
+* **[vlccrop](https://github.com/kism/mpvscripts/blob/main/scripts/vlccrop.lua)**  
+  Implements a VLC style crop hotkey 'c' that cycles through crop settings, useful for cropping letter-boxed or pillar-boxed content.
+
 * **[vo_battery](https://gist.github.com/ekisu/04924e899648e84f2e18)**  
   (Linux) Choose the VO based on if the laptop is on battery or not.
 
