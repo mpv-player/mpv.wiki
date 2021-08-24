@@ -415,6 +415,9 @@ Use GTK's zenity to add files to playlist, subtitles to playing video or open UR
 * **[minesweeper](https://github.com/wiiaboo/mpv-scripts/blob/master/mines.lua)**  
   Minesweeper game.
 
+* **[morden-x](https://github.com/cyl0/mpv-osc-morden-x)**  
+  A modern OSC UI replacement for MPV that retains the functionality of the default  OSC.
+
 * **[mpegts-truncate](https://github.com/hoehermann/mpv-mpegts-truncate)**  
   Removes beginning of MPEG TS file up to current position without re-writing the whole file.
 
