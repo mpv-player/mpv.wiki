@@ -740,6 +740,9 @@ to be dynamically disabled without having to restart unlike the previous script.
 * **[sub](https://github.com/vflorelle/mpv-scripts#sub)**  
   Select subtitle by id via input box (Windows)
 
+* **[stopCache](https://gist.github.com/bitingsock/19c3094cc8680bb7b97b09aaf7d11176)**  
+  stops the demuxer from downloading more if it is already past --end 
+
 * **[subit](https://github.com/wiiaboo/mpv-scripts/blob/master/subit.lua)**  
   Yet another script for downloading subtitles using subliminal. Supports better customization of options, such as easy language selection, authentication for providers that need it, and support for URLs.
 
