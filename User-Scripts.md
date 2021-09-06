@@ -639,6 +639,9 @@ to be dynamically disabled without having to restart unlike the previous script.
 * **[redshift_toggle](https://git.sr.ht/~q3cpma/dotfiles/tree/master/.config/mpv/scripts/redshift_toggle.lua)**  
   Toggle redshift when loading a video file and when reaching the end of said file. Now also handles pause.
 
+* **[rewindPlaylist](https://gist.github.com/bitingsock/0f22c631295273d5a53e4337c25fe161)**  
+  keybind to rewind to the end of the previous playlist entry
+
 * **[toggle-redshift-on-play](https://gist.github.com/CreamyCookie/d036b66af4e17ea527d08e303eb96145)** (**[kill-restart-version](https://gist.github.com/CreamyCookie/079570ad0dd27d322421f6637c828ab8)**)  
   Based on the above one, this one also re-enables redshift when pausing and disables it again when unpausing.
 
