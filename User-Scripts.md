@@ -890,9 +890,6 @@ Use voice synthesis to read subtitles out-loud (Currently uses `say` on MacOS.  
 * **[abs-screenshot](https://github.com/Thann/mpv-abs-screenshot/blob/master/abs-screenshot.lua)**  
   Uses Exiftool to get the "Date/Time Original" and saves a screenshot with the name being the actual time the video was taken.
 
-* **[~~addfile~~](https://github.com/devnikor/mpv-conf/blob/master/scripts/addfile.lua)**  
-  ~~(OS X) Add subtitle or audio track to playing video file~~
-
 If you want to write your own Lua scripts, have a look at the [documentation of mpv's Lua interface](https://mpv.io/manual/master/#lua-scripting).
 
 
