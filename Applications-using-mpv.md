@@ -69,6 +69,9 @@ This is not a list of recommendations, just something to give 3rd party projects
 * [xt7-player-mpv](https://github.com/kokoko3k/xt7-player-mpv):  
   A frontend to mpv with extra features.
 
+* [mpv-msix](https://github.com/SilverEzhik/mpv-msix)
+  mpv packaged for Windows 10 with single instance mode and file association support.
+
 ## Other
 
 * [BlitzLoop](https://github.com/marcan/blitzloop):  
