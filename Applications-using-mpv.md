@@ -28,7 +28,7 @@ This is not a list of recommendations, just something to give 3rd party projects
   Multimedia player, Library Manager and portable media server based on python3 and pyqt5.
 
 * [KikoPlay](https://github.com/Protostars/KikoPlay):  
-  Danmaku player.
+  Player using libmpv and Qt. Includes danmaku feature
 
 * [libretro-mpv](https://github.com/libretro/libretro-mpv):  
   A libretro core based on libmpv.
