@@ -161,7 +161,7 @@ In the past, mutter's wayland compositor had several serious issues, but these h
 
 == NVIDIA and Wayland ==
 
-NVIDIA is a terrible company that Linux users should stop supporting. Until then, we have to unfortunately deal with them. With regards to Wayland, NVIDIA came up with their own special snowflake "solution" called EGLStreams which has largely been rejected (not even NVIDIA really defends it anymore). Unfortunately, a couple of compositors (GNOME and Plasma) have added EGLStreams which gives you a sort-of-working wayland session with NVIDIA's proprietary graphics. However, EGLStreams is a fundamentally broken concept with Wayland because it was specifically designed to deal directly with buffers (which is why it uses GBM). All of mpv's Wayland code is based on the assumption that you are using GBM/Mesa since this is the only sane way to do Wayland. We have no idea what happens if you use EGLStreams, and we have no way to reasonably debug anything that happens with EGLStreams. We will not add any strange, EGLStream-specific hacks either. If you use NVIDIA proprietary graphics, just stay on Xorg and consider a different company the next time you upgrade your GPU.
+Since the NVIDIA 495.29.05 beta release, NVIDIA allegedly now supports GBM as well as VK_KHR_wayland_surface. In theory, mpv on Wayland can now work on NVIDIA if your drivers are new enough. Most likely, this is still very buggy in practice. One user reported modest success by forcing GLES via the `--opengl-es=yes` option. Using vulkan instead of opengl may also work. In any case, do not attempt to use any particular compositor's EGLStreams backend while testing this.
 
 == Should I use X11 or Wayland? ==
 
