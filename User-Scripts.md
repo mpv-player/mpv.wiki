@@ -968,6 +968,12 @@ If you want to write your own Lua scripts, have a look at the [documentation of 
 * **[mpv-limited-autoload](https://github.com/glubsy/mpv-limited-autoload)**  
   Auto-load files in a lazy way by limiting how many are loaded into playlist at once
 
+* **[kde-do-not-disturb](https://gitlab.com/smaniottonicola/kde-do-not-disturb)**  
+  Disable the notifications while mpv is running
+
+* **[kde-night-color](https://gitlab.com/smaniottonicola/kde-night-color)**  
+  Disable Night Color while mpv is running
+
 ## Other
 
 * **[play-with](https://github.com/grmat/play-with)**  
