@@ -866,6 +866,9 @@ Use voice synthesis to read subtitles out-loud (Currently uses `say` on MacOS.  
 * **[xrandr](https://gitlab.com/lvml/mpv-plugin-xrandr)**  
   Automatically sets the display refresh rate to the one best suitable for the video played
 
+* **[xscreensaver](https://gist.github.com/elenril/f8ff9475a7882b7a16cdd723c7dce150)**  
+   Disables XScreensaver while video playback is active, a replacement for heartbeat-cmd.
+
 * **[Yomichampv](https://github.com/laelnasan/yomichampv)**  
   A simple solution for integration with Yomichan - a browser-based japanese dictionay.
 
