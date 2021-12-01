@@ -229,6 +229,9 @@ Scripts are usually placed in:
 * **[crop](https://github.com/occivink/mpv-scripts#croplua)**  
   Crop the video by defining the target rectangle with the cursor
 
+* **[cropmode](https://github.com/AN3223/dotfiles/blob/master/.config/mpv/scripts/cropmode.lua)**  
+  Adds a keyboard-oriented mode for cropping, outputting the result in a format suitable for ffmpeg.
+
 * **[curvesman](https://gitlab.com/mozbugbox/mpv-script-mozbugbox)**  
   Manipulate color curves filter of FFmpeg with hotkeys. Brighten up color, change color temperature/tone, hopefully more. Adjust yellow light tone to white light tone.
 
@@ -384,6 +387,9 @@ Use GTK's zenity to add files to playlist, subtitles to playing video or open UR
 
 * **[rikai-mpv](https://github.com/fxmarty/rikai-mpv)**  
   Integrated Japanese dictionary and parser to translate by hovering over words. Works on Linux.
+
+* **[lats](https://github.com/AN3223/dotfiles/blob/master/.config/mpv/lats.lua)**  
+  The Low ATtention Span mpv script. Plays brief segments from random positions of one or more files, kinda like flipping through TV channels.
 
 * **[last.fm scrobbler](https://github.com/l29ah/w3crapcli/blob/master/last.fm/mpv-lastfm.lua)**  
   Sends the information about playing tracks to [last.fm](http://last.fm/), see http://www.last.fm/help/faq?category=99 for more info.
