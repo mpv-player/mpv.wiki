@@ -478,6 +478,9 @@ Use GTK's zenity to add files to playlist, subtitles to playing video or open UR
 * **[mpv-pdf](https://github.com/jgreco/mpv-pdf)**  
   View PDFs in mpv using ImageMagick.   Supports: Linux, MacOS
 
+* **[mpv_reduce_stream_cache](https://github.com/divout/mpv_reduce_stream_cache)**  
+  Reduces MPV cache for streams by increasing playback speed. Works with Twitch through Streamlink.
+
 * **[mpv_irc](https://github.com/po5/mpv_irc)**  
   Display lines from an IRC channel or any text file.
 
