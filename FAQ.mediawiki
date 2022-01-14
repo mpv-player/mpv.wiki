@@ -107,7 +107,7 @@ In any case, you can switch to amdgpu drivers without losing much.
 
 Their hardware is relatively weak, and their drivers are chaotic. If you manage to pick the right driver versions, things will probably work very well up to medium settings. However, there are frequent problems (some of them seemingly never being fixed), and it is known that driver release versions have bugs not present in git. Also, they always start new drivers instead of improving what they have, which will make your life as an Intel user stressful.
 
-Not recommended. However, if your PC is a laptop, you should probably prefer pure Intel over hybrid graphics, at least at this time.
+However, if your PC is a laptop, you might have to choose pure Intel over Hybrid Graphics, at least now it could only do on a windows system using <code>D3D11</code> then select hybrid graphics <code>--d3d11-adapter=...</code>. Not recommended enabling hybrid graphics while running on battery, it will drain fast
 
 === Nvidia ===
 
@@ -189,12 +189,14 @@ The VO (video output) using GPU shader-based rendering was renamed and updated a
 * <code>--profile=gpu-hq</code> is for selecting a preset with advanced scaling and so on (replaces <code>--vo=opengl-hq</code> and <code>-profile=opengl-hq</code>)
 * GPU supports multiple backends, like `d3d...`, opengl, vulkan (they are used by default in that order); use <code>--gpu-api=vulkan</code> to force e.g. vulkan, use <code>--gpu-context=...</code> to select specific backends.
 
-== Hardware decoding doesn't work ==
+== Hardware decoding doesn't work? it should be enabled by default right? ==
 
 * use <code>--hwdec=auto</code> or <code>--hwdec=auto-safe</code> or <code>--hwdec=auto-copy</code> or <code>--hwdec=auto-copy-safe</code> instead of anything else
 * make sure all hwdec backends are compiled in
 * make sure the file you're playing can be hardware decoded at all (this is for example not the case with 10-bit h264 video)
 * some codecs need to be explicitly enabled with <code>--hwdec-codecs=...</code>
+
+Hardware decoding is not enabled by default, because it is typically an additional source of errors. It is worth using only if your CPU is too slow to decode a specific video. https://mpv.io/manual/master/#options-hwdec
 
 == I'm using vo=vaapi or vo=vdpau, but there are problems ==
 
