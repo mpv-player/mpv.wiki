@@ -18,7 +18,7 @@ Never seen it tearing.
 
 === Windows ===
 
-Windows uses the native d3d11 backend by default now. If you experience problems, try playing with any of the <code>--d3d11-...</code> options.https://mpv.io/manual/master/#options-d3d11-exclusive-fs.
+Windows uses the native [https://mpv.io/manual/master/#options-angle-d3d11-feature-level d3d11 backend] by default now. If you experience problems, try playing with any of the [https://mpv.io/manual/master/#options-d3d11-exclusive-fs <code>--d3d11-...</code>] options.
 
 Use <code>--d3d11-adapter=help</code> to see the description name of all GPU in your system.  
 <pre>Example;
@@ -29,9 +29,9 @@ description: AMD Radeon RX 5700 XT
 description: Radeon (TM) RX 470 Graphics
 description: Microsoft Basic Render Driver
 </pre>
-Windows always use IntelHD as default when you are using Intel with i-GPU Processor, you can try switching to another GPU for utilize D3D11 rendering, <code>--vo=gpu</code>, <code>--gpu-api=d3d11</code>, <code>--angle-renderer=auto</code>, <code>--d3d11-adapter=...</code>, <code>--d3d11-sync-interval=1</code>. Example; <code>--d3d11-adapter=Radeon (TM) RX 470 Graphics</code>.
+Windows always use IntelHD as default when you are using Intel with i-GPU Processor, you can try switching to another GPU for utilize D3D11 rendering, <code>--vo=gpu</code>, <code>--gpu-api=d3d11</code>, [https://mpv.io/manual/master/#options-angle-renderer <code>--angle-renderer=auto</code>], <code>--d3d11-adapter=...</code>, <code>--d3d11-sync-interval=1</code>. Example; <code>--d3d11-adapter=Radeon (TM) RX 470 Graphics</code>.
 
-You can try forcing other backends with <code>--gpu-context=...</code>. <code>dxinterop</code> seems to perform best generally (might be outdated), but it will crash randomly with some older buggy Intel drivers. The deprecated <code>--vo=direct3d</code> should roughly behave like <code>--angle-renderer=d3d9</code>, but may be faster due to using fixed-function legacy APIs (but does not support hardware decoding without copy-back). https://mpv.io/manual/master/#options-angle-d3d11-feature-level
+You can try forcing other backends with <code>--gpu-context=...</code>. <code>dxinterop</code> seems to perform best generally (might be outdated), but it will crash randomly with some older buggy Intel drivers. The deprecated <code>--vo=direct3d</code> should roughly behave like <code>--angle-renderer=d3d9</code>, but may be faster due to using fixed-function legacy APIs (but does not support hardware decoding without copy-back).
 
 === X11/Nvidia ===
 
@@ -107,7 +107,7 @@ In any case, you can switch to amdgpu drivers without losing much.
 
 Their hardware is relatively weak, and their drivers are chaotic. If you manage to pick the right driver versions, things will probably work very well up to medium settings. However, there are frequent problems (some of them seemingly never being fixed), and it is known that driver release versions have bugs not present in git. Also, they always start new drivers instead of improving what they have, which will make your life as an Intel user stressful.
 
-However, if your PC is a laptop, you might have to choose pure Intel over Hybrid Graphics, at least now it could only do on a windows system using <code>D3D11</code> then select hybrid graphics <code>--d3d11-adapter=...</code>. Not recommended enabling hybrid graphics while running on battery, it will drain fast
+However, if your PC is a laptop, you might have to choose pure Intel over Hybrid Graphics, at least now it could only do on a windows system using <code>--gpu-api=d3d11</code> then select hybrid graphics <code>--d3d11-adapter=...</code> or <code>--gpu-api=vulkan</code> with [https://mpv.io/manual/master/#options-vulkan-device <code>--vulkan-device=...</code>]. Not recommended enabling hybrid graphics while running on battery, it will drain fast
 
 === Nvidia ===
 
@@ -148,7 +148,7 @@ Apparently, some screensavers do not use standard APIs, and require weird mechan
 
 See for example https://www.jwz.org/xscreensaver/faq.html#dvd
 
-Joke (?) aside, if you need to run xscreensaver-command (for XScreenSaver) or xdg-screensaver (for GNOME?), you can write a Lua script to do so. Also see: https://mpv.io/manual/master/#disabling-screensaver
+Joke (?) aside, if you need to run xscreensaver-command (for XScreenSaver) or xdg-screensaver (for GNOME?), you can write a Lua script to do so. See [https://mpv.io/manual/master/#disabling-screensaver disable screensaver]
 
 == I use GNOME Wayland and I have x/y/z problem! ==
 
@@ -196,7 +196,7 @@ The VO (video output) using GPU shader-based rendering was renamed and updated a
 * make sure the file you're playing can be hardware decoded at all (this is for example not the case with 10-bit h264 video)
 * some codecs need to be explicitly enabled with <code>--hwdec-codecs=...</code>
 
-Hardware decoding is not enabled by default, because it is typically an additional source of errors. It is worth using only if your CPU is too slow to decode a specific video. https://mpv.io/manual/master/#options-hwdec
+[https://mpv.io/manual/master/#options-hwdec Hardware decoding] is not enabled by default, because it is typically an additional source of errors. It is worth using only if your CPU is too slow to decode a specific video.
 
 == I'm using vo=vaapi or vo=vdpau, but there are problems ==
 
@@ -328,7 +328,7 @@ You can also grab all volume bindings from the [https://raw.githubusercontent.co
 
 Note this also works on other audio outputs and platforms. Which kind of volume <code>ao-volume</code> controls depends entirely on the audio API. Some APIs make it the global system volume, some make it per-client or per-stream private volume.
 
-For technically inclined people: there was also a branch adding change that would have allowed to change all key bindings with a single option, but it hasn’t proven popular so far: https://github.com/mpv-player/mpv/commit/7621a028bf555c9ed0430501bc6eac2fa204114c
+For technically inclined people: there was also a [https://github.com/mpv-player/mpv/commit/7621a028bf555c9ed0430501bc6eac2fa204114c branch adding change] that would have allowed changing all key bindings with a single option, but it hasn’t proven popular so far.
 
 == I want the old OSC back ==
 
@@ -346,19 +346,17 @@ If you were using those layouts already and want the scale back as it was before
 
 <source lang="ini">scalewindowed=0.666
 scalefullscreen=0.666</source>
-Other options are available in the [https://mpv.io/manual/stable/#configurable-options manual].
+Other options are [https://mpv.io/manual/stable/#configurable-options available].
 
 == How does youtube-dl work? Does it download the stream to disk? ==
 
-The mpv youtube-dl wrapper script calls <code>youtube-dl --dump-single-json, -J</code> on URLs that begin with http(s). This returns a direct media link from which mpv streams directly. Nothing is downloaded to disk. Once playback starts, youtube-dl has exited and is not active anymore.
-
-See the manual for available options: https://mpv.io/manual/master/#options-ytdl
+The [https://mpv.io/manual/master/#options-ytdl mpv youtube-dl wrapper script] calls <code>youtube-dl --dump-single-json, -J</code> on URLs that begin with http(s). This returns a direct media link from which mpv streams directly. Nothing is downloaded to disk. Once playback starts, youtube-dl has exited and is not active anymore.
 
 == Why were some cache options removed or changed (stream cache)? ==
 
 Starting with mpv 0.30.0, some cache options have been removed (<code>--cache-default</code>, <code>--cache-initial</code>, <code>--cache-seek-min</code>, <code>--cache-backbuffer</code>, <code>--cache-file</code>, <code>--cache-file-size</code>), or changed (<code>--cache</code> does not take a size in KB anymore). This is a consequence of removing the stream cache, which was a ringbuffer of input data between demuxer and network level.
 
-Caching is now done on the demuxing layer (between demuxer and decoder), which is controlled by separate options: <code>--cache-secs</code>, <code>--demuxer-readahead-secs</code>, <code>--demuxer-max-bytes</code>, <code>--demuxer-max-back-bytes</code>. Instead of <code>--cache-file</code>, <code>--cache-on-disk</code> is available.
+[https://mpv.io/manual/master/#options-cache Caching] is now done on the demuxing layer (between demuxer and decoder), which is controlled by separate options: <code>--cache-secs=...</code>, <code>--demuxer-readahead-secs=...</code>, <code>--demuxer-max-bytes=...(KiB/MiB)</code>, <code>--demuxer-max-back-bytes=...(KiB/MiB)</code>. Instead of <code>--cache-file</code>, <code>--cache-on-disk</code> is available.
 
 The reason for the stream cache removal was that it mainly wasted memory, reduced performance, increased code complexity, and tended to cause weird bugs due to the cache layer not reflecting some of the underlying stream's behavior exactly.
 
@@ -370,7 +368,7 @@ This is a limitation of the Windows platform. There are two so-called subsystems
 
 Either pass all files to mpv, e.g. run this in the directory with the files:
 <pre>mpv *.*</pre>
-Or use a script like https://github.com/mpv-player/mpv/blob/master/TOOLS/lua/autoload.lua .
+Or use [https://github.com/mpv-player/mpv/blob/master/TOOLS/lua/autoload.lua a script]
 
 == Why does mpv not support Lua 5.3 or newer? ==
 
@@ -405,7 +403,7 @@ If you are a developer and want to improve DVD/BD support in mpv, you are welcom
 == HDR doesn't work on my monitor? ==
 
 Use this if you dislike the wrong color gamut, wrong luminance, and ugly effect of HDR. 
-See https://mpv.io/manual/master/#video-filters-format, https://mpv.io/manual/master/#options-target-trc, https://mpv.io/manual/master/#options-target-prim, 
+Set [https://mpv.io/manual/master/#options-target-trc target trc], [https://mpv.io/manual/master/#options-target-prim target primary] or [https://mpv.io/manual/master/#video-filters-format override video parameter]
 ```
 # This (might) practice to HD-TV 8-bit or 8-bit+FRC (Fake 10-bit)
 --vf=format=colormatrix=bt.709:colorlevels=limited:primaries=bt.709:light=709-1886:gamma=srgb
@@ -479,8 +477,7 @@ See https://mpv.io/manual/master/#video-filters-format, https://mpv.io/manual/ma
 #--target-trc=gamma1.8             # Use "gamma1.8" or "gamma2.0" or "gamma2.2" or "linear" or "bt.1886" or "srgb" or "pq" or "auto"
 ```
 
-See https://mpv.io/manual/master/#options-tone-mapping
-For better display effects, you can use a tone mapping image onto the target display. This is relevant for both HDR->SDR conversion as well as gamut reduction (e.g. playing back BT.2020 content on a standard gamut display).
+For better display effects, you can use a [https://mpv.io/manual/master/#options-tone-mapping tone mapping] image onto the target display. This is relevant for both HDR->SDR conversion as well as gamut reduction (e.g. playing back BT.2020 content on a standard gamut display).
 ```
 Choose one;                        # use "mobius" or "reinhard" or "hable" or "bt.2390" or "linear" or "clip" or "gamma"
 --tone-mapping=mobius
@@ -518,8 +515,7 @@ Choose one;                        # use "mobius" or "reinhard" or "hable" or "b
 ```
 You can change the parameter by yourself.
 
-Trying set <code>--d3d11-output-format=...</code> and <code>--d3d11-output-csp=...</code> might help (*Windows). https://mpv.io/manual/master/#options-d3d11-output-format
-
+Trying set [https://mpv.io/manual/master/#options-d3d11-output-formatt <code>--d3d11-output-format=...</code>] and <code>--d3d11-output-csp=...</code> might help (*Windows).
 == Player freezing when switching to fullscreen? ==
 Try add line <code>--angle-flip=no</code> or <code>--d3d11-flip=no</code> for D3D11 backend.
 
@@ -527,7 +523,7 @@ Try add line <code>--angle-flip=no</code> or <code>--d3d11-flip=no</code> for D3
 
 The relation between the two projects is mostly historic. They should be considered two separate projects. mpv and MPlayer are different software, incompatible to each other. There is no overlap in developers and other project members between MPlayer and mpv. mpv is not a drop-in replacement for MPlayer, and the command line switches and behavior are different.
 
-MPlayer users should not expect that mpv is in any way similar to it. Both are CLI video players and have common roots, but in some areas, there are radical differences. An old and outdated summary of changes can be found here: https://github.com/mpv-player/mpv/blob/master/DOCS/mplayer-changes.rst
+MPlayer users should not expect that mpv is in any way similar to it. Both are CLI video players and have common roots, but in some areas, there are radical differences. [https://github.com/mpv-player/mpv/blob/master/DOCS/mplayer-changes.rst An Old and outdated summary of changes]
 
 mpv is based on MPlayer's code. At first, there was the mplayer2 project, which forked away from MPlayer roughly in 2008, and went different ways from it. (It was renamed to mplayer2 only a few years later, causing general confusion.) In 2012, some newer developers, who joined mplayer2 development around 2011, forked mplayer2 again. This second fork was then renamed to mpv.
 
@@ -539,7 +535,7 @@ One result is that mpv development has nothing to do with MPlayer development an
 
 == How do I create a Conditional auto profile that applies to all videos (or all audio)? ==
 
-As per the mpv manual, https://mpv.io/manual/master/, you can create auto-profiles that will automatically apply specific options if specific conditions are met.
+As per the [https://mpv.io/manual/master/ mpv manual], you can create auto-profiles that will automatically apply specific options if specific conditions are met.
 
 The following profiles (added to your config file) automatically apply to all videos files and all audio files, respectively:
 
