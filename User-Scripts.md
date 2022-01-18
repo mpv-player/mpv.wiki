@@ -713,20 +713,23 @@ to be dynamically disabled without having to restart unlike the previous script.
 * **[skiptosilence](https://github.com/detuur/mpv-scripts)**  
   This script skips to the next silence in the file. The intended use for this is to skip until the end of an opening or ending sequence, at which point there's often a short period of silence.
 
-* **[SmartCopyPaste](https://github.com/Eisa01/mpv-scripts#smartcopypaste-script)**  
+* **[SimpleBookmark-1.0](https://github.com/Eisa01/mpv-scripts#simplehistory-script)**  
+  Bookmark with a [ctrl]+[b], then list and access your bookmarks with [b]. Assign your favorites to a keybind then access your favorites with that same keybind. Much more explained in the link above.
+
+* **[SmartCopyPaste-3.0](https://github.com/Eisa01/mpv-scripts#smartcopypaste-script)**  
   Powerful copy paste features. Paste URL or local videos directly to mpv. Copy URL or currently playing video in mpv player then paste to access at a later time. Add videos to playlist simply by pasting. Much more explained in the link above.
 
-* **[SmartCopyPaste-II](https://github.com/Eisa01/mpv-scripts#smartcopypaste-ii-script)**  
-  Powerful copy paste and bookmark features using a log file; log file location for Windows OS: `%APPDATA%\mpv\mpvClipboard.log`, for Linux OS and MAC OS: `~\.config\mpv\mpvClipboard.log`. Paste URL or local videos directly to mpv. Copy URL or currently playing video in mpv player then paste to access at a later time. Bookmark video and its time by copying then paste to access bookmark. Much more explained in the link above.
+* **[SmartCopyPaste-II-3.0](https://github.com/Eisa01/mpv-scripts#smartcopypaste_ii-script)**  
+  Powerful copy paste and clipboard list features using a log file. Select, filter, and search from your clipboard list. Paste URL or local videos directly to mpv. Copy URL or currently playing video in mpv player then paste to access at a later time. Paste to access previously copied times of same video. Much more explained in the link above.
 
-* **[SmartHistory](https://github.com/Eisa01/mpv-scripts#smarthistory-script)**  
-  Powerful history features that logs videos that you opened into a log file along with the time you have reached on each video; log file location for Windows OS: `%APPDATA%\mpv\mpvHistory.log`, for Linux OS and MAC OS: `~\.config\mpv\mpvHistory.log`. Optional resume by [ctrl]+[r] for all videos you have played (auto bookmark). Immediately play last opened video by [ctrl]+[l]. Much more explained in the link above.
+* **[SimpleHistory-1.0](https://github.com/Eisa01/mpv-scripts#simplehistory-script)**  
+  Powerful history features that logs videos that you opened into a log file along with the time you have reached on each video. Select, filter, and search from your history list, Optional resume by [ctrl]+[r] for all videos you have played. Much more explained in the link above.
 
-* **[SimpleUndo](https://github.com/Eisa01/mpv-scripts#simpleundo-script)**  
+* **[SimpleUndo-3.2](https://github.com/Eisa01/mpv-scripts#simpleundo-script)**  
   Simple undo feature. If you accidentally seek/jump to a different time in the video, press undo [ctrl]+[z] to return to your previous time and vice-versa. More details in the link above.
 
-* **[UndoRedo](https://github.com/Eisa01/mpv-scripts#undoredo-script)**  
-  Undo and Redo feature for mpv.  If you seek/jump to a different time in the video, press undo [ctrl]+[z] to linearly undo the seeks/jumps in the video, and press redo [ctrl]+[y] to linearly return to previous undo positions. More details in the link above.
+* **[UndoRedo-2.2](https://github.com/Eisa01/mpv-scripts#undoredo-script)**  
+  Undo and Redo feature for mpv. If you seek/jump to a different time in the video, press undo [ctrl]+[z] to linearly undo the seeks/jumps in the video, and press redo [ctrl]+[y] to linearly return to previous undo positions. More details in the link above.
 
 * **[sopcast](https://github.com/Akemi/mpv-sopcast-hook)**  
   Adds support for sop:// urls.
