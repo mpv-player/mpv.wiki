@@ -713,7 +713,7 @@ to be dynamically disabled without having to restart unlike the previous script.
 * **[skiptosilence](https://github.com/detuur/mpv-scripts)**  
   This script skips to the next silence in the file. The intended use for this is to skip until the end of an opening or ending sequence, at which point there's often a short period of silence.
 
-* **[SimpleBookmark-1.0](https://github.com/Eisa01/mpv-scripts#simplehistory)**  
+* **[SimpleBookmark-1.0](https://github.com/Eisa01/mpv-scripts#simplebookmark)**  
   Bookmark with a [ctrl]+[b], then list and access your bookmarks with [b]. Assign your favorites to a keybind then access your favorites with that same keybind. Much more explained in the link above.
 
 * **[SmartCopyPaste-3.0](https://github.com/Eisa01/mpv-scripts#smartcopypaste)**  
