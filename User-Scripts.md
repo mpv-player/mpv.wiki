@@ -200,6 +200,9 @@ Scripts are usually placed in:
 * **[clock](https://gitlab.com/mozbugbox/mpv-script-mozbugbox)**  
   Constantly show current time on the lower left corner of the video screen.
 
+* **[confluence](https://github.com/ftk/mpv-confluence)**  
+  Open magnet links using [confluence](https://github.com/anacrolix/confluence) HTTP service.
+
 * **[contact-sheet](https://github.com/occivink/mpv-gallery-view)**  
   Display thumbnails of the current file in the style of a contact sheet
 
