@@ -998,6 +998,9 @@ If you want to write your own Lua scripts, have a look at the [documentation of 
 * **[kde-night-color](https://gitlab.com/smaniottonicola/kde-night-color)**  
   Disable Night Color while mpv is running
 
+* **[mpv_inhibit_gnome](https://github.com/Guldoman/mpv_inhibit_gnome)**  
+  Prevent screen blanking on GNOME while content is playing
+
 ## Other
 
 * **[play-with](https://github.com/grmat/play-with)**  
