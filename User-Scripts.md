@@ -200,6 +200,9 @@ Scripts are usually placed in:
 * **[clock](https://gitlab.com/mozbugbox/mpv-script-mozbugbox)**  
   Constantly show current time on the lower left corner of the video screen.
 
+* **[config-saver](https://github.com/Static39/mpv-scripts/tree/main/config-saver)**  
+  Saves current audio track, subtitle track, subtitle position, etc. for all videos in the folder.
+
 * **[confluence](https://github.com/ftk/mpv-confluence)**  
   Open magnet links using [confluence](https://github.com/anacrolix/confluence) HTTP service.
 
