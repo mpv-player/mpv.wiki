@@ -606,6 +606,10 @@ to be dynamically disabled without having to restart unlike the previous script.
 * **[pause-indicator](https://gist.github.com/torque/9dbc69543118347d2e5f43239a7e609a)**  
   Displays a momentary icon that flashes in the middle of the screen, similar to YouTube.
 
+* **[permanent-pause-indicator](https://github.com/oltodosel/mpv-scripts#pause-indicatorlua)**  
+  Displays a permanent indicator in the middle of the screen while mpv is paused.
+[Preview](https://github.com/oltodosel/mpv-scripts/raw/master/pause-indicator.jpg)
+
 * **[pause-when-minimize](https://github.com/mpv-player/mpv/blob/master/TOOLS/lua/pause-when-minimize.lua)**  
   Pauses the player video when minimizing, and unpauses it when brought up again.
 
