@@ -1,0 +1,1 @@
+Rename files on the go directly within the MPV player window without having to leave it.
