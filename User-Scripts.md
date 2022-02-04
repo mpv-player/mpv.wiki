@@ -508,6 +508,9 @@ A simple way to add notes to Anki with Audio, screenshots and/or subtitles, with
 * **[mpvacious](https://github.com/Ajatt-Tools/mpvacious)**  
 Make subs2srs-style Anki cards with automatically generated audio-clips and snapshots. Media files are saved in `ogg/opus` and `webp` formats to save space on AnkiWeb.
 
+* **[mpv-rename](https://github.com/Kayizoku/mpv-rename)**  
+  Rename files on the go directly from within MPV player window without leaving it.
+
 * **[mpvSockets](https://github.com/wis/mpvSockets)**  
   creates one IPC sockets per mpv instance, instead of one socket for the last started instance.   _Supports_: Linux, MacOS and Windows.
 
