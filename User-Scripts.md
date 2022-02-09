@@ -967,8 +967,8 @@ If you want to write your own Lua scripts, have a look at the [documentation of 
 * **[hyperview](https://gist.github.com/bjin/399cb23818ad210941725ef768893499)**  
   Dynamic stretching filter aiming to bring effects similar to GoPro SuperView.
 
-* **[CAS](https://gist.github.com/agyild/bbb4e58298b2f86aa24da3032a0d2ee6)**  
-  AMD FidelityFX Contrast Adaptive Sharpening is a low overhead adaptive sharpening algorithm that AMD includes with their drivers. The algorithm adjusts the amount of sharpening per pixel to target an even level of sharpness across the image. Areas of the input image that are already sharp are sharpened less, while areas that lack detail are sharpened more. This allows for higher overall natural visual sharpness with fewer artifacts. This is a port of ReShade version and lacks the optional scaling feature.
+* **[FidelityFX CAS](https://gist.github.com/agyild/bbb4e58298b2f86aa24da3032a0d2ee6)**  
+  AMD FidelityFX Contrast Adaptive Sharpening (CAS) provides a mixed ability to sharpen and optionally scale an image. The algorithm adjusts the amount of sharpening per pixel to target an even level of sharpness across the image. Areas of the input image that are already sharp are sharpened less, while areas that lack detail are sharpened more. This allows for higher overall natural visual sharpness with fewer artifacts.
 
 ## VapourSynth Scripts
 
