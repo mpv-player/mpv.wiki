@@ -46,7 +46,7 @@ This is not a list of recommendations, just something to give 3rd party projects
   A media player for Android devices based on libmpv.
 
 * [MPV-EASY Player](https://github.com/422658476/MPV-EASY-Player):  
-  A movie player based on mpv.
+  An easy to use, modern video player based on mpv.
 
 * [MPV_lazy](https://github.com/hooke007/MPV_lazy):
   MPV player tossing record windows conf; Chinese comments Quickly help cute new entry; Windows 10 x64  
