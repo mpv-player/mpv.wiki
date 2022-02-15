@@ -977,6 +977,9 @@ If you want to write your own Lua scripts, have a look at the [documentation of 
 * **[NVIDIA Image Scaling](https://gist.github.com/agyild/7e8951915b2bf24526a9343d951db214)**  
   NVIDIA Image Scaling is a spatial scaling and sharpening algorithm. The scaling algorithm uses a 6-tap scaling filter combined with 4 directional scaling and adaptive sharpening filters, which creates nice smooth images and sharp edges. In addition, an adaptive-directional sharpening-only algorithm is available. The directional scaling and sharpening algorithm is named NVScaler while the adaptive-directional-sharpening-only algorithm is named NVSharpen.
 
+* **[Post upscale unsharp masking](https://github.com/garamond13/unsharp_masking.glsl)**  
+  This is mpvs original image sharpening algorithm ported into the shader, in order to work only after upscaling is done.
+
 ## VapourSynth Scripts
 
 * **[mvtools](https://github.com/haasn/gentoo-conf/blob/xor/home/nand/.mpv/filters/mvtools.vpy)**  
