@@ -413,7 +413,7 @@ Use GTK's zenity to add files to playlist, subtitles to playing video or open UR
   Let the text displayed by mpv osd become the language you are most familiar with, that is, language localization, such as 【volume: 100%】 becomes 【音量:100%】.
 
 * **[lrc](https://sr.ht/~guidocella/mpv-lrc)**  
-  Synchronize lyrics with mpv and vim.
+  Download synchronized lyrics of the currently playing song.
 
 * **[lua-mpris](https://github.com/dodo/lua-mpris)**  
   Adds mpris support to mpv.
@@ -1031,4 +1031,3 @@ If you want to write your own Lua scripts, have a look at the [documentation of 
 
 * **[mpv-sponsorblock](https://github.com/po5/mpv_sponsorblock)**  
   Skip sponsor spots in youtube videos. A fully-featured port of the [sponsorblock](https://sponsor.ajay.app/) browser extension.
-  
