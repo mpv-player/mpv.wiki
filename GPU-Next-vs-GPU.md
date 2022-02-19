@@ -7,6 +7,7 @@
 - `--hwdec`
 - `--blend-subs` (#9870)
 - `--gamma-auto`
+- `--cscale`: currently, `gpu-next` uses the `--scale` filter for everything, without the ability to tune it by plane type; subject to change by popular request
 
 #### Difficult / impossible to support, by design
 
