@@ -40,7 +40,7 @@
 - `ewa_lanczos` defaults to using radius 3.2383... in `gpu-next`, rather than the radius 3.0 of `gpu`. Note that the (deleted) `ewa_lanczossharp` prefix also used the 3.2383 radius instead of 3.0, which was the *main* reason for the difference between those two presets in the first place. So, since `ewa_lanczos` now uses the larger radius by default, the difference between it and the "sharper" preset is almost nonexistant.
 - `--tone-mapping=auto`: chooses between `spline`, `bt.2446a` and `bt.2390`, instead of always picking `bt.2390`
 - `--tone-mapping=gamma`: scaling of the parameter has been changed slightly
-- `--tone-mapping=bt.2390`: knee point is now tunable, defaulting to 1.0 instead of the hard-coded 0.5 from `gpu`
+- `--tone-mapping=bt.2390`: knee point is now tunable, defaulting to 1.0 instead of the hard-coded 0.50 from `gpu`
 - `--tone-mapping=linear`: is now perceptually linear instead of linear light
 - `--tone-mapping-mode=auto`: chooses the new mode `luma` by default, in most circumstances
 - `--tone-mapping-mode=hybrid`: uses a different hard-coded tradeoff function
