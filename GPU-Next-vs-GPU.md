@@ -76,3 +76,5 @@
 ### Bugs fixed only in `gpu-next`
 
 - #8223
+- #9863
+- lots more that I forgot about
