@@ -1,1 +1,0 @@
-I cannot get rid of the topbar which shows a play/pause button and time elapsed?
