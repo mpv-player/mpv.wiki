@@ -8,18 +8,22 @@
 - `--blend-subs` (#9870)
 - `--gamma-auto`
 - `--cscale`: currently, `gpu-next` uses the `--scale` filter for everything, without the ability to tune it by plane type; subject to change by popular request
+- `--dither=error-diffusion` (#9415)
+- `libmpv` integration (#9475)
 
 #### Difficult / impossible to support, by design
 
 - `--fbo-format`: the best we can currently do is disable FBOs (`--gpu-dumb-mode=yes`) or force 8-bit FBOs (option not yet implemented)
+- `--icc-force-contrast`: ICC/3DLUT color management is currently in a state of flux and will be rewritten soon, no idea what will happen to this option as a result
 
 #### Deliberate omissions
 
-- `--sharpen`: Very low quality and easily replaced by (better) custom shaders
+- `--sharpen`: Very low quality and easily replaced by (better) custom shaders (#9387, #9845)
 - `ewa_lanczossharp` / `ewa_lanczossoft`: Easily replicated by tuning `ewa_lanczos` (see below for further justification)
 - `haasnsoft`: Easily replicated by tuning `ewa_lanczos`
 - `--tone-mapping-max-boost`: crutch for bad tone-mapping functions and lack of black point handling
 - `--vf=format:light=...`: OOTFs are tied to the EOTF in `gpu-next`, and can no longer be adjusted independently
+- `--scaler-resizes-only`: enabled by design in `gpu-next`, so the option does nothing
 
 ### Differences in behavior
 
@@ -43,6 +47,8 @@
 - `--gamut-mapping-mode=auto`: picks the new mode `darken` by default
 - `--gamut-mapping-mode=warn`: makes out-of-gamut pixels magenta, instead of inverting them
 - `--hdr-compute-peak`: `gpu-next` generally uses frame-exact results, rather than delaying detected peaks by a frame
+- `--scale=box` is no longer resizable, but see:
+- `--scale` can now be used directly on window functions, removing the need for `--scale-window` + `--scale=box` combo; in addition, a few new functions are available while others have been removed
 
 #### Custom shader support
 
@@ -66,3 +72,7 @@
 - `--tone-mapping-crosstalk`
 - `--tone-mapping-mode=luma`
 - `--allow-delayed-peak-detect`
+
+### Bugs fixed only in `gpu-next`
+
+- #8223
