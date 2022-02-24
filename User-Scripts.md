@@ -692,6 +692,8 @@ to be dynamically disabled without having to restart unlike the previous script.
 
 * **[save-sub-delay](https://github.com/zc62/mpv-scripts/blob/master/save-sub-delay.lua)**  
   This script saves the sub-delay quantity for each file. When next time the file is opened, sub-delay is automatically restored.
+* **[save-playlist](https://github.com/NaiveInvestigator/save-playlist)**  
+  This script saves your playlist to the working directory of the mpv process.
 
 * **[seek-to](https://github.com/occivink/mpv-scripts#seek-tolua)**  
   Seek to an absolute timestamp specified via keyboard input.
