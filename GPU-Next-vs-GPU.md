@@ -10,6 +10,7 @@
 - `--cscale`: currently, `gpu-next` uses the `--scale` filter for everything, without the ability to tune it by plane type; subject to change by popular request
 - `--dither=error-diffusion` (#9415)
 - `libmpv` integration (#9475)
+- Presentation feedback
 
 #### Difficult / impossible to support, by design
 
