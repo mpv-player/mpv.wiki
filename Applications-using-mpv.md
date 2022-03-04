@@ -20,7 +20,7 @@ This is not a list of recommendations, just something to give 3rd party projects
 
 * [Haruna](https://invent.kde.org/multimedia/haruna):   
   A video player built with Qt/QML on top of libmpv.
-* [Harmonoid](https://github.com/harmonoid/harmonoid)
+* [Harmonoid](https://github.com/harmonoid/harmonoid):    
   A music player built with Flutter depends on libmpv.
 * [IINA](https://lhc70000.github.io/iina/):  
   A media player for macOS 10.10+ based on mpv.
