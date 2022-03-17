@@ -10,7 +10,6 @@
 - `--dither=error-diffusion` (#9415)
 - `libmpv` integration (#9475)
 - Presentation feedback
-- `--icc-force-contrast` (pending ICC profile rewrite)
 
 #### Difficult / impossible to support, by design
 
