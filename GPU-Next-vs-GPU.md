@@ -1,5 +1,3 @@
-**Disclaimer:** This is a very incomplete, WIP list.
-
 ### Known limitations / missing options
 
 #### Not yet implemented
