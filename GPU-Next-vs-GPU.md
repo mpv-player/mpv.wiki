@@ -2,7 +2,7 @@
 
 #### Not yet implemented
 
-- `--blend-subs` (#9870)
+- `--blend-subtitles` (#9870)
 - `--gamma-factor` and `--gamma-auto`
 - `--cscale`: currently, `gpu-next` uses the `--scale` filter for everything, without the ability to tune it by plane type; subject to change by popular request
 - `--dither=error-diffusion` (#9415)
