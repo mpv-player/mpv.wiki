@@ -149,7 +149,7 @@ Scripts are usually placed in:
 * **[betterchapters](https://gist.github.com/Hakkin/4f978a5c87c31f7fe3ae) ([update](https://github.com/mpv-player/mpv/issues/4738#issuecomment-321298846))**  
   Loads the next or previous playlist entry if there are no more chapters in the seek direction.
 
-* **[blackout](https://github.com/dya-tel/mpv-scripts)**  
+* **[blackout](https://github.com/sibwaf/mpv-scripts)**  
   A fast crossplatform boss-key, but without window minimization (and possible problems with some VO drivers).
 
 * **[blur-edges](https://github.com/occivink/mpv-scripts#blur-edgeslua)**  
@@ -343,7 +343,7 @@ Allows input.conf commands to be cycled through with keybinds.
   Automatically adjust playback speed to synchronize the video to the display if possible (eg. by adjusting 23.976 Hz to 24 Hz for better compatibility with a 60 Hz display).
 **Obsolete:** mpv now has a native display-sync option.
 
-* **[fuzzydir](https://github.com/dya-tel/mpv-scripts)**  
+* **[fuzzydir](https://github.com/sibwaf/mpv-scripts)**  
   Allows using wildcards for `sub-file-paths` and `audio-file-paths`.
 
 * **[gallery-dl_hook](https://github.com/jgreco/mpv-scripts/blob/master/gallery-dl_hook.lua)**  
