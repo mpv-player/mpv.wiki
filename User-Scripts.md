@@ -195,7 +195,7 @@ Scripts are usually placed in:
   Paste URLs directly from clipboard into mpv
 
 * **[cp-paste-URL](git@github.com:yassin-l/cp-paste-url.git)**  
-  a fork of `[copy-paste-URL](https://github.com/zenyd/mpv-scripts)` with support for **linux**.
+  a fork of [copy-paste-URL](https://github.com/zenyd/mpv-scripts) with support for **linux**.
 
 * **[Tcl/Tk context menu](https://gist.github.com/avih/bee746200b5712220b8bd2f230e535de)**  
   Configurable context-menu based on Tcl/Tk, for *nix/Windows and probably macOS too.
