@@ -268,6 +268,9 @@ Allows input.conf commands to be cycled through with keybinds.
 * **[dessubdb](https://github.com/demanuel/dessubdb/blob/master/mpv.lua)**  
   Download automatically subtitles from the thesubdb.com using [DESSubdb](https://github.com/demanuel/dessubdb).
 
+* **[delete-current-file](https://github.com/stax76/mpv-scripts)**  
+  After confirmation, moves the currently playing file instantly to the recycle bin.
+
 * **[delete-file](https://github.com/zenyd/mpv-scripts)**  
   Provides the ability to delete files being played through mpv
 
