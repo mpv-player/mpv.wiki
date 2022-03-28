@@ -1,3 +1,5 @@
+This page documents the known differences between `vo_gpu_next` and `vo_gpu` (that is, between `--vo=gpu-next` and `--vo=gpu`).
+
 ### Known limitations / missing options
 
 #### Not yet implemented
