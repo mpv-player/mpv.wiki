@@ -334,7 +334,7 @@ For technically inclined people: there was also a [https://github.com/mpv-player
 
 In mpv 0.21.0 the default OSC layout was changed to the bottom bar, along with other settings that worked better with it.
 
-Create a <code>lua-settings/osc.conf</code> text file inside mpv’s configuration directory and use the following settings:
+Create a <code>script-opts/osc.conf</code> text file inside mpv’s configuration directory and use the following settings:
 
 <source lang="ini">layout=box
 seekbarstyle=slider
@@ -342,7 +342,7 @@ deadzonesize=0
 minmousemove=3</source>
 In mpv 0.22.0, bottombar and topbar layouts were enlarged to have the same size in <code>scalewindowed=1</code> as before with <code>scalewindowed=1.5</code>.
 
-If you were using those layouts already and want the scale back as it was before 0.22.0, calculate it with <code>𝑥/1.5</code> where 𝑥 is the old value. So if are looking for the equivalent to <code>scalewindowed=1</code>, use these <code>lua-settings/osc.conf</code>:
+If you were using those layouts already and want the scale back as it was before 0.22.0, calculate it with <code>𝑥/1.5</code> where 𝑥 is the old value. So if are looking for the equivalent to <code>scalewindowed=1</code>, use these <code>script-opts/osc.conf</code>:
 
 <source lang="ini">scalewindowed=0.666
 scalefullscreen=0.666</source>
