@@ -845,6 +845,9 @@ to be dynamically disabled without having to restart unlike the previous script.
 * **[streamsave](https://github.com/Sagnac/streamsave)**  
   Save live streams and clip videos without encoding.
 
+* **[tethys](https://github.com/Zren/mpv-osc-tethys)**  
+  An OSC UI replacement for MPV with icons from the bomi video player. Also contains thumbnail preview and a picture-in-picture button.
+
 * **[time](https://github.com/mustaqimM/mpv-scripts/blob/master/time.lua)**  
   Shows the current time or the time at which playback will end.
 
