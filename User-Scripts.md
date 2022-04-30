@@ -618,6 +618,9 @@ to be dynamically disabled without having to restart unlike the previous script.
 * **[osd-clock](https://github.com/blue-sky-r/mpv/blob/master/scripts/osd-clock.lua)**  
   Periodically shows OSD clock (many configurable options).
 
+* **[osm](https://github.com/stax76/mpv-scripts)**  
+  Shows a customizable on screen menu, which is useful to navigate via remote control.
+
 * **[pause-indicator](https://gist.github.com/torque/9dbc69543118347d2e5f43239a7e609a)**  
   Displays a momentary icon that flashes in the middle of the screen, similar to YouTube.
 
