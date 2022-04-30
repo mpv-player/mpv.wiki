@@ -49,9 +49,6 @@ This is not a list of recommendations, just something to give 3rd party projects
 * [MPV-EASY Player](https://github.com/422658476/MPV-EASY-Player):  
   An easy to use, modern video player based on mpv.
 
-* [MPV_lazy](https://github.com/hooke007/MPV_lazy):
-  MPV player tossing record windows conf; Chinese comments Quickly help cute new entry; Windows 10 x64  
-
 * [mpv.net](https://mpv-net.github.io/mpv.net-web-site/):  
   Windows player similar to the original mpv player plus modern GUI.
 
@@ -92,6 +89,9 @@ This is not a list of recommendations, just something to give 3rd party projects
 
 * [Karaoke Mugen](https://karaokes.moe): 
   Karaoke management app aimed at parties and events using mpv for playback (video + .ass files)
+
+* [MPV_lazy](https://github.com/hooke007/MPV_lazy):  
+  Yet another localization(Chinese) project about mpv-related things. (Windows)
 
 * [mpvQC](https://github.com/mpvqc/mpvQC):  
   libmpv based application for quality control of videos
