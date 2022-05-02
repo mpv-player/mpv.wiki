@@ -179,6 +179,9 @@ Scripts are usually placed in:
 * **[chapterskip](https://github.com/po5/chapterskip)**  
   Automatically skip chapters based on title.
 
+* **[chapters-menu](https://github.com/Seme4eg/mpv-scripts/tree/master#chapters-menu)**  
+  List all chapters of current video, search and choose any.
+
 * **[censor](https://github.com/zenyd/mpv-scripts)**  
   Skip over parts of videos you don't want (others) to view
 
@@ -412,6 +415,9 @@ Use Zenity and youtube-dl to search youtube videos.
 * **[last.fm scrobbler](https://github.com/l29ah/w3crapcli/blob/master/last.fm/mpv-lastfm.lua)**  
   Sends the information about playing tracks to [last.fm](http://last.fm/), see http://www.last.fm/help/faq?category=99 for more info.
 
+* **[leader key](https://github.com/Seme4eg/mpv-scripts/tree/master#leader)**  
+  Adds /leader/ key to your mpv. With prefixes and [which-key](https://github.com/justbur/emacs-which-key) functionality. [demo](https://i.imgur.com/dUWFu3u.gif)
+
 * **[libass_sub_selector](https://github.com/po5/libass_sub_selector)**  
   Visually select individual subtitles a la PotPlayer.
 
@@ -567,6 +573,9 @@ Make subs2srs-style Anki cards with automatically generated audio-clips and snap
 
 * **[multisocket](https://github.com/AN3223/dotfiles/blob/master/.config/mpv/scripts/multisocket.lua)**  
   Creates a numbered socket for each instance of mpv
+
+* **[M-x](https://github.com/Seme4eg/mpv-scripts/tree/master#m-x)**  
+  A menu that shows all commands you have available, key bindings and commends (if present) and from which you can call any of those commands. [demo](https://i.imgur.com/8zTPTzK.gif)
 
 * **[myshows](https://github.com/gim-/mpv-plugin-myshows)**  
   Marks currently watched episode on MyShows website.
