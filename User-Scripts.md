@@ -416,7 +416,7 @@ Use Zenity and youtube-dl to search youtube videos.
   Sends the information about playing tracks to [last.fm](http://last.fm/), see http://www.last.fm/help/faq?category=99 for more info.
 
 * **[leader key](https://github.com/Seme4eg/mpv-scripts/tree/master#leader)**  
-  Adds /leader/ key to your mpv. With prefixes and [which-key](https://github.com/justbur/emacs-which-key) functionality. [demo](https://i.imgur.com/dUWFu3u.gif)
+  Adds _leader_ key to your mpv. With prefixes and [which-key](https://github.com/justbur/emacs-which-key) functionality. [demo](https://i.imgur.com/dUWFu3u.gif)
 
 * **[libass_sub_selector](https://github.com/po5/libass_sub_selector)**  
   Visually select individual subtitles a la PotPlayer.
