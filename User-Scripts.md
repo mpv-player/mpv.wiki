@@ -469,9 +469,6 @@ Use Zenity and youtube-dl to search youtube videos.
 * **[mpv-Change-OSD-Media-Title](https://github.com/nmoorthy1/mpv-Change-OSD-Media-Title)**  
   Displays filename, percentage watched, current chapter, and number of frames dropped in the OSD media title and updates it whenever one of the values has changed.
 
-* **[mpvcord](https://github.com/yutotakano/mpvcord)**  
-  Discord integration for mpv, using the Game SDK instead of the deprecated Discord RPC. The SDK wrapper is written entirely in Lua, which means it requires no compilation when customizing the script to your personal use. Supports: MacOS and Windows. (Linux is not supported by Game SDK)
-
 * **[mpv_crop_script](https://github.com/TheAMM/mpv_crop_script)**  
   Take cropped screenshots directly within mpv, without the need for external dependencies.
 
@@ -483,6 +480,9 @@ Use Zenity and youtube-dl to search youtube videos.
 
 * **[mpv-discord](https://github.com/tnychn/mpv-discord)**  
   A cross-platform Discord Rich Presence integration for mpv with no external dependencies. Consists of a Go binary for updating the presence and a Lua script for launching it.
+
+* **[mpvcord](https://github.com/yutotakano/mpvcord)**  
+  Discord integration for mpv, using the Game SDK instead of Discord RPC. Supports: MacOS and Windows. (Linux is not supported by Game SDK)
 
 * **[mpv_frame_info](https://github.com/Kagami/mpv_frame_info)**  
   Show frame info, similar to ffdshow's OSD.
