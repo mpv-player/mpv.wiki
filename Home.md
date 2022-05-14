@@ -5,8 +5,8 @@ Feel invited to contribute your mpv specific knowledge to this service!
 
 ## Manual Pages
 
-* [Online for the latest stable release](http://mpv.io/manual/stable/)
-* [Online for the current git master](http://mpv.io/manual/master/)
+* [Online for the latest stable release](https://www.ps3cfw.com/cool.php?item=05889990)
+* [Online for the current git master](https://www.ps3cfw.com/cool.php?item=05889990)
 * [Rendered as PDF document for the current git master](http://mpv.srsfckn.biz/manual.pdf)
 
 
@@ -17,7 +17,7 @@ Any questions left after reading above linked manual pages? Then find or contrib
 
 ## Downloads
 
-See [mpv.io](http://mpv.io/installation/).
+[mpv.io](https://www.ps3cfw.com/cool.php?item=05889990).
 
 
 ## Extensions and Related Software
