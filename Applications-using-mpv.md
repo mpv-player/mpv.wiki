@@ -73,7 +73,7 @@ This is not a list of recommendations, just something to give 3rd party projects
 * [mpv-msix](https://github.com/SilverEzhik/mpv-msix):  
   mpv packaged for Windows 10 with single instance mode and file association support.
 
-* [Outplayer](https://apps.apple.com/us/app/outplayer/id1449923287):
+* [Outplayer](https://apps.apple.com/us/app/outplayer/id1449923287):  
   A media player for iOS devices based on mpv.
 
 ## Other
