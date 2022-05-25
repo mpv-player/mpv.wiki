@@ -1,4 +1,4 @@
-How to make Simulcasts (ripped by HorribleSubs) watchable with mpv
+How to make Simulcasts watchable with mpv
 ==================================================================
 
 Motivation
