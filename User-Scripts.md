@@ -935,8 +935,9 @@ Use voice synthesis to read subtitles out-loud (Currently uses `say` on MacOS.  
 * **[youtube-download](https://github.com/cvzi/mpv-youtube-download)**  
   Download youtube video or audio with one key press
 
-* **[youtube-quality](https://github.com/jgreco/mpv-youtube-quality)**  
-  A menu for changing youtube video quality (ytdl-format) on the fly, as though you were using the web player.
+* **[youtube-quality](https://github.com/jgreco/mpv-youtube-quality)** ⚠️ *original, outdated*  
+  **[quality-menu](https://github.com/christoph-heinrich/mpv-quality-menu)** *fork, updated*  
+  A menu for changing the streamed [video](https://github.com/christoph-heinrich/mpv-quality-menu/raw/master/quality-menu-preview-video.jpg) and [audio](https://github.com/christoph-heinrich/mpv-quality-menu/raw/master/quality-menu-preview-audio.jpg) quality (ytdl-format) on the fly with optional osc integration.  
 
 * **[youtube-search](https://github.com/CogentRedTester/mpv-scripts/blob/master/youtube-search.lua)**  
   A script that allows users to search youtube and open results from within mpv. Requires a couple of extra API scripts, along with curl and a personal youtube API key.
