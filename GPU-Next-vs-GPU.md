@@ -13,7 +13,7 @@ This page documents the known differences between `vo_gpu_next` and `vo_gpu` (th
 #### Difficult / impossible to support, by design
 
 - `--fbo-format`: the best we can currently do is disable FBOs (`--gpu-dumb-mode=yes`) or force 8-bit FBOs (option not yet implemented)
-- `--icc-force-contrast`: ICC/3DLUT color management is currently in a state of flux and will be rewritten soon, no idea what will happen to this option as a result
+- `--icc-force-contrast`: ~~ICC/3DLUT color management is currently in a state of flux and will be rewritten soon, no idea what will happen to this option as a result~~ ICC/3DLUT handling has been rewritten, but the new options are not yet implemented in the mpv API.
 
 #### Deliberate omissions
 
