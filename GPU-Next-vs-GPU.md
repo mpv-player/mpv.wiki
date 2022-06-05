@@ -9,6 +9,10 @@ This page documents the known differences between `vo_gpu_next` and `vo_gpu` (th
 - `--cscale`: currently, `gpu-next` uses the `--scale` filter for everything, without the ability to tune it by plane type; subject to change by popular request
 - `--dither=error-diffusion` (#9415)
 
+#### Known bugs
+
+- Subtitles not getting updated correctly for screenshots (double display, wrong resolution, cut off, etc.)
+
 #### Difficult / impossible to support, by design
 
 - `--fbo-format`: the best we can currently do is disable FBOs (`--gpu-dumb-mode=yes`) or force 8-bit FBOs (option not yet implemented)
