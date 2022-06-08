@@ -62,7 +62,17 @@ This page documents the known differences between `vo_gpu_next` and `vo_gpu` (th
 
 #### New functionality
 
-- Support for Dolby Vision content (reshaping only)
+- Support for Dolby Vision content (MMR and reshaping for all profiles and IPTPQc2 for profile 5, but no NLQ of FEL and EL summation for profile 7 (Blu-ray), no support for trims artistic metadata, but there is support for HLG Dolby Vision of iPhones including convertion to PQ, since Windows lacks HLG passthrough). EL summation can be done with https://github.com/quietvoid/vs-nlq (see https://github.com/quietvoid/dovi_tool/issues/44#issuecomment-996410366), maybe will be added later. You need to parse RPU to understand whether Blu-ray second video stream is MEL or FEL, it cannot be recognized by bitrate.
+
+Only Vulkan supports autotrigger of HDR Windows mode in SDR Windows mode, but since Nvidia driver 442.92 (first DirectX 12 Ultimate driver) d3d11 HDR autotrigger is not supported (in Chrome and MadVR too). To correctly present linear RGB of BT.2020 primaries you get after MMR and decoding of IPTPQc2 you need to make it think it is PQ and BT.2020 primaries to select (hint) correct swapchain and force libplacebo to convert to that (matrix with reshaping and range are done by libplacebo, so those are always correct). This can be done with **mpv.com --vf=format=gamma=pq:primaries=bt.2020:colorlevels=full --target-colorspace-hint=yes -hwdec=nvdec --gpu-api=vulkan -vo=gpu-next profile5.mp4** for profile 5, autotrigger of HDR will work for profile 5 Dolby Vision. That is a bug for profile 5, profile 8 is not affected since it is also has transfer and primaries tagged in VUI, not only in RPU.
+
+--gpu-api=d3d11 -vo=gpu-next does not support -hwdec=nvdec, while --gpu-api=d3d11 -vo=gpu-next does not support -hwdec=d3d11va, use them the opposite way. Since only nvdec (of Turing and later, Intel also, but that is not work in progress in ffmpeg) supports 4:4:4 10 bit HEVC video you will have to use Vulkan to activate HW decoding for it.
+
+Profile 5 Dolby Vision uses left chroma siting even though it uses BT.2020 primaries while profile 7 for Blu-ray and 8 uses top-left. That should be correctly applied in 420 --> 444 (after which --> R'G'B' or --> L'M'S' happens) convertion if it is tagged in VUI (all movies are tagged correctly, since that is internal HEVC field after Dolby encoder, but on some profile 5 samples it may be absent but that is not a problem since by HEVC default it is still left).
+
+Other Dolby Vision profiles in AV1 or H.264 and other methods are not supported and Dolby even deprecated H.264 profile 4, so it will be hard to reverse engineer it.
+
+An interesting characteristic of Dolby Vision Profile 5 streams is that they use 10-bit full-range ICtCp instead of 10-bit limited range YCbCr: ICtCp is a more perceptually accurate colorspace than YCbCr, and requires full range color to be used, boosting perceptual quality further. Unfortunately, such content needs to be remapped to 12-bit following the specification, which means that a 12 bit PQ swapchain is required on Nvidia Vulkan or d3d11 side (or P012 for 420 12 bit), but for that float PQ buffers are needed but not supported (example that uses RGBA_F16 with transfer:LINEAR_HDR is Chrome as can be seen in chrome://gpu in HDR mode).
 
 #### New options
 - `--interpolation-preserve`
@@ -74,6 +84,7 @@ This page documents the known differences between `vo_gpu_next` and `vo_gpu` (th
 - `--tone-mapping-crosstalk`
 - `--tone-mapping-mode=luma`
 - `--allow-delayed-peak-detect`
+- `--vd-lavc-film-grain=cpu/gpu/auto`: AV1 film grain synthesis can be offloaded to the GPU for higher decoding performance
 
 ### Bugs fixed only in `gpu-next`
 
