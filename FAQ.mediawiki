@@ -87,6 +87,45 @@ Unfortunately, this can cause stability issues - GL applications sometimes rando
 <li> Unrelated, but if you have performance issues, try <code>echo high > /sys/class/drm/card0/device/power_dpm_force_performance_level</code>.</li>
 </ul>
 
+== Recommended GPU hardware ==
+
+Since mpv normally renders video with shaders rather than fixed-function video hardware (it does that for the sake of quality and consistency), the GPU hardware and the quality of its drivers is very important for mpv to function well.
+
+We're only portraying the situation on Linux. The author doesn't know the situation on Windows. Apple is completely incompetent and evil in the graphics area, please don't buy their products. Most notably, mpv still uses portable APIs on macOS, which Apple has declared deprecated and which are seemingly only updated to continuously ruin performance.
+
+=== amdgpu (open source) ===
+
+These seem to work pretty well. There are some consistent issues, but there is hope. Their discrete GPUs are usually powerful enough to handle even advanced render settings at high resolutions and frame rates. Newer models (Vega and later) seem to cause more problems. Some stability problems in various kernel releases, because they ported bad Windows code to the Linux kernel (FPU usage and improper context management).
+
+=== amdgpu-pro (closed source) ===
+
+Unknown. Might work well, but may cause additional problems in theory. Since open-source amdgpu drivers work pretty well (and supposedly better than amdgpu-pro in some cases), it's possible that they only provide an additional source of problems.
+
+In any case, you can switch to amdgpu drivers without losing much.
+
+=== Intel ===
+
+Their hardware is relatively weak, and their drivers are chaotic. If you manage to pick the right driver versions, things will probably work very well up to medium settings. However, there are frequent problems (some of them seemingly never being fixed), and it is known that driver release versions have bugs not present in git. Also, they always start new drivers instead of improving what they have, which will make your life as an Intel user stressful.
+
+However, if your PC is a laptop, you might have to choose pure Intel over Hybrid Graphics, at least now it could only do on a windows system using <code>--gpu-api=d3d11</code> then select hybrid graphics <code>--d3d11-adapter=...</code> or <code>--gpu-api=vulkan</code> with [https://mpv.io/manual/master/#options-vulkan-device <code>--vulkan-device=...</code>]. Not recommended enabling hybrid graphics while running on battery, it will drain fast
+
+=== Nvidia ===
+
+No. Their hardware may be pretty good, but their drivers are problematic. They are closed source and tend to replace system libraries at installation. In addition, they tend to be behind the open-source APIs (for example, there is still no presentation feedback at all in their GL implementation). Nvidia drivers also seem to cause frequent system stability problems. There are weird quirks like huge user-noticeable timeouts at initialization, which shouldn't exist at all.
+
+While Nvidia used to be recommended in the past (at least by the author), it keeps getting worse.
+
+=== Mobile ===
+
+Why would you buy a device that was designed to spy on you for the purpose of making megacorps even richer? That's kind of stupid, you know.
+
+Anyway, all mobile GPUs are bad, both in the hardware implementation, drivers, and the fact that mobile devices are not very powerful unless you're fine with them draining your battery in minutes. Mobile GPUs can be fairly efficient if you use their fixed-function video decoding & rendering pipeline, but mpv does not attempt to do so.
+
+=== ARM/Linux ===
+
+There are many "embedded" or "mini computer" boards with powerful ARM chips. Consumers usually run Linux on them. They are all trash in all aspects. Roughly as bad or worse than mobile devices.
+
+Although mpv has some support for RPI and Rockchip devices, which may or may not work well for you.
 
 == I am using NVIDIA G-Sync on Windows and running mpv in fullscreen mode reduces the frame rate of other displays ==
 
