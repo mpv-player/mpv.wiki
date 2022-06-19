@@ -133,7 +133,7 @@ Scripts are usually placed in:
 * **[auto-save-state](https://github.com/AN3223/dotfiles/blob/master/.config/mpv/scripts/auto-save-state.lua)**  
   Periodically saves progress with write-watch-later-config, and also cleans up the watch later data after the file is finished playing (so playlists may continue at the correct file).
 
-* **[autosave](https://gist.github.com/Hakkin/5489e511bd6c8068a0fc09304c9c5a82)**  
+* **[autosave](https://gist.github.com/CyberShadow/2f71a97fb85ed42146f6d9f522bc34ef)**  
   Periodically saves "watch later" data during playback, rather than only saving on quit.
 
 * **[autospeed](https://github.com/kevinlekiller/mpv_scripts/blob/master/autospeed/)**  
