@@ -448,6 +448,10 @@ Use Zenity and youtube-dl to search youtube videos.
 * **[createchapter](https://github.com/shinchiro/mpv-createchapter)**  
   Temporarily mark the current playback position as a chapter so you can seek to it later. Also allows writing current chapters as XML. Based on `mark-chapter`.
 
+* **[chapter-make-read](https://github.com/dyphire/mpv-scripts/blob/main/chapter_make_read.lua)**  
+  - Implementation read and automatically load the namesake external chapter file with extension of CHP.
+  - Temporarily mark the current playback position as a chapter so you can seek to it later. Also allows writing current chapters as CHP or XML. Based on `createchapter`.
+
 * **[minesweeper](https://github.com/wiiaboo/mpv-scripts/blob/master/mines.lua)**  
   Minesweeper game.
 
