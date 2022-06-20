@@ -453,6 +453,9 @@ Use Zenity and youtube-dl to search youtube videos.
   - Implementation read and automatically load the namesake external chapter file with extension of CHP.
   - Temporarily mark the current playback position as a chapter so you can seek to it later. Also allows writing current chapters as CHP or XML. Based on `createchapter`.
 
+* **[metadata-osd](https://github.com/vc-01/metadata-osd)**  
+  Show metadata as e.g. album, track, or movie chapters on a dedicated OSD.
+
 * **[minesweeper](https://github.com/wiiaboo/mpv-scripts/blob/master/mines.lua)**  
   Minesweeper game.
 
