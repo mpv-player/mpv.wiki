@@ -859,6 +859,9 @@ to be dynamically disabled without having to restart unlike the previous script.
 * **[subs2srs](https://github.com/kelciour/mpv-scripts/blob/master/subs2srs.lua)**  
   Automatically add new card in Anki with audio, picture and text.
 
+* **[sub-transition](https://github.com/Ajatt-Tools/sub_transition)**  
+  Speed up playback when no subtitles are visible. 
+
 * **[stats](https://github.com/Argon-/mpv-stats/)**  
   Display some statistics about the currently played file on-screen.
 
