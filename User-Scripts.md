@@ -886,6 +886,9 @@ to be dynamically disabled without having to restart unlike the previous script.
 * **[trackselect](https://github.com/po5/trackselect)**  
   Automatically select your preferred tracks based on title.
 
+* **[track-menu](https://github.com/dyphire/mpv-scripts/blob/main/track-menu.lua)**  
+  Implements an interractive track liste.
+
 * **[tree-profiles](https://github.com/fbriere/mpv-scripts/blob/master/scripts/tree-profiles.lua)**  
 Automatically apply profiles to certain directories or files.
 
