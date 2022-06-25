@@ -97,6 +97,9 @@ Scripts are usually placed in:
 * **[acompressor](https://github.com/mpv-player/mpv/blob/master/TOOLS/lua/acompressor.lua)**  
   Dynamic range compressor using acompressor ffmpeg filter with controls to dynamically adjust parameters.
 
+* **[adevice-list](https://github.com/dyphire/mpv-scripts/blob/main/adevice-list.lua)**  
+  Implements an interractive audio-device list.
+
 * **[always-play-on-startup](https://github.com/AN3223/dotfiles/blob/master/.config/mpv/scripts/always-play-on-startup.lua)**  
   Always play on startup, never start playback in a paused state.
 
