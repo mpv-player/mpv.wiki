@@ -380,6 +380,9 @@ Allows input.conf commands to be cycled through with keybinds.
 * **[groupwatch_sync](https://github.com/po5/groupwatch_sync)**  
   Quickly get back in sync with a group watch by adjusting playback speed.
 
+* **[guess-media-title](https://github.com/zenwarr/mpv-config/blob/master/scripts/guess-media-title.lua)**  
+  Uses [guessit](https://github.com/guessit-io/guessit) to detect a media title by filename and set `force-media-title` variable. Useful for getting cleaner screenshot file names.
+
 * **[histogram](https://github.com/detuur/mpv-scripts)**  
   Exposes a configurable way to overlay ffmpeg histograms in mpv. There is a substantial amount of config available.
 
