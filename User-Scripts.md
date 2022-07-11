@@ -838,7 +838,8 @@ to be dynamically disabled without having to restart unlike the previous script.
 * **[sub-bookmarks](https://github.com/kelciour/mpv-scripts/blob/master/sub-bookmarks.lua)**  
   Save current position and subtitles in .txt file.
 
-* **[sub-export](https://github.com/kelciour/mpv-scripts/blob/master/sub-export.lua)**  
+* **[sub-export](https://github.com/kelciour/mpv-scripts/blob/master/sub-export.lua)** ⚠️ *original, outdated*  
+  **[sub_export](https://github.com/dyphire/mpv-scripts/blob/main/sub_export.lua)** *fork, updated*  
   Extract selected subtitles from .mkv file.
 
 * **[sub-playback](https://github.com/kelciour/mpv-scripts/blob/master/sub-playback.lua)**  
