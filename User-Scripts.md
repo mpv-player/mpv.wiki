@@ -186,6 +186,9 @@ Scripts are usually placed in:
 * **[chapterskip](https://github.com/po5/chapterskip)**  
   Automatically skip chapters based on title.
 
+* **[chapter-list](https://github.com/dyphire/mpv-scripts/blob/main/chapter-list.lua)**  
+  Implements an interractive chapter list. Based on [CogentRedTester/chapter-list.lua](https://github.com/CogentRedTester/mpv-scroll-list/blob/master/examples/chapter-list.lua).
+
 * **[chapters-menu](https://github.com/Seme4eg/mpv-scripts/tree/master#chapters-menu)**  
   List all chapters of current video, search and choose any.
 
@@ -890,7 +893,7 @@ to be dynamically disabled without having to restart unlike the previous script.
   Automatically select your preferred tracks based on title.
 
 * **[track-menu](https://github.com/dyphire/mpv-scripts/blob/main/track-menu.lua)**  
-  Implements an interractive track liste.
+  Implements an interractive track list.
 
 * **[tree-profiles](https://github.com/fbriere/mpv-scripts/blob/master/scripts/tree-profiles.lua)**  
 Automatically apply profiles to certain directories or files.
