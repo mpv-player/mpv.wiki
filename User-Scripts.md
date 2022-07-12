@@ -784,6 +784,9 @@ to be dynamically disabled without having to restart unlike the previous script.
 * **[SmartCopyPaste-II-3.0](https://github.com/Eisa01/mpv-scripts#smartcopypaste_ii)**  
   Powerful copy paste and clipboard list features using a log file. Select, filter, and search from your clipboard list. Paste URL or local videos directly to mpv. Copy URL or currently playing video in mpv player then paste to access at a later time. Paste to access previously copied times of same video. Much more explained in the link above.
 
+* **[smart-volume](https://github.com/stax76/mpv-scripts)**  
+  Records the volume per file in order to restore it in future sessions. What is recorded and restored is the volume offset relative to the session average volume. For every song the last six sessions are recorded, the average of that is used.
+
 * **[SimpleHistory-1.0](https://github.com/Eisa01/mpv-scripts#simplehistory)**  
   Powerful history features that logs videos that you opened into a log file along with the time you have reached on each video. Select, filter, and search from your history list, Optional resume by [ctrl]+[r] for all videos you have played. Much more explained in the link above.
 
