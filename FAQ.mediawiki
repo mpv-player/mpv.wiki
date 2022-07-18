@@ -74,7 +74,7 @@ Unfortunately, this can cause stability issues - GL applications sometimes rando
 <li> Start Compton in a terminal as follows: <code>compton --backend=glx</code></li>
 <li> Start mpv </li>
 </ol>
-[https://whirm.eu/posts/fix-for-xorgs-modesetting-driver-tearing/ This post (dead link)] explains the procedure in more details.
+[https://web.archive.org/web/20180916133157/https://whirm.eu/posts/fix-for-xorgs-modesetting-driver-tearing/ This archived post] explains the procedure in more details.
 </li>
 </ul>
 
