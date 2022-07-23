@@ -576,6 +576,11 @@ Make subs2srs-style Anki cards with automatically generated audio-clips and snap
 * **[mpv-twitch-chat](https://github.com/CrendKing/mpv-twitch-chat/)**  
   Show Twitch chat messages as subtitles when watching Twitch VOD with mpv.
 
+* **[mpv-twitch-chat-irc](https://github.com/morrah/mpv-twitch-chat-irc)**  
+  Show Twitch chat messages as subtitles when watching Twitch LIVE with mpv.
+
+  Based on [mpv Twitch Chat](https://github.com/CrendKing/mpv-twitch-chat/) for VODs, but since `mpv-twitch-chat` uses Twitch API to retrieve comments history, it doesn't support live chat comments. This script uses a python subprocess to keep a background irc connection to a channel and dump last 10 messages to file in SubRip format.
+
 * **[mpv-txt](https://github.com/jgreco/mpv-txt)**  
   Play text files using text-to-speech (TTS). (Works on Linux, MacOS; see Dependencies).
 
