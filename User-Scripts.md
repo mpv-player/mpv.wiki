@@ -579,6 +579,9 @@ Make subs2srs-style Anki cards with automatically generated audio-clips and snap
 * **[mpv-txt](https://github.com/jgreco/mpv-txt)**  
   Play text files using text-to-speech (TTS). (Works on Linux, MacOS; see Dependencies).
 
+* **[MPVMediaControl](https://github.com/datasone/MPVMediaControl)**  
+  Integrate MPV with Windows System Media Transport Controls (the control buttons near the volume indicator thingy). See [pic](https://raw.githubusercontent.com/datasone/MPVMediaControl/master/img/screenshot.png) for reference.
+
 * **[mpv-volnorm](https://gitlab.com/derobert/mpv-volnorm)**  
   Client-server setup to provide EBU R.128 volume leveling to MPV, even if files stored on a server and played on multiple machines. (Works on Linux, probably all Unix-like; server in Perl).
 
