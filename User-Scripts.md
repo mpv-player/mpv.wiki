@@ -219,6 +219,9 @@ Scripts are usually placed in:
 * **[clock](https://gitlab.com/mozbugbox/mpv-script-mozbugbox)**  
   Constantly show current time on the lower left corner of the video screen.
 
+* **[clipshot](https://github.com/ObserverOfTime/mpv-scripts/blob/master/clipshot.lua)**  
+  Screenshot the video (with subs, without subs or the whole window) and copy it to the clipboard. For Windows, Linux/BSD and MacOs
+
 * **[config-saver](https://github.com/Static39/mpv-scripts/tree/main/config-saver)**  
   Saves current audio track, subtitle track, subtitle position, etc. for all videos in the folder.
 
