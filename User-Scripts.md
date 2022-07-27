@@ -956,7 +956,7 @@ Use voice synthesis to read subtitles out-loud (Currently uses `say` on MacOS.  
    View 3D side-by-side video as a 2D video, allows you to look around and zoom within the video, logs the head motions to a file for later rendering out to a 2D video with ffmpeg.
 
 * **[waveform](https://github.com/MikelSotomonte/mpv-waveform/tree/main)**  
-   Displays a waveform of the video in real-time using [ffmpeg waveforms](https://trac.ffmpeg.org/wiki/WaveformMonitor). ([Preview](https://cdn.discordapp.com/attachments/446054699439882250/1001900605557710888/mpv-shot0002.jpg)) 
+   Displays a waveform of the video in real-time using [ffmpeg waveforms](https://trac.ffmpeg.org/wiki/WaveformMonitor). ([Preview](https://cdn.discordapp.com/attachments/446054699439882250/1001900605557710888/mpv-shot0002.jpg))  
    Based on detuur and microraptor's [histogram script](https://github.com/detuur/mpv-scripts), that can also be found on this list.
 
 * **[writename](https://github.com/paradox460/mpv-scripts/tree/master/writename)**
