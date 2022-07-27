@@ -955,6 +955,10 @@ Use voice synthesis to read subtitles out-loud (Currently uses `say` on MacOS.  
 * **[vr-reversal](https://github.com/dfaker/VR-reversal)**  
    View 3D side-by-side video as a 2D video, allows you to look around and zoom within the video, logs the head motions to a file for later rendering out to a 2D video with ffmpeg.
 
+* **[waveform](https://github.com/MikelSotomonte/mpv-waveform/tree/main)**  
+   Displays a waveform of the video in real-time using [ffmpeg waveforms](https://trac.ffmpeg.org/wiki/WaveformMonitor).  
+   Based on detuur and microraptor's [histogram script](https://github.com/detuur/mpv-scripts), that can also be found on this list.
+
 * **[writename](https://github.com/paradox460/mpv-scripts/tree/master/writename)**
   Write the currently playing filename/path to a file, optionally skipping/removing from current playlist and muting.
 
