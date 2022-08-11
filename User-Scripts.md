@@ -736,6 +736,9 @@ to be dynamically disabled without having to restart unlike the previous script.
 * **[repl](https://github.com/rossy/mpv-repl)**  
   A REPL for input commands that is displayed on the video window.
 
+* **[restore-subtitles](https://github.com/zenwarr/mpv-config/blob/master/scripts/restore-subtitles.lua)**  
+  Saves selected subtitle tracks and visibility state to `saved-subs.json` file in config directory and restores them whenever file is loaded. Differs from `watch-later`-saved data in that it saves secondary subtitles too (and uses subtitle file paths instead of ids).
+
 * **[review](https://gitlab.com/lvml/mpv-plugin-review)**  
   Allows to remove files viewed quickly from within mpv
 
