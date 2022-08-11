@@ -745,8 +745,11 @@ to be dynamically disabled without having to restart unlike the previous script.
 * **[review](https://gitlab.com/lvml/mpv-plugin-review)**  
   Allows to remove files viewed quickly from within mpv
 
-* **[rubberband_helper](https://github.com/jgreco/mpv-scripts/blob/master/rubberband_helper.lua)**  
-  [rubberband](https://github.com/lachs0r/rubberband) is great for keeping voices intelligible when the video playback is speed up, but it consumes a fair amount of CPU.  This script allows you to degrade the audio filter back to scaletempo when playback speeds are high enough to make rubberband pointless.  **Note:** mpv must be built with rubberband support; see `mpv --af=rubberband=help`
+* **[russian-layout-bindings](https://github.com/zenwarr/mpv-config/blob/master/scripts/russian-layout-bindings.lua)**  
+  As mpv does not support shortcuts independent of the keyboard layout (https://github.com/mpv-player/mpv/issues/351), this script tries to workaround this issue for some limited cases with russian (йцукен) keyboard layout. Upon startup, it takes currently active bindings from `input-bindings` property and duplicates them for russian layout. You can adapt the script for your preferred layout, but it won't (of course) work for layouts sharing unicode characters with english.
+
+* **[restore-subtitles](https://github.com/zenwarr/mpv-config/blob/master/scripts/restore-subtitles.lua)**  
+  Saves selected subtitle tracks and visibility state to `saved-subs.json` file in config directory and restores them whenever file is loaded. Differs from `watch-later`-saved data in that it saves secondary subtitles too (and uses subtitle file paths instead of ids).
 
 * **[save-sub-delay](https://github.com/zc62/mpv-scripts/blob/master/save-sub-delay.lua)**  
   This script saves the sub-delay quantity for each file. When next time the file is opened, sub-delay is automatically restored.
