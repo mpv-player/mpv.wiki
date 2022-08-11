@@ -865,6 +865,9 @@ to be dynamically disabled without having to restart unlike the previous script.
 * **[sub-search](https://github.com/kelciour/mpv-scripts/blob/master/sub-search.lua)**  
   Search for phrase in subtitles and skip to it.
 
+* **[subtitle-search](https://github.com/zenwarr/mpv-config/blob/master/scripts/subtitle-search.lua)**  
+  Script to search for a phrase inside an active `.srt` subtitle. Displays matched lines in OSD list, takes `sub-delay` into account and allows searching for Unicode text in utf8 subtitle files.
+
 * **[sub-select](https://github.com/CogentRedTester/mpv-sub-select)**  
   An advanced subtitle track selector that utilises the current audio language, and the language and titles of the subtitle tracks. 
 
