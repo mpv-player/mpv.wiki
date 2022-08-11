@@ -733,6 +733,9 @@ to be dynamically disabled without having to restart unlike the previous script.
 * **[reload](https://github.com/4e6/mpv-reload)**  
   When an online video is stuck during buffering or got slow CDN source, restarting often helps. This script provides automatic reloading of videos that didn't have buffering progress for some time, keeping the current time position. It also adds `Ctrl+r` keybinding to reload video manually.
 
+* **[remember-props](https://github.com/zenwarr/mpv-config/blob/master/scripts/remember-props.lua)**  
+  When a property changes, it saves it to restore on next start. Saved values are not file-specific. List of properties to save is configured in `script-opts/remember-props.conf` file.
+
 * **[repl](https://github.com/rossy/mpv-repl)**  
   A REPL for input commands that is displayed on the video window.
 
