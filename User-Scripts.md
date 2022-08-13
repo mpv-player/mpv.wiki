@@ -730,6 +730,8 @@ to be dynamically disabled without having to restart unlike the previous script.
 * **[trakt-mpv](https://github.com/LiTO773/trakt-mpv)**  
   Connects trakt.tv with mpv and automatically scrobbles movies/shows. (Python is also needed for this script to function)
 
+    * [trakt-mpv fork](https://github.com/qwerty12/mpv-config/tree/main/scripts/trakt-mpv) that lets you add episodes to your Trakt watched history instead of checking in
+
 * **[reload](https://github.com/4e6/mpv-reload)**  
   When an online video is stuck during buffering or got slow CDN source, restarting often helps. This script provides automatic reloading of videos that didn't have buffering progress for some time, keeping the current time position. It also adds `Ctrl+r` keybinding to reload video manually.
 
