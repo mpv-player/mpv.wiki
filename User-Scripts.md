@@ -552,6 +552,9 @@ Make subs2srs-style Anki cards with automatically generated audio-clips and snap
 * **[mpv-rename](https://github.com/Kayizoku/mpv-rename)**  
   Rename files on the go directly from within MPV player window without leaving it.
 
+* **[mpv-remote-app](https://github.com/husudosu/mpv-remote-app)**  
+  Controls mpv running remotely on your PC via an Android app.
+
 * **[mpvSockets](https://github.com/wis/mpvSockets)**  
   creates one IPC sockets per mpv instance, instead of one socket for the last started instance.   _Supports_: Linux, MacOS and Windows.
 
