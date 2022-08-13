@@ -23,6 +23,9 @@ Scripts are usually placed in:
 * **[mpvDLNA](https://github.com/chachmu/mpvDLNA)**  
   A plugin to allow mpv to browse and watch content hosted on DLNA servers. Also supports sending wake on lan packets by MAC Address.
 
+* **[mpv-remote-node](https://github.com/husudosu/mpv-remote-node)**  
+  Hosts a Node.js server, which then can be used to control mpv remotely from an [Android app](https://github.com/husudosu/mpv-remote-app).
+
 * **[screenshot-to-clipboard](https://github.com/zc62/mpv-scripts/blob/master/screenshot-to-clipboard.js)**  
   Generates a temp screenshot file on desktop then copy to clipboard. (Windows only)
 
@@ -551,9 +554,6 @@ Make subs2srs-style Anki cards with automatically generated audio-clips and snap
 
 * **[mpv-rename](https://github.com/Kayizoku/mpv-rename)**  
   Rename files on the go directly from within MPV player window without leaving it.
-
-* **[mpv-remote-app](https://github.com/husudosu/mpv-remote-app)**  
-  Controls mpv running remotely on your PC via an Android app.
 
 * **[mpvSockets](https://github.com/wis/mpvSockets)**  
   creates one IPC sockets per mpv instance, instead of one socket for the last started instance.   _Supports_: Linux, MacOS and Windows.
