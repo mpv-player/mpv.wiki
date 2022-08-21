@@ -26,6 +26,9 @@ Scripts are usually placed in:
 * **[mpv-remote-node](https://github.com/husudosu/mpv-remote-node)**  
   Hosts a Node.js server, which then can be used to control mpv remotely from an [Android app](https://github.com/husudosu/mpv-remote-app).
 
+* **[PureMPV](https://github.com/4ndrs/PureMPV)**  
+  Get the file path, timestamps, and cropping coordinates, for ffmpeg, all from within mpv with just one copy.
+
 * **[screenshot-to-clipboard](https://github.com/zc62/mpv-scripts/blob/master/screenshot-to-clipboard.js)**  
   Generates a temp screenshot file on desktop then copy to clipboard. (Windows only)
 
