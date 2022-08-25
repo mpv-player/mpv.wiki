@@ -334,6 +334,9 @@ Allows input.conf commands to be cycled through with keybinds.
 * **[equalizer](https://gist.github.com/avih/41acff712abd32e1f436235388c8b523)**  
   5-bands equalizer with colorful display.
 
+* **[evafast](https://github.com/po5/evafast)**  
+  Fast-forwarding and seeking on a single key, with quality of life features like slowing down a bit when subtitles are shown.
+
 * **[excerpt](https://gitlab.com/lvml/mpv-plugin-excerpt)**  
   Allows you to quickly create excerpts from media files, you just have to set begin and end markers.
 
