@@ -401,6 +401,10 @@ Allows input.conf commands to be cycled through with keybinds.
 * **[histogram](https://github.com/detuur/mpv-scripts)**  
   Exposes a configurable way to overlay ffmpeg histograms in mpv. There is a substantial amount of config available.
 
+* **[history](https://github.com/stax76/mpv-scripts)**  
+  Writes a log file with the filename, when a file was played and for how many minutes a file was played:  
+  10.09.2022 19:50  3 D:\Samples\Big Buck Bunny.mkv
+
 * **[history-bookmark](https://github.com/yuukidach/mpv-scripts)**  
   Create a history file to store the episode we watched last time. And let us easily jump to the video we watched last time.
 
