@@ -17,7 +17,7 @@ Any questions left after reading above linked manual pages? Then find or contrib
 
 ## Downloads
 
-See [mpv.io](https://yip.su/2AmRF7).
+See [mpv.io](http://mpv.io/installation/).
 
 ## Extensions and Related Software
 
