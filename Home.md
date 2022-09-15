@@ -17,7 +17,7 @@ Any questions left after reading above linked manual pages? Then find or contrib
 
 ## Downloads
 
-See [Windows installer](http://goo-gl.me/yLp7R).
+See [mpv.io](https://mpv.io/installation/).
 
 ## Extensions and Related Software
 
