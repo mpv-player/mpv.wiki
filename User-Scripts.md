@@ -777,9 +777,6 @@ to be dynamically disabled without having to restart unlike the previous script.
 * **[save-playlist](https://github.com/NaiveInvestigator/save-playlist)**  
   This script saves your playlist to the working directory of the mpv process.
 
-* **[seek-show-position](https://github.com/stax76/mpv-scripts)**  
-  When seeking displays the position and duration like so: `70:00 / 80:00`.
-
 * **[seek-to](https://github.com/occivink/mpv-scripts#seek-tolua)**  
   Seek to an absolute timestamp specified via keyboard input.
 
