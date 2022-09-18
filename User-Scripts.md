@@ -26,6 +26,9 @@ Scripts are usually placed in:
 * **[mpv-remote-node](https://github.com/husudosu/mpv-remote-node)**  
   Hosts a Node.js server, which then can be used to control mpv remotely from an [Android app](https://github.com/husudosu/mpv-remote-app).
 
+* **[mute-on-specifc-subtitle-words](https://github.com/jtaala/mpv-mute-on-specific-subtitle-words)**  
+  Mutes & hides subtitles that contain specified words (can be user defined). Restores previous volume and subtitle visibility when the subtitle that contained specified word(s) finishes.  Uses _word boundary_ `regex` matching to minimise false positive matches.
+
 * **[PureMPV](https://github.com/4ndrs/PureMPV)**  
   Get the file path, timestamps, and cropping coordinates, for ffmpeg, all from within mpv with just one copy.
 
