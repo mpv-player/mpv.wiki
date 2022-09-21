@@ -56,10 +56,13 @@ Scripts are usually placed in:
 * **[TypeScript definitions (for developers)](https://www.npmjs.com/package/@types/mpv-script)**  
   Type definitions for builtin `mp` modules and globals.
 
+* **[toggle-shuffle](https://github.com/NaiveInvestigator/toggle-shuffle)**  
+  This simple mpv script allows you to toggle shuffle on/off during playback.
+
 * **[webtorrent-mpv-hook](https://github.com/mrxdst/webtorrent-mpv-hook)**  
   Adds a hook that allows mpv to stream torrents. It also provides a osd overlay to show info/progress.
 
-* **[writeedits](https://github.com/paradox460/mpv-scripts/tree/master/writeedits)**
+* **[writeedits](https://github.com/paradox460/mpv-scripts/tree/master/writeedits)**  
   Writes a selection of filters (crop, rotate, flip, delogo, start/end loop time) to a file for later batch processing with ffmpeg.
   
 * **VideoPlayerCode scripts** (see Install-Notes below)
