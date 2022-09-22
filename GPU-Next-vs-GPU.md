@@ -6,7 +6,6 @@ This page documents the known differences between `vo_gpu_next` and `vo_gpu` (th
 
 - `--blend-subtitles` (#9870)
 - `--gamma-factor` and `--gamma-auto`
-- `--dither=error-diffusion` (#9415)
 
 #### Known issues
 
