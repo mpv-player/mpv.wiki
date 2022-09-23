@@ -62,7 +62,7 @@ Scripts are usually placed in:
 * **[webtorrent-mpv-hook](https://github.com/mrxdst/webtorrent-mpv-hook)**  
   Adds a hook that allows mpv to stream torrents. It also provides a osd overlay to show info/progress.
 
-* **[writeedits](https://github.com/paradox460/mpv-scripts/tree/master/writeedits)**
+* **[writeedits](https://github.com/paradox460/mpv-scripts/tree/master/writeedits)**  
   Writes a selection of filters (crop, rotate, flip, delogo, start/end loop time) to a file for later batch processing with ffmpeg.
   
 * **VideoPlayerCode scripts** (see Install-Notes below)
