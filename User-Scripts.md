@@ -934,6 +934,9 @@ to be dynamically disabled without having to restart unlike the previous script.
 * **[tethys](https://github.com/Zren/mpv-osc-tethys)**  
   An OSC UI replacement for MPV with icons from the bomi video player. Also contains thumbnail preview and a picture-in-picture button.
 
+* **[thumbfast](https://github.com/po5/thumbfast)**  
+  High-performance on-the-fly thumbnailer for mpv. Can integrate with any UI/custom osc.lua.
+
 * **[time](https://github.com/mustaqimM/mpv-scripts/blob/master/time.lua)**  
   Shows the current time or the time at which playback will end.
 
