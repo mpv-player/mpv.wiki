@@ -11,6 +11,9 @@ Scripts are usually placed in:
 
 ## JavaScript
 
+* **[Auto Load Fonts](https://github.com/Hill-98/mpv-config/blob/main/scripts/auto-load-fonts.js)**
+  Auto set fontconfig to load the font files in the fonts folder under the play file path.
+
 * **[copyTime](https://github.com/Arieleg/mpv-copyTime)**  
   Get the current time of the video and copy it to the clipboard with the format HH:MM:SS.MS .
 
