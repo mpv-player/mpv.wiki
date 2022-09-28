@@ -4,17 +4,18 @@ This page documents the known differences between `vo_gpu_next` and `vo_gpu` (th
 
 #### Not yet implemented
 
-- `--blend-subtitles` (#9870)
+- `--blend-subtitles` (fixed by #10692)
 - `--gamma-factor` and `--gamma-auto`
 
 #### Known issues
 
-- `--sub-use-margins` + `--video-sync=display-*` currently cuts off subtitles
+- `--sub-use-margins` + `--video-sync=display-*` currently cuts off subtitles (fixed by #10692)
 
 #### Difficult / impossible to support, by design
 
 - `--fbo-format`: the best we can currently do is disable FBOs (`--gpu-dumb-mode=yes`) or force 8-bit FBOs (option not yet implemented)
 - `--icc-force-contrast`: ~~ICC/3DLUT color management is currently in a state of flux and will be rewritten soon, no idea what will happen to this option as a result~~ ICC/3DLUT handling has been rewritten, but the new options are not yet implemented in the mpv API.
+- `--blend-subtitles=video`: libplacebo always renders subtitles during the final output pass, and never blends them directly onto video frames.
 
 #### Deliberate omissions
 
@@ -73,6 +74,7 @@ This page documents the known differences between `vo_gpu_next` and `vo_gpu` (th
 - `--tone-mapping-mode=luma`
 - `--allow-delayed-peak-detect`
 - `--vd-lavc-film-grain=cpu/gpu/auto`: AV1 film grain synthesis can be offloaded to the GPU for higher decoding performance
+- `--tone-mapping-param` for `--tone-mapping=bt.2390`
 
 ### Bugs fixed only in `gpu-next`
 
