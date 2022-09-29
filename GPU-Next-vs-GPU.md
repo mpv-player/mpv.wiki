@@ -4,12 +4,11 @@ This page documents the known differences between `vo_gpu_next` and `vo_gpu` (th
 
 #### Not yet implemented
 
-- `--blend-subtitles` (fixed by #10692)
 - `--gamma-factor` and `--gamma-auto`
 
 #### Known issues
 
-- `--sub-use-margins` + `--video-sync=display-*` currently cuts off subtitles (fixed by #10692)
+None! \o/
 
 #### Difficult / impossible to support, by design
 
