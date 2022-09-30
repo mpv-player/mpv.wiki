@@ -198,6 +198,10 @@ Scripts are usually placed in:
 * **[channel mixer](https://gist.github.com/bitingsock/1e7ef04a151963b38e347a723d7e3201)**  
   A set of keybindings using a modifier (Shift or Ctrl) and the function keys (F8-F12) to can adjust the mixing level of surround channels on the fly.
 
+* **[chapter-make-read](https://github.com/dyphire/mpv-scripts/blob/main/chapter_make_read.lua)**  
+  - Implementation read and automatically load the namesake external chapter file with extension of CHP.
+  - Temporarily mark the current playback position as a chapter so you can seek to it later. Also allows writing current chapters as CHP or XML. Based on `createchapter`.
+
 * **[chapterskip](https://github.com/po5/chapterskip)**  
   Automatically skip chapters based on title.
 
@@ -269,6 +273,9 @@ Scripts are usually placed in:
   Based on [Arieleg's mpv-copyTime](https://github.com/Arieleg/mpv-copyTime)  
   [Video demonstration](https://www.youtube.com/watch?v=b-5XOZpXZMg&t=1h9m37s)
 
+* **[createchapter](https://github.com/shinchiro/mpv-createchapter)**  
+  Temporarily mark the current playback position as a chapter so you can seek to it later. Also allows writing current chapters as XML.
+
 * **[crop](https://github.com/occivink/mpv-scripts#croplua)**  
   Crop the video by defining the target rectangle with the cursor
 
@@ -317,7 +324,6 @@ Allows input.conf commands to be cycled through with keybinds.
 * **[delogo](https://github.com/b4zz4/mpv-delogo)**  
  *** deprecated according to project page. tested and does not work.  
   It removes the logo of the channels in a video (press n)
-
 
 * **[deframe](https://github.com/b4zz4/mpv-deframe)**  
   It removes the frame of youtube videos (press g)
@@ -476,16 +482,6 @@ Use Zenity and youtube-dl to search youtube videos.
 
 * **[matroska-crop](https://github.com/sbruder/mpv-matroska-crop)**  
   Automatically crop video using the Matroska PixelCrop properties. Includes optional workaround for hardware decoding.
-
-* **[mark-chapter](https://github.com/thebombzen/scripts/blob/master/src/lua/markchapter.lua)**  
-   Use `createchapter` instead. See below.
-
-* **[createchapter](https://github.com/shinchiro/mpv-createchapter)**  
-  Temporarily mark the current playback position as a chapter so you can seek to it later. Also allows writing current chapters as XML. Based on `mark-chapter`.
-
-* **[chapter-make-read](https://github.com/dyphire/mpv-scripts/blob/main/chapter_make_read.lua)**  
-  - Implementation read and automatically load the namesake external chapter file with extension of CHP.
-  - Temporarily mark the current playback position as a chapter so you can seek to it later. Also allows writing current chapters as CHP or XML. Based on `createchapter`.
 
 * **[metadata-osd](https://github.com/vc-01/metadata-osd)**  
   Show metadata as e.g. album, track, or movie chapters on a dedicated OSD.
