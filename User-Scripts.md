@@ -726,6 +726,9 @@ to be dynamically disabled without having to restart unlike the previous script.
 * **[playlist-view](https://github.com/occivink/mpv-gallery-view)**  
   Display and navigate the playlist in a grid view of thumbnails.
 
+* **[pressaction](https://github.com/Natural-Harmonia-Gropius/mpv_config/blob/main/scripts/pressaction.lua)**  
+  Execute commands when a key is pressed, automatically restore when released. And will not affect the original binding.
+
 * **[progressbar](https://github.com/torque/mpv-progressbar)**  
   A minimalistic OSC replacement. It provides a small, unintrusive progress bar that persists at the bottom of the video window.
 
