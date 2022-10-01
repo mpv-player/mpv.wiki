@@ -1102,6 +1102,9 @@ If you want to write your own Lua scripts, have a look at the [documentation of 
 * **[Post upscale unsharp masking](https://github.com/garamond13/unsharp_masking.glsl)**  
   This is mpvs original image sharpening algorithm ported into the shader, in order to work only after upscaling is done.
 
+* **[Non-local means denoising](https://github.com/AN3223/dotfiles/blob/master/.config/mpv/shaders/nlmeans.glsl)**
+  Removes noise from the image while preserving detail. Highly configurable, supports a range of tunable parameters and optional features such as temporal denoising.
+
 ## VapourSynth Scripts
 
 * **[mvtools](https://github.com/haasn/gentoo-conf/blob/xor/home/nand/.mpv/filters/mvtools.vpy)**  
