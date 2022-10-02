@@ -2,10 +2,6 @@ This page documents the known differences between `vo_gpu_next` and `vo_gpu` (th
 
 ### Known limitations / missing options
 
-#### Not yet implemented
-
-- `--gamma-factor` and `--gamma-auto`
-
 #### Known issues
 
 None! \o/
@@ -24,6 +20,7 @@ None! \o/
 - `--tone-mapping-max-boost`: crutch for bad tone-mapping functions and lack of black point handling
 - `--vf=format:light=...`: OOTFs are tied to the EOTF in `gpu-next`, and can no longer be adjusted independently
 - `--scaler-resizes-only`: enabled by design in `gpu-next`, so the option does nothing
+- `--gamma-factor` and `--gamma-auto`: considered deprecated by design
 
 ### Differences in behavior
 
