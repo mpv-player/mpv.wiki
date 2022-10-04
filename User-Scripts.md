@@ -835,6 +835,9 @@ to be dynamically disabled without having to restart unlike the previous script.
 * **[SimpleUndo-3.2](https://github.com/Eisa01/mpv-scripts#simpleundo)**  
   Simple undo feature. If you accidentally seek/jump to a different time in the video, press undo [ctrl]+[z] to return to your previous time and vice-versa. More details in the link above.
 
+* **[sosc](https://github.com/christoph-heinrich/sosc)**  
+An OSC supplement for OSC replacements. Provides the idle message and script messages from the original OSC.
+
 * **[UndoRedo-2.2](https://github.com/Eisa01/mpv-scripts#undoredo)**  
   Undo and Redo feature for mpv. If you seek/jump to a different time in the video, press undo [ctrl]+[z] to linearly undo the seeks/jumps in the video, and press redo [ctrl]+[y] to linearly return to previous undo positions. More details in the link above.
 
