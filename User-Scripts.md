@@ -593,6 +593,9 @@ Make subs2srs-style Anki cards with automatically generated audio-clips and snap
   * fuzzydir - This script will read your paths from `mpv.conf`, find those which end with `**` and explode them for good! For example, imagine we have a directory named `subs`, which contains `a` and `b` subdirectories.
   * reload - Sometimes you have unstable internet connection, or YouTube server dies, or your computer was sleeping for too long, or whatever. The thing is: you were watching something, you lost the connection, MPV doesn't want to play it further, you don't want to find the video again and then seek it to the moment you were watching.
 
+* **[mpv-taskbar-buttons](https://github.com/qwerty12/mpv-taskbar-buttons)**  
+  Hackish script to add [thumbbar media control buttons](https://raw.githubusercontent.com/qwerty12/mpv-taskbar-buttons/preview/screenshot.png) for mpv on Windows
+
 * **[mpv-twitch-chat](https://github.com/CrendKing/mpv-twitch-chat/)**  
   Show Twitch chat messages as subtitles when watching Twitch VOD with mpv.
 
