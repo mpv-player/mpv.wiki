@@ -41,7 +41,6 @@ None! \o/
 - `--tone-mapping=linear`: is now perceptually linear instead of linear light
 - `--tone-mapping-mode=auto`: chooses the new mode `luma` by default, in most circumstances
 - `--tone-mapping-mode=hybrid`: uses a different hard-coded tradeoff function
-- `--gamut-mapping-mode=auto`: picks the new mode `darken` by default
 - `--gamut-mapping-mode=warn`: makes out-of-gamut pixels magenta, instead of inverting them
 - `--hdr-compute-peak`: `gpu-next` generally uses frame-exact results, rather than delaying detected peaks by a frame
 - `--scale=box` is no longer resizable, but see:
