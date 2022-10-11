@@ -440,6 +440,9 @@ Use Zenity and youtube-dl to search youtube videos.
 * **[lang-learner](https://github.com/liberlanco/mpv-lang-learner)**
   Turn MPV into language learner tool. Includes:  AB-loop current subtitle or auto loop each one, quick switch between lang you know and lang you are learning, forward to browser (dictionaries, translators), record for future extra learning, export to external script for integrations, and a bit more.
 
+* **[InputEvent](https://github.com/Natural-Harmonia-Gropius/InputEvent)**  
+  Script for mpv player, Enhanced input.conf with better, conflict-free, low-latency event mechanism.
+
 * **[interactive-video](https://github.com/mosquito-byte/mpv-interactive-video)**  
   Script for watching interactive videos (such as Netflix's *Black Mirror: Bandersnatch*).
 
