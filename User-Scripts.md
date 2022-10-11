@@ -724,6 +724,10 @@ to be dynamically disabled without having to restart unlike the previous script.
 * **[playlist-view](https://github.com/occivink/mpv-gallery-view)**  
   Display and navigate the playlist in a grid view of thumbnails.
 
+* **[pointer-event](https://github.com/christoph-heinrich/mpv-pointer-event)**  
+  Low latency mouse/touch input event detection. Executes configurable commands on single-click, double-click, long-click and dragging.  
+  Events are mutually exclusive. See [example](https://github.com/christoph-heinrich/mpv-pointer-event#example) for simple gesture detection.
+
 * **[progressbar](https://github.com/torque/mpv-progressbar)**  
   A minimalistic OSC replacement. It provides a small, unintrusive progress bar that persists at the bottom of the video window.
 
