@@ -113,7 +113,7 @@ Scripts are usually placed in:
   Dynamic range compressor using acompressor ffmpeg filter with controls to dynamically adjust parameters.
 
 * **[adevice-list](https://github.com/dyphire/mpv-scripts/blob/main/adevice-list.lua)**  
-  Implements an interractive audio-device list.
+  Interractive audio-device list menu.
 
 * **[always-play-on-startup](https://github.com/AN3223/dotfiles/blob/master/.config/mpv/scripts/always-play-on-startup.lua)**  
   Always play on startup, never start playback in a paused state.
@@ -198,15 +198,15 @@ Scripts are usually placed in:
 * **[channel mixer](https://gist.github.com/bitingsock/1e7ef04a151963b38e347a723d7e3201)**  
   A set of keybindings using a modifier (Shift or Ctrl) and the function keys (F8-F12) to can adjust the mixing level of surround channels on the fly.
 
-* **[chapter-make-read](https://github.com/dyphire/mpv-scripts/blob/main/chapter_make_read.lua)**  
-  - Implementation read and automatically load the namesake external chapter file with extension of CHP.
+* **[chapter-make-read](https://github.com/dyphire/mpv-scripts/blob/main/chapter-make-read.lua)**  
+  - Automatically read an load the namesake external chapter file with extension of CHP.
   - Temporarily mark the current playback position as a chapter so you can seek to it later. Also allows writing current chapters as CHP or XML. Based on `createchapter`.
 
 * **[chapterskip](https://github.com/po5/chapterskip)**  
   Automatically skip chapters based on title.
 
-* **[chapter-list](https://github.com/dyphire/mpv-scripts/blob/main/chapter-list.lua)**  
-  Implements an interractive chapter list. Based on [CogentRedTester/chapter-list.lua](https://github.com/CogentRedTester/mpv-scroll-list/blob/master/examples/chapter-list.lua).
+* **[chapter-list](https://github.com/CogentRedTester/mpv-scroll-list/blob/master/examples/chapter-list.lua)**  
+  Interractive chapter-list menu.
 
 * **[chapters-menu](https://github.com/Seme4eg/mpv-scripts/tree/master#chapters-menu)**  
   List all chapters of current video, search and choose any.
@@ -954,8 +954,8 @@ An OSC supplement for OSC replacements. Provides the idle message and script mes
 * **[trackselect](https://github.com/po5/trackselect)**  
   Automatically select your preferred tracks based on title.
 
-* **[track-menu](https://github.com/dyphire/mpv-scripts/blob/main/track-menu.lua)**  
-  Implements an interractive track list.
+* **[tracklist-menu](https://github.com/dyphire/mpv-scripts/blob/main/tracklist-menu.lua)**  
+  Interractive track-list menu.
 
 * **[tree-profiles](https://github.com/fbriere/mpv-scripts/blob/master/scripts/tree-profiles.lua)**  
 Automatically apply profiles to certain directories or files.
