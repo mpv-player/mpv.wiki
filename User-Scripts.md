@@ -954,7 +954,7 @@ An OSC supplement for OSC replacements. Provides the idle message and script mes
 * **[trackselect](https://github.com/po5/trackselect)**  
   Automatically select your preferred tracks based on title.
 
-* **[tracklist-menu](https://github.com/dyphire/mpv-scripts/blob/main/tracklist-menu.lua)**  
+* **[track-list](https://github.com/dyphire/mpv-scripts/blob/main/track-list.lua)**  
   Interractive track-list menu.
 
 * **[tree-profiles](https://github.com/fbriere/mpv-scripts/blob/master/scripts/tree-profiles.lua)**  
