@@ -26,6 +26,9 @@ Scripts are usually placed in:
 * **[mpvDLNA](https://github.com/chachmu/mpvDLNA)**  
   A plugin to allow mpv to browse and watch content hosted on DLNA servers. Also supports sending wake on lan packets by MAC Address.
 
+* **[mpv-javascript-http (for developers)](https://github.com/Hill-98/mpv-javascript-http)**  
+  Http client for mpv javascript scripts (based on curl)
+
 * **[mpv-remote-node](https://github.com/husudosu/mpv-remote-node)**  
   Hosts a Node.js server, which then can be used to control mpv remotely from an [Android app](https://github.com/husudosu/mpv-remote-app).
 
