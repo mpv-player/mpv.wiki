@@ -992,7 +992,7 @@ Use voice synthesis to read subtitles out-loud (Currently uses `say` on MacOS.  
   Keeps track of watched files locally, and creates playlists of unwatched files.
 
 * **[uosc](https://github.com/tomasklaen/uosc)**  
-  Feature-rich minimalist proximity-based UI replacement. [Video preview](https://user-images.githubusercontent.com/47283320/192066616-4a51b114-4383-437d-9124-03f4d9937427.webm).
+  Feature-rich minimalist proximity-based UI replacement. ([Preview](https://user-images.githubusercontent.com/47283320/195073006-bfa72bcc-89d2-4dc7-b8dc-f3c13273910c.webm))
 
 * **[videoclip](https://github.com/Ajatt-Tools/videoclip)**  
   Create video and audio clips with mpv. Supports `mp4` and `webm` formats.
