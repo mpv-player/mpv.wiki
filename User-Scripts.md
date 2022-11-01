@@ -374,7 +374,7 @@ Allows input.conf commands to be cycled through with keybinds.
   Navigate directories and open files from your system.
 
 * **[file-browser](https://github.com/CogentRedTester/mpv-file-browser)**  
-  Another script that allows for file system navigation from within the player and allows for opening or appending files and folders. Requires no extra dependencies or terminal calls.
+  A script that implements an interactive file browser on the OSD, which allows one to browse their system and open or append files and folders to the playlist. The user can specify keybinds to perform custom commands on items and can download addons for advanced additional behaviour.
 
 * **[filter-test](https://gitlab.com/mozbugbox/mpv-script-mozbugbox)**  
   Test mpv/FFmpeg video filter(vf) strings with editable popup dialog. 
