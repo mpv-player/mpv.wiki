@@ -784,9 +784,6 @@ to be dynamically disabled without having to restart unlike the previous script.
 * **[review](https://gitlab.com/lvml/mpv-plugin-review)**  
   Allows to remove files viewed quickly from within mpv
 
-* **[restore-subtitles](https://github.com/zenwarr/mpv-config/blob/master/scripts/restore-subtitles.lua)**  
-  Saves selected subtitle tracks and visibility state to `saved-subs.json` file in config directory and restores them whenever file is loaded. Differs from `watch-later`-saved data in that it saves secondary subtitles too (and uses subtitle file paths instead of ids).
-
 * **[rofi-menu](https://github.com/mpvnet-player/mpv-rofi-menu)**  
   Allows to control mpv using [Rofi](https://github.com/davatorium/rofi), which is a popular keystroke launcher for Linux.
 
