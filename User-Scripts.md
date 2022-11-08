@@ -217,7 +217,6 @@ Scripts are usually placed in:
 * **[chapters-menu](https://github.com/Seme4eg/mpv-scripts/tree/master#chapters-menu)**  
   List all chapters of current video, search and choose any.
 
-
 * **[clipboard](https://github.com/CogentRedTester/mpv-clipboard)**  
   Provides a set of generic commands to interact with the clipboard.
   Specifically it allows user to copy arbitrary text to the clipboard
