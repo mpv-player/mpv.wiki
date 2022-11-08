@@ -198,6 +198,9 @@ Scripts are usually placed in:
 * **[btfs-stream](https://github.com/noctuid/mpv-btfs-stream)**  
   Allows streaming torrents using btfs. As far as I can tell, it is much simpler than the above scripts (no long shell script execution) and much more configurable (the other scripts have no settings). This is much slower than using webtorrent though, so I recommend using webtorrent-hook instead.
 
+* **[censor](https://github.com/zenyd/mpv-scripts)**  
+  Skip over parts of videos you don't want (others) to view
+
 * **[channel mixer](https://gist.github.com/bitingsock/1e7ef04a151963b38e347a723d7e3201)**  
   A set of keybindings using a modifier (Shift or Ctrl) and the function keys (F8-F12) to can adjust the mixing level of surround channels on the fly.
 
@@ -214,8 +217,11 @@ Scripts are usually placed in:
 * **[chapters-menu](https://github.com/Seme4eg/mpv-scripts/tree/master#chapters-menu)**  
   List all chapters of current video, search and choose any.
 
-* **[censor](https://github.com/zenyd/mpv-scripts)**  
-  Skip over parts of videos you don't want (others) to view
+
+* **[clipboard](https://github.com/CogentRedTester/mpv-clipboard)**  
+  Provides a set of generic commands to interact with the clipboard.
+  Specifically it allows user to copy arbitrary text to the clipboard
+  and provides the ability to paste the contents of the clipboard into other commands.
 
 * **[composition guides](https://github.com/Ares-0/mpv-composition-guides)**  
   Overlay basic composition guides onto your video.
