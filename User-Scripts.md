@@ -506,8 +506,8 @@ Use Zenity and youtube-dl to search youtube videos.
   - Auto Play: When a new file is loaded, sets pause=no to start playback
   - Print media info on screen
 
-* **[morden-x](https://github.com/cyl0/mpv-osc-morden-x)**  
-  A modern OSC UI replacement for MPV that retains the functionality of the default  OSC.
+* **[MordenX](https://github.com/cyl0/MordenX)**  
+  A modern OSC UI replacement for MPV that retains the functionality of the default OSC.
 
 * **[mpegts-truncate](https://github.com/hoehermann/mpv-mpegts-truncate)**  
   Removes beginning of MPEG TS file up to current position without re-writing the whole file.
