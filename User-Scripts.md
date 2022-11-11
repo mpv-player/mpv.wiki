@@ -1175,5 +1175,5 @@ If you want to write your own Lua scripts, have a look at the [documentation of 
 * **[mpv-sponsorblock](https://github.com/po5/mpv_sponsorblock)**  
   Skip sponsor spots in youtube videos. A fully-featured port of the [sponsorblock](https://sponsor.ajay.app/) browser extension.
 
-* **[mpv_sponsorblock_minimal(https://codeberg.org/jouni/mpv_sponsorblock_minimal)**
+* **[mpv_sponsorblock_minimal](https://codeberg.org/jouni/mpv_sponsorblock_minimal)**
   Minimal version of sponsorblock extension.
