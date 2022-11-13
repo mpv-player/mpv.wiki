@@ -4,7 +4,7 @@ This page documents the known differences between `vo_gpu_next` and `vo_gpu` (th
 
 #### Known issues
 
-None! \o/
+- https://github.com/mpv-player/mpv/labels/vo%3Agpu-next
 
 #### Difficult / impossible to support, by design
 
