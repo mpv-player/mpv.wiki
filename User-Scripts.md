@@ -497,6 +497,9 @@ Use Zenity and youtube-dl to search youtube videos.
 * **[metadata-osd](https://github.com/vc-01/metadata-osd)**  
   Show metadata as e.g. album, track, or movie chapters on a dedicated OSD.
 
+* **[mfpbar](https://codeberg.org/NRK/mpv-toolbox/src/branch/master/mfpbar)** 
+  A minimalistic progressbar and osc replacement.
+
 * **[minesweeper](https://github.com/wiiaboo/mpv-scripts/blob/master/mines.lua)**  
   Minesweeper game.
 
@@ -1175,5 +1178,5 @@ If you want to write your own Lua scripts, have a look at the [documentation of 
 * **[mpv-sponsorblock](https://github.com/po5/mpv_sponsorblock)**  
   Skip sponsor spots in youtube videos. A fully-featured port of the [sponsorblock](https://sponsor.ajay.app/) browser extension.
 
-* **[mpv_sponsorblock_minimal](https://codeberg.org/jouni/mpv_sponsorblock_minimal)**
+* **[mpv_sponsorblock_minimal](https://codeberg.org/jouni/mpv_sponsorblock_minimal)** 
   Minimal version of sponsorblock extension.
