@@ -494,6 +494,9 @@ Use Zenity and youtube-dl to search youtube videos.
 * **[matroska-crop](https://github.com/sbruder/mpv-matroska-crop)**  
   Automatically crop video using the Matroska PixelCrop properties. Includes optional workaround for hardware decoding.
 
+* **[mdmenu](https://codeberg.org/NRK/mpv-toolbox/src/branch/master/mdmenu)**  
+  A script to use dmenu for selecting audio/subtitle/chapters etc.
+
 * **[metadata-osd](https://github.com/vc-01/metadata-osd)**  
   Show metadata as e.g. album, track, or movie chapters on a dedicated OSD.
 
