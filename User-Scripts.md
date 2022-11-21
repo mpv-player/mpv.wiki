@@ -1129,6 +1129,9 @@ If you want to write your own Lua scripts, have a look at the [documentation of 
 * **[Non-local means denoising](https://github.com/AN3223/dotfiles/blob/master/.config/mpv/shaders/nlmeans.glsl)**  
   Removes noise from the image while preserving detail. Highly configurable, supports a range of tunable parameters and optional features such as temporal denoising.
 
+* **[Alt Scale](https://github.com/garamond13/alt-scale)**  
+  An alternative to mpv's built in scaling. It can be slightly faster than built in scaling with equivalent quality.
+
 ## VapourSynth Scripts
 
 * **[mvtools](https://github.com/haasn/gentoo-conf/blob/xor/home/nand/.mpv/filters/mvtools.vpy)**  
