@@ -1132,6 +1132,9 @@ If you want to write your own Lua scripts, have a look at the [documentation of 
 * **[Alt Scale](https://github.com/garamond13/alt-scale)**  
   An alternative to mpv's built in scaling. It can be slightly faster than built in scaling with equivalent quality.
 
+* **[Unsharp mask and Gaussian blur](https://github.com/garamond13/Unsharp-mask-and-Gaussian-blur)**  
+  A 2 pass unsharp mask and a 2 pass gaussian blur. Similar to those in Photoshop, Image Magick, Gimp, etc.
+
 ## VapourSynth Scripts
 
 * **[mvtools](https://github.com/haasn/gentoo-conf/blob/xor/home/nand/.mpv/filters/mvtools.vpy)**  
