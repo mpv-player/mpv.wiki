@@ -507,10 +507,12 @@ Use Zenity and youtube-dl to search youtube videos.
   Minesweeper game.
 
 * **[misc](https://github.com/stax76/mpv-scripts)**  
+  - Show detailed media info on screen
+  - Load or append files/URLs from clipboard
   - Jump to a random position in the playlist
-  - When seeking displays position and duration like so: 70:00 / 80:00
-  - Auto Play: When a new file is loaded, sets pause=no to start playback
-  - Print media info on screen
+  - Navigate in playlist to next/previous/first/last file
+  - Execute Lua code from input.conf
+  - When seeking display position and duration like so: 70:00 / 80:00
 
 * **[MordenX](https://github.com/cyl0/MordenX)**  
   A modern OSC UI replacement for MPV that retains the functionality of the default OSC.
