@@ -511,6 +511,7 @@ Use Zenity and youtube-dl to search youtube videos.
   - Load or append files/URLs from clipboard
   - Jump to a random position in the playlist
   - Navigate in playlist to next/previous/first/last file
+  - Restart mpv restoring the properties path, time-pos, pause and volume
   - Execute Lua code from input.conf
   - When seeking display position and duration like so: 70:00 / 80:00
 
