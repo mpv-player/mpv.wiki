@@ -235,7 +235,7 @@ Scripts are usually placed in:
   Get the current time of the video and copy it to the clipboard with the format HH:MM:SS.MS .
 
 * **[copyStuff](https://github.com/0xR3V/mpv-copyStuff)**  
-  Copy to clipboard the filename, full filename path, relative filename path, current video time, current displayed subtitle text.   
+  Copy to clipboard the filename, full filename path, relative filename path, current video time, current displayed subtitle text, video duration/metadata.   
   Based on [Arieleg's mpv-copyTime](https://github.com/Arieleg/mpv-copyTime).  
 
 * **[copy-paste-URL](https://github.com/zenyd/mpv-scripts)**  
