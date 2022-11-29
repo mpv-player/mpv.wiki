@@ -498,7 +498,7 @@ Use Zenity and youtube-dl to search youtube videos.
   A script to use dmenu for selecting audio/subtitle/chapters etc.
 
 * **[metadata-osd](https://github.com/vc-01/metadata-osd)**  
-  Show metadata as e.g. album, track, or movie chapters on a dedicated OSD.
+  Adds OSD showing song name, album name and other metadata.
 
 * **[mfpbar](https://codeberg.org/NRK/mpv-toolbox/src/branch/master/mfpbar)**  
   A minimalistic progressbar and osc replacement.
