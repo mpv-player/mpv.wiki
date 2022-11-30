@@ -1138,6 +1138,9 @@ If you want to write your own Lua scripts, have a look at the [documentation of 
 * **[Unsharp mask and Gaussian blur](https://github.com/garamond13/Unsharp-mask-and-Gaussian-blur)**  
   A 2 pass unsharp mask and a 2 pass gaussian blur. Similar to those in Photoshop, Image Magick, Gimp, etc.
 
+* **[2D Image Resampling](https://github.com/garamond13/2D-Image-Resampling)**  
+  2D Image Resampling is a general resampling algorithm made for experimental / testing use.
+
 ## VapourSynth Scripts
 
 * **[mvtools](https://github.com/haasn/gentoo-conf/blob/xor/home/nand/.mpv/filters/mvtools.vpy)**  
