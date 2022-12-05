@@ -134,6 +134,9 @@ This is not a list of recommendations, just something to give 3rd party projects
 * [Vidify](https://vidify.org/):  
   Cross-platform tool to reproduce music videos in real-time for the songs playing on any device. Mpv can be chosen as the embedded video player, and it's the default for pre-compiled binaries.
 
+* [TubiTui](https://codeberg.org/777/TubiTui):  
+  A lightweight, libre, TUI-based YouTube/Invidious client.
+
 ## See also
 
 * [List of packages requiring mpv](https://aur.archlinux.org/packages/mpv-full/) in AUR
