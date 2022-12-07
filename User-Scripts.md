@@ -798,9 +798,6 @@ to be dynamically disabled without having to restart unlike the previous script.
 * **[review](https://gitlab.com/lvml/mpv-plugin-review)**  
   Allows to remove files viewed quickly from within mpv
 
-* **[rofi-menu](https://github.com/mpvnet-player/mpv-rofi-menu)**  
-  Allows to control mpv using [Rofi](https://github.com/davatorium/rofi), which is a popular keystroke launcher for Linux.
-
 * **[russian-layout-bindings](https://github.com/zenwarr/mpv-config/blob/master/scripts/russian-layout-bindings.lua)**  
   As mpv does not support shortcuts independent of the keyboard layout (https://github.com/mpv-player/mpv/issues/351), this script tries to workaround this issue for some limited cases with russian (йцукен) keyboard layout. Upon startup, it takes currently active bindings from `input-bindings` property and duplicates them for russian layout. You can adapt the script for your preferred layout, but it won't (of course) work for layouts sharing unicode characters with english.
 
@@ -817,6 +814,9 @@ to be dynamically disabled without having to restart unlike the previous script.
 
 * **[scale-win](https://gist.github.com/garoto/920b7456d2bdd8f48aa8e7094a12ce47)**  
   Restore old "window-scale" behavior, so to make "add window-scale +/-<value>" keybinds work again when any of the autofit-* options are defined.
+
+* **[search-menu](https://github.com/stax76/mpv-scripts)**  
+  A searchable menu to quickly find keybinds, commands, properties and audio/subtitle tracks.
 
 * **[search-page](https://github.com/CogentRedTester/mpv-search-page)**  
   Allows users to search for keybinds, commands, options, and properties, and have the results display on the OSD. Good for reminding oneself about   forgotten keybinds without leaving the player.
