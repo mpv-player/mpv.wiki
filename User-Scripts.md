@@ -333,7 +333,7 @@ Allows input.conf commands to be cycled through with keybinds.
 * **[locate-file](https://github.com/nimatrueway/mpv-locatefile-lua-script)**  
   Locate current media file on your OS file browser 
 
-* **[deframe](https://github.com/b4zz4/mpv-deframe)** ⚠️ *dead*
+* **[deframe](https://github.com/b4zz4/mpv-deframe)** ⚠️ *dead* <br>
   It removes the frame of youtube videos (press g)
 
 * **[drag-to-pan](https://github.com/occivink/mpv-image-viewer)**  
