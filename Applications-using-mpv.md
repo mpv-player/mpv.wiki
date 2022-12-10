@@ -137,7 +137,7 @@ This is not a list of recommendations, just something to give 3rd party projects
 * [TubiTui](https://codeberg.org/777/TubiTui):  
   A lightweight, libre, TUI-based YouTube/Invidious client.
 
-* [tsv_edl.vim](https://github.com/scateu/tsv_edl.vim):
+* [tsv_edl.vim](https://github.com/scateu/tsv_edl.vim):  
   A vim plugin to edit video/audio in BBC paper edit style based on captions powered by mpv, socat and ffmpeg.
 
 ## See also
