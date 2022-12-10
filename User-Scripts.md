@@ -628,6 +628,9 @@ Make subs2srs-style Anki cards with automatically generated audio-clips and snap
 
   Based on [mpv Twitch Chat](https://github.com/CrendKing/mpv-twitch-chat/) for VODs, but since `mpv-twitch-chat` uses Twitch API to retrieve comments history, it doesn't support live chat comments. This script uses a python subprocess to keep a background irc connection to a channel and dump last 10 messages to file in SubRip format.
 
+* **[mpv-youtube-chat](https://github.com/BanchouBoo/mpv-youtube-chat)**  
+  Overlay YouTube chat replays in mpv using yt-dlp.
+
 * **[mpv-txt](https://github.com/jgreco/mpv-txt)**  
   Play text files using text-to-speech (TTS). (Works on Linux, MacOS; see Dependencies).
 
