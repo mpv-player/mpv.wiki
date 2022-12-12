@@ -1198,3 +1198,6 @@ If you want to write your own Lua scripts, have a look at the [documentation of 
 
 * **[mpv_sponsorblock_minimal](https://codeberg.org/jouni/mpv_sponsorblock_minimal)**  
   Minimal version of sponsorblock extension.
+
+* **[mpvc-tui](https://github.com/gmt4/mpvc)**  
+  mpc command-line and tui for mpv.
