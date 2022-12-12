@@ -140,7 +140,7 @@ This is not a list of recommendations, just something to give 3rd party projects
 * [tsv_edl.vim](https://github.com/scateu/tsv_edl.vim):  
   A vim plugin to edit video/audio in BBC paper edit style based on captions powered by mpv, socat and ffmpeg.
 
-* **[mpvc-tui](https://github.com/gmt4/mpvc)**  
+* [mpvc-tui](https://github.com/gmt4/mpvc)
   mpc command-line interface and TUI for mpv.
 
 ## See also
