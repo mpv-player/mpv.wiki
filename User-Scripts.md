@@ -508,6 +508,7 @@ Use Zenity and youtube-dl to search youtube videos.
 
 * **[misc](https://github.com/stax76/mpv-scripts)**  
   - Show detailed media info on screen
+  - Cycle audio and subtitle tracks, include only languages you know
   - Load or append files/URLs from clipboard
   - Jump to a random position in the playlist
   - Navigate in playlist to next/previous/first/last file
