@@ -325,7 +325,7 @@ Allows input.conf commands to be cycled through with keybinds.
   Download automatically subtitles from the thesubdb.com using [DESSubdb](https://github.com/demanuel/dessubdb).
 
 * **[delete-current-file](https://github.com/stax76/mpv-scripts)**  
-  After confirmation, moves the currently playing file instantly to the recycle bin.
+  Move the currently playing file instantly to the recycle bin.
 
 * **[delete-file](https://github.com/zenyd/mpv-scripts)**  
   Provides the ability to delete files being played through mpv
@@ -380,6 +380,9 @@ Allows input.conf commands to be cycled through with keybinds.
 
 * **[file-browser](https://github.com/CogentRedTester/mpv-file-browser)**  
   A script that implements an interactive file browser on the OSD, which allows one to browse their system and open or append files and folders to the playlist. The user can specify keybinds to perform custom commands on items and can download addons for advanced additional behaviour.
+
+* **[file-rating](https://github.com/stax76/mpv-scripts)**  
+  Write a star rating to the filename of the currently playing file.
 
 * **[filter-test](https://gitlab.com/mozbugbox/mpv-script-mozbugbox)**  
   Test mpv/FFmpeg video filter(vf) strings with editable popup dialog. 
