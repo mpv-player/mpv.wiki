@@ -558,6 +558,9 @@ Use Zenity and youtube-dl to search youtube videos.
 * **[mpv_frame_info](https://github.com/Kagami/mpv_frame_info)**  
   Show frame info, similar to ffdshow's OSD.
 
+* **[mpv-osc-framework](https://github.com/maoiscat/mpv-osc-framework)**
+  A simple toolbox to help you build your own osc.
+
 * **[mpv-history](https://gist.github.com/garoto/e0eb539b210ee077c980e01fb2daef4a)**  
   Simple played media logger. Will generate a `mpvhistory.log` in the default mpv config folder (%APPDATA%/mpv/ or $HOME/.config/mpv/) in the format `[$DATE $TIME] $PATH ($?MEDIA-TITLE)`. Only tested on Windows.
 
@@ -569,6 +572,9 @@ Use Zenity and youtube-dl to search youtube videos.
 
 * **[mpv-manga-reader](https://github.com/Dudemanguy/mpv-manga-reader)**  
   Script for using mpv as a manga reader.
+
+* **[mpv-osc-orange](https://github.com/maoiscat/mpv-osc-orange)**
+  An osc/ui replacement in dark theme.
 
 * **[mpv-pdf](https://github.com/jgreco/mpv-pdf)**  
   View PDFs in mpv using ImageMagick.   Supports: Linux, MacOS
