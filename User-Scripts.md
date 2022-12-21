@@ -336,6 +336,9 @@ Allows input.conf commands to be cycled through with keybinds.
 * **[deframe](https://github.com/dimitris888/mpv-deframe)**  
   It removes the frame of youtube videos (press g)
 
+* **[delogo](https://github.com/GitHubUserKaito/mpv-delogo)**  
+  Remove channel logo from videos
+
 * **[drag-to-pan](https://github.com/occivink/mpv-image-viewer)**  
   Pan the current video or image with the cursor.
 
