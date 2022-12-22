@@ -1145,7 +1145,7 @@ If you want to write your own Lua scripts, have a look at the [documentation of 
 * **[Post upscale unsharp masking](https://github.com/garamond13/unsharp_masking.glsl)**  
   This is mpvs original image sharpening algorithm ported into the shader, in order to work only after upscaling is done.
 
-* **[Non-local means](https://github.com/AN3223/dotfiles/blob/master/.config/mpv/shaders/nlmeans.glsl)**  
+* **[Non-local means](https://github.com/AN3223/dotfiles/blob/master/.config/mpv/shaders/)**  
   Highly configurable and featureful denoiser and adaptive sharpener.
 
 * **[Alt Scale](https://github.com/garamond13/alt-scale)**  
