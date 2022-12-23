@@ -1091,6 +1091,8 @@ If you want to write your own Lua scripts, have a look at the [documentation of 
 
 ## User Shaders
 
+A guide for how to write user shaders [can be found here](https://libplacebo.org/custom-shaders/).
+
 * **[Anime4K](https://github.com/bloc97/Anime4K)**  
   A series of shaders designed to scale and enhance anime. Includes shaders for line sharpening, artefact removal, denoising, upscaling, and more.
 
