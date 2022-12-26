@@ -944,7 +944,7 @@ An OSC supplement for OSC replacements. Provides the idle message and script mes
   Search for phrase in subtitles and skip to it.
 
 * **[subtitle-search](https://github.com/zenwarr/mpv-config/blob/master/scripts/subtitle-search.lua)**  
-  Script to search for a phrase inside an active `.srt` subtitle. Displays matched lines in OSD list, takes `sub-delay` into account and allows searching for Unicode text in utf8 subtitle files.
+  Script to search for a phrase inside an active subtitle. Supports secondary subtitles too. Displays matched lines in OSD list, takes `sub-delay` into account and allows searching for Unicode text in utf8 subtitle files. Supports embedded and youtube-provided remote subtitles.
 
 * **[sub-select](https://github.com/CogentRedTester/mpv-sub-select)**  
   An advanced subtitle track selector that utilises the current audio language, and the language and titles of the subtitle tracks. 
