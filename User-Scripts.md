@@ -583,6 +583,7 @@ Use Zenity and youtube-dl to search youtube videos.
   An osc/ui replacement of dark theme.
 
 * **[mpv-osc-simple](https://github.com/maoiscat/mpv-osc-simple)**
+
   An osc/ui replacement of white theme.
 
 * **[mpv-pdf](https://github.com/jgreco/mpv-pdf)**  
