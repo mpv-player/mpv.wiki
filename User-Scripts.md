@@ -525,9 +525,6 @@ Use Zenity and youtube-dl to search youtube videos.
 * **[MordenX](https://github.com/cyl0/MordenX)**  
   A modern OSC UI replacement for MPV that retains the functionality of the default OSC.
 
-* **[mpv-osc-morden-f](https://github.com/FinnRaze/mpv-osc-modern-f)**  
-  mpv osc script forked from [modern](https://github.com/maoiscat/mpv-osc-modern).
-
 * **[mpegts-truncate](https://github.com/hoehermann/mpv-mpegts-truncate)**  
   Removes beginning of MPEG TS file up to current position without re-writing the whole file.
 
@@ -585,6 +582,9 @@ Use Zenity and youtube-dl to search youtube videos.
 * **[mpv-osc-simple](https://github.com/maoiscat/mpv-osc-simple)**
 
   An osc/ui replacement of white theme.
+
+* **[mpv-osc-modern-f](https://github.com/FinnRaze/mpv-osc-modern-f)**  
+  mpv osc script forked from [mpv-osc-modern](https://github.com/maoiscat/mpv-osc-modern).
 
 * **[mpv-pdf](https://github.com/jgreco/mpv-pdf)**  
   View PDFs in mpv using ImageMagick.   Supports: Linux, MacOS
