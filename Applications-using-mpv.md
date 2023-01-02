@@ -76,6 +76,9 @@ This is not a list of recommendations, just something to give 3rd party projects
 * [Outplayer](https://apps.apple.com/us/app/outplayer/id1449923287):  
   A media player for iOS devices based on mpv.
 
+* [ImPlay](https://github.com/tsl0922/ImPlay):  
+  A cross-platform desktop media player, built on top of mpv and [ImGui](https://github.com/ocornut/imgui).
+
 ## Other
 
 * [BlitzLoop](https://github.com/marcan/blitzloop):  
