@@ -222,6 +222,9 @@ Scripts are usually placed in:
   Specifically it allows user to copy arbitrary text to the clipboard
   and provides the ability to paste the contents of the clipboard into other commands.
 
+* **[command_palette](https://github.com/stax76/mpv-scripts)**  
+  A searchable menu for bindings, commands, properties, the playlist, chapters and audio/subtitle tracks.
+
 * **[composition guides](https://github.com/Ares-0/mpv-composition-guides)**  
   Overlay basic composition guides onto your video.
 
