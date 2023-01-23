@@ -208,6 +208,9 @@ Scripts are usually placed in:
   - Automatically read an load the namesake external chapter file with extension of CHP.
   - Temporarily mark the current playback position as a chapter so you can seek to it later. Also allows writing current chapters as CHP or XML. Based on `createchapter`.
 
+* **[chapters_for_mpv](https://github.com/mar04/chapters_for_mpv)**  
+  Add, remove and edit chapters of the currently played media, be it video or audio, local file or a stream. Chapters you create can be saved into a separate text file and automatically loaded when you open the same media file again.
+
 * **[chapterskip](https://github.com/po5/chapterskip)**  
   Automatically skip chapters based on title.
 
