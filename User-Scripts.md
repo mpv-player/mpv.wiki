@@ -775,8 +775,8 @@ to be dynamically disabled without having to restart unlike the previous script.
   Display and navigate the playlist in a grid view of thumbnails.
 
 * **[pointer-event](https://github.com/christoph-heinrich/mpv-pointer-event)**  
-  Low latency mouse/touch input event detection. Executes configurable commands on single-click, double-click, long-click and dragging. Events are mutually exclusive.  
-  See [example](https://github.com/christoph-heinrich/mpv-pointer-event#example) for simple gesture detection.
+  Mutually exclusive, low latency mouse/touch input event detection.  
+  Executes configurable commands on single-click, double-click, long-click and dragging.
 
 * **[progressbar](https://github.com/torque/mpv-progressbar)**  
   A minimalistic OSC replacement. It provides a small, unintrusive progress bar that persists at the bottom of the video window.
@@ -806,6 +806,9 @@ to be dynamically disabled without having to restart unlike the previous script.
   Based on the above one, this one also re-enables redshift when pausing and disables it again when unpausing.
 
   The alternative version achieves the same by killing and restarting redshift (more consistent).
+
+* **[touch-gestures](https://github.com/christoph-heinrich/mpv-touch-gestures)**  
+  Gestures for play/pause, speed, volume, seeking and next/previous playlist-item.  
 
 * **[trakt-mpv](https://github.com/LiTO773/trakt-mpv)**  
   Connects trakt.tv with mpv and automatically scrobbles movies/shows. (Python is also needed for this script to function)
