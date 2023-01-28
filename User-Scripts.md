@@ -531,6 +531,9 @@ Use Zenity and youtube-dl to search youtube videos.
 * **[MordenX](https://github.com/cyl0/MordenX)**  
   A modern OSC UI replacement for MPV that retains the functionality of the default OSC.
 
+* **[awesome-osc](https://github.com/Qiyue0726/awesome-osc)**
+  An awesome osc UI replacement for MPV player.
+
 * **[mpegts-truncate](https://github.com/hoehermann/mpv-mpegts-truncate)**  
   Removes beginning of MPEG TS file up to current position without re-writing the whole file.
 
