@@ -17,7 +17,7 @@ Scripts are usually placed in:
 * **[copyTime](https://github.com/Arieleg/mpv-copyTime)**  
   Get the current time of the video and copy it to the clipboard with the format HH:MM:SS.MS .
 
-* **[gallery-dl-view](https://github.com/noctuid/gallery-dl-view)**
+* **[gallery-dl-view](https://github.com/noctuid/gallery-dl-view)**  
   Load image galleries directly in mpv like gallery-dl_hook but with extra functionality like binding a key to download images, optionally only loading images that are new since the gallery was last opened, and more.
 
 * **[mpv-assrt](https://github.com/AssrtOSS/mpv-assrt)**  
