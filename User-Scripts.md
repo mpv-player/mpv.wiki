@@ -531,7 +531,7 @@ Use Zenity and youtube-dl to search youtube videos.
   - Execute Lua code from input.conf
   - When seeking display position and duration like so: 70:00 / 80:00
 
-* **[MordenX](https://github.com/cyl0/MordenX)**  
+* **[ModernX](https://github.com/cyl0/ModernX)**  
   A modern OSC UI replacement for MPV that retains the functionality of the default OSC.
 
 * **[awesome-osc](https://github.com/Qiyue0726/awesome-osc)**  
