@@ -41,6 +41,10 @@ Scripts are usually placed in:
 * **[PureMPV](https://github.com/4ndrs/PureMPV)**  
   Get the file path, timestamps, and cropping coordinates, for ffmpeg, all from within mpv with just one copy.
 
+* **[screenshot-mosaic](https://github.com/noaione/mpv-js-scripts)**
+  Create a mosaic of an images like what MPC-HC does.
+  ([Preview](https://user-images.githubusercontent.com/93109835/223640160-c57b5358-2a3c-4586-aff5-d2ef5417f94b.png))
+
 * **[screenshot-to-clipboard](https://github.com/zc62/mpv-scripts/blob/master/screenshot-to-clipboard.js)**  
   Generates a temp screenshot file on desktop then copy to clipboard. (Windows only)
 
