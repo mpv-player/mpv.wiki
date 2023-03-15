@@ -235,9 +235,6 @@ Scripts are usually placed in:
 * **[command_palette](https://github.com/stax76/mpv-scripts)**  
   A searchable menu for bindings, commands, properties, the playlist, chapters and audio/subtitle tracks.
 
-* **[composition guides](https://github.com/Ares-0/mpv-composition-guides)**  
-  Overlay basic composition guides onto your video.
-
 * **[control](https://github.com/oe-d/control)**  
   Various features mainly for controlling playback.
 
