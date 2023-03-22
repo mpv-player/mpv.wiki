@@ -1208,6 +1208,9 @@ A guide for how to write user shaders [can be found here](https://libplacebo.org
 * **[mpv-libunity](https://github.com/mrlotfi/mpv-libunity)**  
   Shows a progress bar on your panel/dock using libunity
 
+* **[mpv-rpc](https://github.com/ryze312/mpv-rpc)**  
+  Discord Rich Presence integration for mpv written in Rust. Also displays cover art from MusicBrainz archive!
+
 * **[shutup](https://github.com/AN3223/dotfiles/blob/master/.config/mpv/scripts/shutup.c)**  
   Set --quiet when stderr or stdout aren't connected to a terminal
 
