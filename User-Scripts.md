@@ -61,7 +61,7 @@ Scripts are usually placed in:
   Provide a switch to disable/restore shaders and vf filters.
 
 * **[submpv](https://github.com/yassin-l/submpv)**  
-  Automatically downloading / adding subtitles from subscence with one hotkey (by default:`/`).
+  submpv is a python script to automate downloading and loading subtitle from subscence.
 
 * **[takeSsSequence](https://github.com/Arieleg/mpv-takeSsSequence)**  
   Take a sequence of equispaced screenshots.
