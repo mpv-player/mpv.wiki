@@ -705,6 +705,9 @@ Make subs2srs-style Anki cards with automatically generated audio-clips and snap
 * **[nextfile](https://github.com/jonniek/mpv-nextfile)**  
   Force opens next or previous file in the currently playing files directory.
 
+* **[noAFK](https://gist.github.com/bitingsock/a56dddb1e953fdd40e3035b37c387f28)**  
+  send virtual keystroke (default F15) during playback to prevent auto-AFK of some applications (requires Windows powershell).
+
 * **[notify](https://github.com/rohieb/mpv-notify)**  
   Adds desktop notifications to the mpv media player, which show metadata like artist, album name and track name when the track changes.
 
