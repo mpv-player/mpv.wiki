@@ -1091,6 +1091,8 @@ Use voice synthesis to read subtitles out-loud (Currently uses `say` on MacOS.  
 
 * **[xrandr](https://gitlab.com/lvml/mpv-plugin-xrandr)**  
   Automatically sets the display refresh rate to the one best suitable for the video played
+  * **[mpv-kscreen-doctor](https://gitlab.com/smaniottonicola/mpv-kscreen-doctor)**
+  A similar project that also works for KDE Plasma Wayland sessions
 
 * **[xscreensaver](https://gist.github.com/elenril/f8ff9475a7882b7a16cdd723c7dce150)**  
    Disables XScreensaver while video playback is active, a replacement for heartbeat-cmd.
