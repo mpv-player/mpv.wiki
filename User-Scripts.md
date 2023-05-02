@@ -1195,6 +1195,9 @@ A guide for how to write user shaders [can be found here](https://libplacebo.org
 * **[2D Image Resampling](https://github.com/garamond13/2D-Image-Resampling)**  
   2D Image Resampling is a general resampling algorithm made for experimental / testing use.
 
+* **[Jinc](https://github.com/garamond13/Jinc)**  
+  Jinc based image scaling. Similar to mpv's ewa or polar.
+
 ## VapourSynth Scripts
 
 * **[mvtools](https://github.com/haasn/gentoo-conf/blob/xor/home/nand/.mpv/filters/mvtools.vpy)**  
