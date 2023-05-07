@@ -518,6 +518,9 @@ Use Zenity and youtube-dl to search youtube videos.
 * **[mdmenu](https://codeberg.org/NRK/mpv-toolbox/src/branch/master/mdmenu)**  
   A script to use dmenu for selecting audio/subtitle/chapters etc.
 
+* **[memo](https://github.com/po5/memo)**  
+  A recent files/history menu for mpv with optional uosc integration.
+
 * **[metadata-osd](https://github.com/vc-01/metadata-osd)**  
   Adds OSD showing song name, album name and other metadata.
 
