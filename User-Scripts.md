@@ -1188,7 +1188,7 @@ A guide for how to write user shaders [can be found here](https://libplacebo.org
 
 * **[nlmeans, hdeband, & more](https://github.com/AN3223/dotfiles/blob/master/.config/mpv/shaders/)**  
   * nlmeans is a featureful implementation of the Non-local Means algorithm, it does both denoising and adaptive sharpening
-  * hdeband is an implementation of a debanding algorithm that blurs homogenous regions together
+  * hdeband is an implementation of a debanding algorithm that blurs homogeneous regions together
 
 * **[Alt Scale](https://github.com/garamond13/alt-scale)**  
   An alternative to mpv's built in scaling. It can be slightly faster than built in scaling with equivalent quality.
