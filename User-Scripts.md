@@ -1186,8 +1186,9 @@ A guide for how to write user shaders [can be found here](https://libplacebo.org
 * **[Post upscale unsharp masking](https://github.com/garamond13/unsharp_masking.glsl)**  
   This is mpvs original image sharpening algorithm ported into the shader, in order to work only after upscaling is done.
 
-* **[Non-local means](https://github.com/AN3223/dotfiles/blob/master/.config/mpv/shaders/)**  
-  Highly configurable and featureful denoiser and adaptive sharpener.
+* **[nlmeans, hdeband, & more](https://github.com/AN3223/dotfiles/blob/master/.config/mpv/shaders/)**  
+  * nlmeans is a featureful implementation of the Non-local Means algorithm, it does both denoising and adaptive sharpening
+  * hdeband is an implementation of a debanding algorithm that blurs homogenous regions together
 
 * **[Alt Scale](https://github.com/garamond13/alt-scale)**  
   An alternative to mpv's built in scaling. It can be slightly faster than built in scaling with equivalent quality.
