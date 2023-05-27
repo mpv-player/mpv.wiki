@@ -257,6 +257,9 @@ Scripts are usually placed in:
 * **[Tcl/Tk context menu](https://gist.github.com/avih/bee746200b5712220b8bd2f230e535de)**  
   Configurable context-menu based on Tcl/Tk, for *nix/Windows and probably macOS too.
 
+* **[change-screen-by-aspect-ratio](https://gist.github.com/stt/9e55ffa7f5047605b2dd8af417cf36f0)**  
+  Change the active fs-screen based on video's aspect ratio (for systems with monitors in landscape and portrait orientations)
+
 * **[clock](https://gitlab.com/mozbugbox/mpv-script-mozbugbox)**  
   Constantly show current time on the lower left corner of the video screen.
 
