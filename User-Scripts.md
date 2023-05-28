@@ -774,6 +774,9 @@ to be dynamically disabled without having to restart unlike the previous script.
 * **[peerflix-hook](https://gist.github.com/ekisu/bba287693830055a6bad90081c1ad4e2)**  
   Allows streaming of magnet links using peerflix, similar to youtube-dl.
 
+* **[pickshader](https://github.com/AN3223/dotfiles/blob/master/.config/mpv/scripts/pickshader.lua)**  
+  Provides a `^R`-esque interface for easily setting/appending to `--glsl-shaders` (this does not install shaders for you)
+
 * **[mpv-peerflix-hook](https://github.com/noctuid/mpv-peerflix-hook)**  
   Alternate version of the above gist that works with multiple running peerflix instances and only kills the correct peerflix instance when exiting.
 
