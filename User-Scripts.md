@@ -60,9 +60,6 @@ Scripts are usually placed in:
 * **[switch-shader](https://github.com/butterw/bShaders/blob/master/mpv/settings/scripts/switch-shader.js)**  
   Provide a switch to disable/restore shaders and vf filters.
 
-* **[submpv](https://github.com/yassin-l/submpv)**  
-  submpv is a python script to automate downloading and loading subtitle from subscence.
-
 * **[takeSsSequence](https://github.com/Arieleg/mpv-takeSsSequence)**  
   Take a sequence of equispaced screenshots.
 
