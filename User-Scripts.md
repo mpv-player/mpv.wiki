@@ -497,6 +497,9 @@ Use Zenity and youtube-dl to search youtube videos.
 * **[libass_sub_selector](https://github.com/po5/libass_sub_selector)**  
   Visually select individual subtitles a la PotPlayer.
 
+* **[lilskippa](https://github.com/AN3223/dotfiles/blob/master/.config/mpv/scripts/lilskippa.lua)**  
+  Skip to black, skip to silence, skip to scene change.
+
 * **[List chapters](https://github.com/oltodosel/mpv-scripts#show_chapterslua)**  
   Shows chapters and their time at the bottom left corner. [example](https://github.com/oltodosel/mpv-scripts/raw/master/show_chapters.jpeg)
 
