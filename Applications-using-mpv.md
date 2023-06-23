@@ -49,6 +49,9 @@ This is not a list of recommendations, just something to give 3rd party projects
 * [MPV-EASY Player](https://github.com/422658476/MPV-EASY-Player):  
   An easy to use, modern video player based on mpv.
 
+* [mpv-upscale-2x_animejanai](https://github.com/the-database/mpv-upscale-2x_animejanai):
+  Realtime anime upscaling to 4k in mpv with Real-ESRGAN compact models.
+
 * [mpv.net](https://mpv-net.github.io/mpv.net-web-site/):  
   Windows player similar to the original mpv player plus modern GUI.
 
