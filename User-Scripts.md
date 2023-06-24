@@ -1179,6 +1179,9 @@ A guide for how to write user shaders [can be found here](https://libplacebo.org
 * **[hyperview](https://gist.github.com/bjin/399cb23818ad210941725ef768893499)**  
   Dynamic stretching filter aiming to bring effects similar to GoPro SuperView.
 
+* **[NLS#](https://github.com/NotMithical/mpv-config/blob/main/Personal/portable_config/shaders/AspectRatio/NLS%23.glsl)**  
+  Tunable bidirectional nonlinear stretching with optional cropping and padding.
+
 * **[FidelityFX CAS](https://gist.github.com/agyild/bbb4e58298b2f86aa24da3032a0d2ee6)**  
   AMD FidelityFX Contrast Adaptive Sharpening (CAS) provides a mixed ability to sharpen and optionally scale an image. The algorithm adjusts the amount of sharpening per pixel to target an even level of sharpness across the image. Areas of the input image that are already sharp are sharpened less, while areas that lack detail are sharpened more. This allows for higher overall natural visual sharpness with fewer artifacts.
 
