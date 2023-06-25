@@ -977,8 +977,7 @@ An OSC supplement for OSC replacements. Provides the idle message and script mes
   **[sub_export](https://github.com/dyphire/mpv-scripts/blob/main/sub_export.lua)** *fork, updated*  
   Extract selected subtitles from .mkv file.
 
-* **[sub-not-forced-not-sdh](https://github.com/pzim-devdata/mpv-scripts/blob/main/mpv-sub_not_forced_not_sdh.lua)**
-
+* **[sub-not-forced-not-sdh](https://github.com/pzim-devdata/mpv-scripts)**
   Prevents the selection of FORCED and SDH subtitles at the start:
    - Forced subtitles are subtitles that are displayed only for sections of the video that contain non-dialogue elements such as signs, captions, or foreign language translations.
    - SDH means Subtitles for the Deaf or Hard of Hearing.
