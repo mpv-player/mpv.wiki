@@ -883,6 +883,9 @@ to be dynamically disabled without having to restart unlike the previous script.
 * **[segment-linking](https://github.com/CogentRedTester/mpv-segment-linking)**  
   Adds support for matroska next/prev segment linking using the mkvinfo commandline tool.
 
+* **[separator](https://github.com/pvpscript/mpv-separator)**  
+  Interactively copy or move the videos you wanna keep from a given playlist.
+
 * **[show-filename](https://github.com/yuukidach/mpv-scripts)**  
   Show the name of the current playing file.
 
