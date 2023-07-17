@@ -1220,6 +1220,12 @@ A guide for how to write user shaders [can be found here](https://libplacebo.org
 * **[Jinc](https://github.com/garamond13/Jinc)**  
   Jinc based image scaling. Similar to mpv's ewa or polar.
 
+* **[Pixel Clipper](https://github.com/Artoriuz/glsl-pixel-clipper)**  
+  Simple anti-ringing filter based on pixel clipping/clamping.
+
+* **[JointBilateral & FastBilateral](https://github.com/Artoriuz/glsl-joint-bilateral)**  
+  Chroma upsamplers that use the luma plane as a guide to achieve sharper transitions without introducing any ringing.
+
 ## VapourSynth Scripts
 
 * **[mvtools](https://github.com/haasn/gentoo-conf/blob/xor/home/nand/.mpv/filters/mvtools.vpy)**  
