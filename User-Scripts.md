@@ -1281,9 +1281,6 @@ A guide for how to write user shaders [can be found here](https://libplacebo.org
 * **[playphrase](https://github.com/kelciour/playphrase)**  
   Search and play phrases from movies and audiobooks.
 
-* **[mpv-sponsorblock](https://github.com/po5/mpv_sponsorblock)**  
-  Skip sponsor spots in youtube videos. A fully-featured port of the [sponsorblock](https://sponsor.ajay.app/) browser extension.
-
 * **[mpv_sponsorblock_minimal](https://codeberg.org/jouni/mpv_sponsorblock_minimal)**  
   Minimal version of sponsorblock extension.
 
