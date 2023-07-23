@@ -1147,6 +1147,9 @@ If you want to write your own Lua scripts, have a look at the [documentation of 
 
 A guide for how to write user shaders [can be found here](https://libplacebo.org/custom-shaders/).
 
+* **[A-Pack](https://github.com/butterw/bShaders/tree/master/A-pack**  
+  Shaders pack for quick Adjustment of (web) video: brightness/contrast curves (tooDark, tooBright, bShadows, bDim, etc.) and color (vibrance, skintones, Black&White). Runs on integrated graphics.
+
 * **[Anime4K](https://github.com/bloc97/Anime4K)**  
   A series of shaders designed to scale and enhance anime. Includes shaders for line sharpening, artefact removal, denoising, upscaling, and more.
 
