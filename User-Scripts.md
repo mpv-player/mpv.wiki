@@ -901,6 +901,9 @@ to be dynamically disabled without having to restart unlike the previous script.
 * **[skipchapters](https://github.com/haasn/gentoo-conf/blob/xor/home/nand/.mpv/scripts/avail/skipchapters.lua)**  
   Automatically skip chapters matching a given list of regular expressions (eg. "OP" or "Opening").
 
+* **[skipsilence](https://github.com/ferreum/mpv-skipsilence)**  
+  Increase playback speed during quiet parts of the file. Similar to the "Fast-forward during silence" feature of the NewPipe app.
+
 * **[skiptofade](https://gist.github.com/bossen/3cfe86a6cdd61452dbb96865128fb327)**  
   Seeks forward until a black screen appears. Built to skip openings. Uses the lavfi blackdetect filter. 
 
