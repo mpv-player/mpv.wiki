@@ -202,6 +202,9 @@ Scripts are usually placed in:
 * **[btfs-stream](https://github.com/noctuid/mpv-btfs-stream)**  
   Allows streaming torrents using btfs. As far as I can tell, it is much simpler than the above scripts (no long shell script execution) and much more configurable (the other scripts have no settings). This is much slower than using webtorrent though, so I recommend using webtorrent-hook instead.
 
+* **[celebi](https://github.com/po5/celebi)**  
+  An optimized script to restore properties from past sessions. Alternative to persist-properties and remember-props scripts.
+
 * **[censor](https://github.com/zenyd/mpv-scripts)**  
   Skip over parts of videos you don't want (others) to view
 
