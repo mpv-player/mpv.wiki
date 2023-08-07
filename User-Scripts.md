@@ -1137,6 +1137,9 @@ Use voice synthesis to read subtitles out-loud (Currently uses `say` on MacOS.  
 * **[youtube-upnext](https://github.com/cvzi/mpv-youtube-upnext)**  
   A menu for (auto) playing youtube's "up next"/recommended videos, that show up on the right side on the website.
 
+* **[youtube-queue](https://github.com/ksyasuda/mpv-youtube-queue)**  
+  A Lua script that implements the YouTube 'Add to Queue' functionality for mpv
+
 * **[ytdl-preload](https://gist.github.com/bitingsock/17d90e3deeb35b5f75e55adb19098f58)**  
   Precache the next entry in your playlist if it is a network source by downloading it to a temp file ahead of time. Updated to download all streams in parallel so you can watch it while it downloads.
 
