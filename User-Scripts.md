@@ -1192,7 +1192,7 @@ A guide for how to write user shaders [can be found here](https://libplacebo.org
   Converts equirectangular 360 degree video to be watchable, at a fixed perspective.
 
 * **[acme-0.5x](https://gist.github.com/bjin/15f307e7a1bdb55842bbb663ee1950ed)**  
-  Fastest 0.5x downscaler for mpv, useful for 4K video playback on FHD screen (bypass chroma upscaling and color conversion in 4K resolution).
+  Simple 0.5x downscaler for mpv, useful for 4K video playback on FHD screen with iGPU (bypass chroma upscaling and color conversion in 4K resolution).
 
 * **[Nonlinear stretch](https://gist.github.com/sarahzrf/c9909aee70e3656895820f20ac395956)**  
   Non-linear stretch scaling. use with `--no-keepaspect`.
