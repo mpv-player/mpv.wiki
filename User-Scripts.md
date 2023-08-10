@@ -964,6 +964,9 @@ An OSC supplement for OSC replacements. Provides the idle message and script mes
 * **[spotify](https://github.com/olivierlemoal/mpv-spotify-script)**  
   Add current playing title to an user defined Spotify playlist.
 
+* **[submpv](https://github.com/yassin-l/submpv)**  
+  submpv is a python script to automate downloading and loading subtitle from subscence. 
+
 * **[sub](https://github.com/vflorelle/mpv-scripts#sub)**  
   Select subtitle by id via input box (Windows)
 
