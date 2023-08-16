@@ -54,6 +54,10 @@ Scripts are usually placed in:
 * **[seek-show-position-v2](https://github.com/someonelike-u/mpv.net/blob/master/src/Scripts/JavaScript/seek-show-position.js)**  
   Shows the position and duration when seeking formatted as 01:10:00 / 01:20:00.
 
+* **[bstat](https://github.com/butterw/bShaders/blob/master/mpv/settings/scripts/bstat.js)**  
+  Calculates new user-data properties (req mpv v0.36) including avg-bitrate. Custom output to terminal or OSD. 
+  Shortened time format displayed on seeks for durations below one hour: 08:20 / 55:00. 
+
 * **[store-shaders](https://github.com/butterw/bShaders/blob/master/mpv/settings/scripts/store-shaders.js)**  
   Store current glsl-shaders config on first run, this config will then be restored by subsequent calls.
 
