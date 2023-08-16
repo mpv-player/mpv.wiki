@@ -1256,6 +1256,9 @@ A guide for how to write user shaders [can be found here](https://libplacebo.org
 * **[JointBilateral & FastBilateral](https://github.com/Artoriuz/glsl-joint-bilateral)**  
   Chroma upsamplers that use the luma plane as a guide to achieve sharper transitions without introducing any ringing.
 
+* **[Chroma from Luma Prediction](https://github.com/Artoriuz/glsl-chroma-from-luma-prediction)**  
+  Chroma upsamplers based on least-squares linear regression.
+
 ## VapourSynth Scripts
 
 * **[mvtools](https://github.com/haasn/gentoo-conf/blob/xor/home/nand/.mpv/filters/mvtools.vpy)**  
