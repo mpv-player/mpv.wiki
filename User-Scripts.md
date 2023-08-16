@@ -1,7 +1,7 @@
 # User Scripts
 
 Here is a list of scripts that users of mpv have published, adding functionality that is not part of the core mpv player.
-Most of these scripts are **unofficial 3rd party scripts**. Anyone can add their own script by editing this wiki. On GitHub mpv scripts are tagged as [mpv-script](https://github.com/topics/mpv-script). [awesome-mpv](https://github.com/stax76/awesome-mpv) is a categorized list, which is useful for certain scripts that are otherwise hard to find, it's updated 1-2 times per year.
+Most of these scripts are **unofficial 3rd party scripts**. Anyone can add their own script by editing this wiki. On GitHub mpv scripts are tagged as [mpv-script](https://github.com/topics/mpv-script).
 
 Scripts are usually placed in:
 | OS | Location |
@@ -9,7 +9,12 @@ Scripts are usually placed in:
 | GNU/Linux or macOS | `~/.config/mpv/scripts/` |
 | Windows | `C:/Users/Username/AppData/Roaming/mpv/scripts/` |
 
+## Lists of mpv scripts
+
+* [awesome-mpv](https://github.com/stax76/awesome-mpv) is a categorized list, which is updated 1-2 times per year.
+
 ## JavaScript
+
 
 * **[Auto Load Fonts](https://github.com/Hill-98/mpv-config/blob/main/scripts/auto-load-fonts.js)**  
   Auto set fontconfig to load the font files in the `fonts` folder under the play file path.
