@@ -846,7 +846,6 @@ to be dynamically disabled without having to restart unlike the previous script.
 * **[rename-sub](https://github.com/ayghub/rename-sub)**
   Rename current subtitle file as the playing video 
 
-
 * **[rewindPlaylist](https://gist.github.com/bitingsock/0f22c631295273d5a53e4337c25fe161)**  
   keybind to rewind to the end of the previous playlist entry
 
