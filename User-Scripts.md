@@ -843,7 +843,7 @@ to be dynamically disabled without having to restart unlike the previous script.
 * **[redshift_toggle](https://git.sr.ht/~q3cpma/dotfiles/tree/master/.config/mpv/scripts/redshift_toggle.lua)**  
   Toggle redshift when loading a video file and when reaching the end of said file. Now also handles pause.
 
-* **[rename-sub](https://github.com/ayghub/rename-sub)**
+* **[rename-sub](https://github.com/ayghub/rename-sub)**  
   Rename current subtitle file as the playing video 
 
 * **[rewindPlaylist](https://gist.github.com/bitingsock/0f22c631295273d5a53e4337c25fe161)**  
