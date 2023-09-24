@@ -150,20 +150,17 @@ See for example https://www.jwz.org/xscreensaver/faq.html#dvd
 
 Joke (?) aside, if you need to run xscreensaver-command (for XScreenSaver) or xdg-screensaver (for GNOME?), you can write a Lua script to do so. See [https://mpv.io/manual/master/#disabling-screensaver disable screensaver]
 
-== I use GNOME Wayland and I have x/y/z problem! ==
+== Why don't I have any window decorations? ==
+
+You are most likely using GNOME Wayland or possibly some other Wayland compositor that does not support the xdg-decoration protocol. Mutter has essentially [https://gitlab.gnome.org/GNOME/mutter/issues/217 zero plans] to deviate from client-side decorations so this will not change. mpv draws pseudo-client side decorations via the osc by default, so the usual functionality is still available.
 
 In the past, mutter's wayland compositor had several serious issues, but these have largely been fixed now and mpv playback works well. There are still some minor issues, however.
-
-<ul>
-<li>GNOME wayland does not support the [https://gitlab.gnome.org/GNOME/mutter/issues/20 zwp idle inhibit manager protocol]. This means that screen blanking will occur during video playback depending on the user's settings. There is a [https://gitlab.gnome.org/GNOME/mutter/-/merge_requests/111 merge request] in progress for adding this. A workaround is to use launch mpv with the gnome-specific <code>gnome-session-inhibit</code> command.
-<li>GNOME wayland has no server-side decorations because they do deliberately do not support the [https://gitlab.gnome.org/GNOME/mutter/issues/217 xdg-decoration protocol]. mpv does have pseudo-client-side decorations (via the osc) if it is compiled with lua support which will automatically activate if it is detected that the compositor does not support xdg-decoration. The author of this document does personally prefer server-side decorations, but in terms of functionality, nothing is seriously lost.
-</ul>
 
 == NVIDIA and Wayland ==
 
 Since the NVIDIA 495.29.05 beta release, NVIDIA now supports GBM as well as VK_KHR_wayland_surface. In theory, mpv on Wayland can now work on NVIDIA if your drivers are new enough. At this stage, no mpv developer has tried it out, and so no one cannot speak to how well it works. In terms of the general desktop experience, we have seen reports that Sway works correctly, but both GNOME and KDE have hard coded driver detection<sup>1</sup> that means they will still use EGLStreams despite the new GBM support. Until that changes, you will not see any improvement in the Wayland experience in those desktop environments. With respect to mpv specifically, it is possible to make GLES via the `--opengl-es=yes` option, and while Vulkan is claimed to be supported with new drivers from 470.63.01 onwards, this hasn't been independently verified. In any case, do not attempt to use any particular compositor's EGLStreams backend while testing this.
 
-1. In Mutter's master branch and KWin 5.23.2 upwards, the hardcoded EGLStreams detection has been dropped.
+1. In Mutter 42.0+ and KWin 5.23.2+, the hardcoded EGLStreams detection has been dropped.
 <ul>
 <li>https://gitlab.gnome.org/GNOME/mutter/-/merge_requests/2052
 <li>https://invent.kde.org/plasma/kwin/-/merge_requests/1526#note_325139
@@ -173,13 +170,7 @@ Since the NVIDIA 495.29.05 beta release, NVIDIA now supports GBM as well as VK_K
 
 mpv will support X11 and Wayland until the end of civilization (well maybe there will be a new windowing system before then). Provided you have working drivers/hardware (i.e. not [https://github.com/mpv-player/mpv/wiki/FAQ#NVIDIA_and_Wayland NVIDIA]) and aren't using some broken window manager/compositor, the X11 and Wayland backends should perform equally well. Any advantages one has over the other one have to do with the windowing system itself. You can just pick whichever implementation you like better.
 
-mpv does its best to be independent of specific desktop environments and compositors, so we only support upstream wayland-protocols and not other desktop-specific libraries or compositor-specific protocols. Certain wayland compositors only support certain wayland-protocols, so they may not have every feature the mpv wayland backend supports. Here's a quick list of some notable protocols mpv uses and what compositors support what.
-
-<ul>
-<li>[https://gitlab.freedesktop.org/wayland/wayland-protocols/tree/master/unstable/xdg-decoration xdg-decoration] (used for server side decorations): Plasma and Sway/wlroots
-<li>[https://gitlab.freedesktop.org/wayland/wayland-protocols/tree/master/unstable/idle-inhibit idle-inhibit] (used for preventing screen blanking): Plasma and Sway/wlroots
-<li>[https://gitlab.freedesktop.org/wayland/wayland-protocols/tree/master/stable/presentation-time presentation-time] (used for presentation feedback): GNOME/Mutter, Sway/wlroots, and Weston
-</ul>
+mpv does its best to be independent of specific desktop environments and compositors, so we only support upstream wayland-protocols and not other desktop-specific libraries or compositor-specific protocols. Certain wayland compositors only support certain wayland-protocols, so they may not have every feature the mpv wayland backend supports.
 
 == What's the difference between opengl-hq, gpu-hq, etc.? ==
 
