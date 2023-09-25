@@ -960,7 +960,7 @@ Automatically or manually skip opening, intro, outro, and preview, like never be
 * **[sosc](https://github.com/christoph-heinrich/sosc)**  
 An OSC supplement for OSC replacements. Provides the idle message and script messages from the original OSC.
 
-* **[UndoRedo-2.2](https://github.com/Eisa01/mpv-scripts#undoredo)**  
+* **[UndoRedo](https://github.com/Eisa01/mpv-scripts#undoredo)**  
   Undo and Redo feature for mpv. If you seek/jump to a different time in the video, press undo [ctrl]+[z] to linearly undo the seeks/jumps in the video, and press redo [ctrl]+[y] to linearly return to previous undo positions. More details in the link above.
 
 * **[sopcast](https://github.com/Akemi/mpv-sopcast-hook)**  
