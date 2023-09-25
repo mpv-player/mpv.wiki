@@ -936,8 +936,8 @@ to be dynamically disabled without having to restart unlike the previous script.
 * **[skiptosilence](https://github.com/detuur/mpv-scripts)**  
   This script skips to the next silence in the file. The intended use for this is to skip until the end of an opening or ending sequence, at which point there's often a short period of silence.
 
-* **[SmartSkip](https://github.com/Eisa01/mpv-scripts/#smartskip)**
-   Automatically or manually skip opening, intro, outro, and preview, like never before. Jump to next file, previous file, and save your chapter changes! Much more explained in the link above.
+* **[SmartSkip](https://github.com/Eisa01/mpv-scripts/#smartskip)**  
+Automatically or manually skip opening, intro, outro, and preview, like never before. Jump to next file, previous file, and save your chapter changes! Much more explained in the link above.
 
 * **[SimpleBookmark](https://github.com/Eisa01/mpv-scripts#simplebookmark)**  
   Bookmark with a [ctrl]+[b], then list and access your bookmarks with [b]. Assign your favorites to a keybind then access your favorites with that same keybind. Much more explained in the link above.
