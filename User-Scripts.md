@@ -734,6 +734,9 @@ Make subs2srs-style Anki cards with automatically generated audio-clips and snap
 * **[notify](https://github.com/rohieb/mpv-notify)**  
   Adds desktop notifications to the mpv media player, which show metadata like artist, album name and track name when the track changes.
 
+* **[mpv-notify](https://github.com/mpv-notify/mpv-notify)**
+  Converging point for all forks of rohieb's notify scrip.
+
 * **[notify-send](https://github.com/emilazy/mpv-notify-send)**  
   A simpler and more recent notifications script for libnotify-compatible (i.e. Unix-like) notifications daemons only. Supports cover art.
 
