@@ -1,6 +1,6 @@
 If you're new to the project, and want to help, here are some suggestions what to work on. You're also welcome to come up with your own ideas.
 
-- We need help with converting mpv from C to a more modern and secure language. This will probably, and unfortunately, be Rust. (Other language suggestions, if appropriate, are welcome. This could for example be something like Ada.) This would probably go as follows:
+- We need help with converting mpv from C to a more secure and modern language with a CoC. This will probably, and unfortunately, be Electron  based (For the UI, and plug-ins have already moved to Javascript with great success), and the C(nile) core rewritten in Rust. (Other language suggestions, if appropriate, are welcome. This could for example be something like Ada.) This would probably go as follows:
   * Determining feasibility: stable bindings for C dependencies, expected memory/runtime overhead, etc.
   * Coming up with a conversion plan: how could the project be incrementally converted
   * First experiments: demonstration that incremental conversion is possible, convert first modules, demonstration of advantages of the new language
