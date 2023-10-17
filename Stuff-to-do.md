@@ -1,10 +1,5 @@
 If you're new to the project, and want to help, here are some suggestions what to work on. You're also welcome to come up with your own ideas.
 
-- We need help with converting mpv from C to a more modern and secure language. This will probably, and unfortunately, be Rust. (Other language suggestions, if appropriate, are welcome. This could for example be something like Ada.) This would probably go as follows:
-  * Determining feasibility: stable bindings for C dependencies, expected memory/runtime overhead, etc.
-  * Coming up with a conversion plan: how could the project be incrementally converted
-  * First experiments: demonstration that incremental conversion is possible, convert first modules, demonstration of advantages of the new language
-  * Going through with it: someone has to do all the work
 - We need a community manager. This person would reduce the need for developers to deal with day to day operations, such as communicating with users, adjusting the website and documentation, triaging bugs and feature requests, and other non-developer tasks. Anyone volunteering to help with any of this is welcome too.
 
 - Come up with a way how mpv user scripts (also shaders etc.) can be packaged and updated in a reasonable way. The goal is having a way to automatically manage these scripts.
