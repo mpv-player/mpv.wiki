@@ -1013,7 +1013,7 @@ An OSC supplement for OSC replacements. Provides the idle message and script mes
   Extract selected subtitles from .mkv file.
 
 * **[subtitle-lines](https://github.com/christoph-heinrich/mpv-subtitle-lines)**  
-  List and search subtitle lines of the selected subtitle track that mpv has already loaded internally.
+  List and search subtitle lines of the selected subtitle track.
 
 * **[sub-not-forced-not-sdh](https://github.com/pzim-devdata/mpv-scripts)**
   Prevents the selection of FORCED and SDH subtitles when you start playing a video with MPV:
