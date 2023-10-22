@@ -1012,6 +1012,9 @@ An OSC supplement for OSC replacements. Provides the idle message and script mes
   **[sub_export](https://github.com/dyphire/mpv-scripts/blob/main/sub_export.lua)** *fork, updated*  
   Extract selected subtitles from .mkv file.
 
+* **[subtitle-lines](https://github.com/christoph-heinrich/mpv-subtitle-lines)**  
+  List and search subtitle lines of the selected subtitle track that mpv has already loaded internally.
+
 * **[sub-not-forced-not-sdh](https://github.com/pzim-devdata/mpv-scripts)**
   Prevents the selection of FORCED and SDH subtitles when you start playing a video with MPV:
    - Forced subtitles are subtitles that are displayed only for sections of the video that contain non-dialogue elements such as signs, captions, or foreign language translations.
