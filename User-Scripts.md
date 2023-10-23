@@ -753,6 +753,9 @@ to be dynamically disabled without having to restart unlike the previous script.
 * **[open-anilist-page](https://github.com/ehoneyse/mpv-open-anilist-page)**  
   Opens the Anilist page that corresponds to the currently playing (anime) file.
 
+* **[open-dir](https://github.com/ayghub/open-dir)**  
+  A simple script that opens the current path of the file in the file explorer (windows)
+
 * **[open-imdb-page](https://github.com/ctlaltdefeat/mpv-open-imdb-page)**  
   Opens the IMDb page that corresponds to the currently playing media file.
 
