@@ -1,0 +1,2 @@
+The change in mpv from dscale=mitchell to dscale=hermite is explained in this video from VDD 2023.
+[Faster (and better) GPU (down)scaling in libplacebo by Niklas Haas (haasn)](https://youtu.be/y1YeL-MP_Aw?t=7017)
