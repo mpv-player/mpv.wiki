@@ -173,6 +173,9 @@ Scripts are usually placed in:
   Periodically saves "watch later" data during playback, rather than only saving on quit.
   Newer fork: https://gist.github.com/CyberShadow/2f71a97fb85ed42146f6d9f522bc34ef
 
+* **[autoselect-forced-sub](https://github.com/pierretom/autoselect-forced-sub)**  
+  Automatically select forced subtitles in a different way.
+
 * **[autospeed](https://github.com/kevinlekiller/mpv_scripts/blob/master/autospeed/)**  
   To adjust monitor refresh rate and video speed for almost 1:1 playback. (*nix)
 
