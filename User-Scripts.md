@@ -614,6 +614,9 @@ Use Zenity and youtube-dl to search youtube videos.
 * **[mpv-manga-reader](https://github.com/Dudemanguy/mpv-manga-reader)**  
   Script for using mpv as a manga reader.
 
+* **[mpvMatroska](https://github.com/hubblec4/mpvMatroska)**  
+  mpvMatroska turns mpv into a Matroska player.
+
 * **[mpv-osc-framework](https://github.com/maoiscat/mpv-osc-framework)**  
   A simple toolbox to help you build your own osc.
 
