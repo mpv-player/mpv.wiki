@@ -1072,8 +1072,8 @@ An OSC supplement for OSC replacements. Provides the idle message and script mes
 * **[streamsave](https://github.com/Sagnac/streamsave)**  
   Save live streams and clip videos without encoding.
 
-* **[switch-multiple-audio](https://github.com/70sh1/mpv-switch-multiple-audio)**  
-  Switch between regular audio playback (single track at a time) and playing them all at the same time on file load or with a hotkey.
+* **[switch-both-audio](https://github.com/70sh1/mpv-switch-both-audio)**  
+  Switch between playing one or two audio tracks simultaneously upon file load or with a hotkey.
 
 * **[tethys](https://github.com/Zren/mpv-osc-tethys)**  
   An OSC UI replacement for MPV with icons from the bomi video player. Also contains thumbnail preview and a picture-in-picture button.
