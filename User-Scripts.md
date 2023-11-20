@@ -284,7 +284,7 @@ Scripts are usually placed in:
   Saves current audio track, subtitle track, subtitle position, etc. for all videos in the folder.
 
 * **[confluence](https://github.com/ftk/mpv-confluence)**  
-  Open magnet links using [confluence](https://github.com/anacrolix/confluence) HTTP service.
+  Open magnet links using [confluence](https://github.com/anacrolix/confluence) HTTP service. Recommended to use [modified script](https://github.com/ftk/mpv-confluence/tree/torrserver) for [TorrServer](https://github.com/YouROK/TorrServer) instead.
 
 * **[contact-sheet](https://github.com/occivink/mpv-gallery-view)**  
   Display thumbnails of the current file in the style of a contact sheet
