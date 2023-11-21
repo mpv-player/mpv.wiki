@@ -263,7 +263,10 @@ Scripts are usually placed in:
   Based on [Arieleg's mpv-copyTime](https://github.com/Arieleg/mpv-copyTime).  
 
 * **[copy-paste-URL](https://github.com/zenyd/mpv-scripts)**  
-  Paste URLs directly from clipboard into mpv
+  Paste URLs directly from clipboard into mpv.  
+
+* **[countdown](https://github.com/butterw/bShaders/blob/master/mpv/settings/scripts/countdown.lua)**  
+  Display a countdown on OSD for the final seconds of the video (or music file).
 
 * **[cp-paste-URL](https://github.com/yassin-l/cp-paste-url.git)**  
   a fork of [copy-paste-URL](https://github.com/zenyd/mpv-scripts) with support for **linux**.
