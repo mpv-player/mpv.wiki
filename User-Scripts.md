@@ -136,6 +136,9 @@ Scripts are usually placed in:
 * **[always-play-on-startup](https://github.com/AN3223/dotfiles/blob/master/.config/mpv/scripts/always-play-on-startup.lua)**  
   Always play on startup, never start playback in a paused state.
 
+* **[aspeed](https://github.com/TinosNitso/mpv-scripts/blob/main/aspeed.lua)**  
+  Adds clock & title to video & images, & randomizes audio speed to many stereos. Good for 10 hours. Comes with double-mute toggle. [Example](https://raw.githubusercontent.com/TinosNitso/mpv-scripts/main/SCREENSHOT.PNG) clock.
+
 * **[audio-balance](https://github.com/wiiaboo/mpv-scripts/blob/master/audio-balance.lua)**  
   Port of mpv's balance property to FFmpeg lavfi pan filter.
 
@@ -148,8 +151,14 @@ Scripts are usually placed in:
 * **[Audio WebDAV & Sub WebDAV](https://github.com/Kibakus/mpv-scripts)**  
   Auto connection of external subtitles and sound, using the "WEBDAV" protocol. The connection is explicit due to explicitly specifying folders on the WebDAV server.
 
+* **[autocomplex](https://github.com/TinosNitso/mpv-scripts/blob/main/autocomplex.lua)**  
+  Animated accurate stereo spectrum overlay, with volume bars. Animates MP3 cover art with [automask.lua](https://github.com/TinosNitso/mpv-scripts/blob/main/automask.lua). [Example](https://raw.githubusercontent.com/TinosNitso/mpv-scripts/main/SCREENSHOT.PNG) spectrum.
+
 * **[autocrop](https://github.com/mpv-player/mpv/blob/master/TOOLS/lua/autocrop.lua)**  
   Automatically crop the video by using lavfi's cropdetect filter to detect black bars.
+
+* **[autocrop](https://github.com/TinosNitso/mpv-scripts/blob/main/autocrop.lua)**  
+  Crop black bars off videos & images while maintaining center in horizontal & vertical. Double-mute toggles the crop. Has tolerance options, & varies limit with media-title.
 
 * **[autodeint](https://github.com/mpv-player/mpv/blob/master/TOOLS/lua/autodeint.lua)**  
   Automatically deinterlace the video by using lavfi's idet filter to detect interlaced content.
@@ -163,8 +172,14 @@ Scripts are usually placed in:
 * **[autoload](https://github.com/mpv-player/mpv/blob/master/TOOLS/lua/autoload.lua)**  
   Automatically load playlist entries before and after the currently playing file, by scanning the directory.
 
+* **[autoloader](https://github.com/TinosNitso/mpv-scripts/blob/main/autoloader.lua)**  
+  Loads other scripts, loops short files, & sets config options. [Example](https://github.com/TinosNitso/mpv-scripts/releases/download/mpv-script/mpv-scripts.zip) release.
+
 * **[autoloop](https://github.com/zc62/mpv-scripts/blob/master/autoloop.lua)**  
   Automatically loops files that are under a given duration (default 5 seconds).
+
+* **[automask](https://github.com/TinosNitso/mpv-scripts/blob/main/automask.lua)**  
+  Applies filter/s to animated masked region with inversion/blinking. Generates the mask live for videos & images. Toggles with double-mute. Comes with 10 example settings, including blinking monacle & binacles etc. [Example](https://raw.githubusercontent.com/TinosNitso/mpv-scripts/main/SCREENSHOT.PNG)
 
 * **[auto-save-state](https://github.com/AN3223/dotfiles/blob/master/.config/mpv/scripts/auto-save-state.lua)**  
   Periodically saves progress with write-watch-later-config, and also cleans up the watch later data after the file is finished playing (so playlists may continue at the correct file).
