@@ -526,14 +526,14 @@ The following profiles (added to your config file) automatically apply to all vi
 ```
 # This applies to all videos
 [video]
-profile-cond=get("current-tracks/video/albumart") == false
+profile-cond=p["current-tracks/video/albumart"] == false
 # Replace this line with the options you want to apply
 ```
 
 ```
 # This applies to all audio
 [audio]
-profile-cond=not vid and not vo_configured or get("current-tracks/video/albumart")
+profile-cond=not vid and not vo_configured or p["current-tracks/video/albumart"]
 # Replace this line with the options you want to apply
 ```
 
