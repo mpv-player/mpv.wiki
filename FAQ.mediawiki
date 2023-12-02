@@ -20,7 +20,7 @@ Never seen it tearing.
 
 Windows uses the native [https://mpv.io/manual/master/#options-angle-d3d11-feature-level d3d11 backend] by default now. If you experience problems, try playing with any of the [https://mpv.io/manual/master/#options-d3d11-exclusive-fs <code>--d3d11-...</code>] options.
 
-Use <code>--d3d11-adapter=help</code> to see the description name of all GPU in your system.  
+Use <code>--d3d11-adapter=help</code> to see the description name of all GPU in your system.
 <pre>Example;
 Available D3D11 adapters:
 description: Intel(R) HD Graphics 630
@@ -386,7 +386,7 @@ If you are a developer and want to improve DVD/BD support in mpv, you are welcom
 
 == HDR doesn't work on my monitor? ==
 
-Use this if you dislike the wrong color gamut, wrong luminance, and ugly effect of HDR. 
+Use this if you dislike the wrong color gamut, wrong luminance, and ugly effect of HDR.
 Set [https://mpv.io/manual/master/#options-target-trc target trc], [https://mpv.io/manual/master/#options-target-prim target primary] or [https://mpv.io/manual/master/#video-filters-format override video parameter]
 ```
 # This (might) practice to HD-TV 8-bit or 8-bit+FRC (Fake 10-bit)
@@ -536,6 +536,8 @@ profile-cond=get("current-tracks/video/albumart") == false
 profile-cond=not vid and not vo_configured or get("current-tracks/video/albumart")
 # Replace this line with the options you want to apply
 ```
+
+Note that you only need to check <code>not vo_configured</code> if you use <code>--lavfi-complex</code> with videos, which makes <code>vid</code> false.
 
 == How do I rotate videos? ==
 
