@@ -496,7 +496,7 @@ Use GTK's zenity to add files to playlist, subtitles to playing video or open UR
 * **[mpv-youtube-search](https://github.com/rozari0/mpv-youtube-search)**  
 Use Zenity and youtube-dl to search youtube videos.
 
-* **[image-config](https://sr.ht/~guidocella/mpv-image-config)**  
+* **[image-config](https://github.com/guidocella/mpv-image-config)**  
   A configuration to use mpv as an image viewer.
 
 * **[image-viewer](https://github.com/occivink/mpv-image-viewer)**  
@@ -544,7 +544,7 @@ Use Zenity and youtube-dl to search youtube videos.
 * **[local-language](https://github.com/422658476/MPV-EASY-Player/blob/master/portable-data/scripts/local-language.lua)**  
   Let the text displayed by mpv osd become the language you are most familiar with, that is, language localization, such as 【volume: 100%】 becomes 【音量:100%】.
 
-* **[lrc](https://sr.ht/~guidocella/mpv-lrc)**  
+* **[lrc](https://github.com/guidocella/mpv-lrc)**  
   Download synchronized lyrics of the currently playing song.
 
 * **[lua-mpris](https://github.com/dodo/lua-mpris)**  
