@@ -1344,6 +1344,9 @@ A guide for how to write user shaders [can be found here](https://libplacebo.org
 * **[mpv_inhibit_gnome](https://github.com/Guldoman/mpv_inhibit_gnome)**  
   Prevent screen blanking on GNOME while content is playing
 
+* **[mpv-plugin](https://github.com/tsl0922/mpv-plugin)**  
+  Customizable Context Menu for mpv on Windows
+
 ## Other
 
 * **[play-with](https://github.com/grmat/play-with)**  
