@@ -703,7 +703,7 @@ Make subs2srs-style Anki cards with automatically generated audio-clips and snap
   * reload - Sometimes you have unstable internet connection, or YouTube server dies, or your computer was sleeping for too long, or whatever. The thing is: you were watching something, you lost the connection, MPV doesn't want to play it further, you don't want to find the video again and then seek it to the moment you were watching.
 
 * **[mpv-slash-search](https://github.com/Anakievs/mpv-slash-search)**  
-  Simple and lightweight search script that allows you to search for a file from the playlist and jump to the first match.
+  Simple and lightweight script that allows you to search for a file in the playlist and jump to the first match.
 
 * **[mpv-taskbar-buttons](https://github.com/qwerty12/mpv-taskbar-buttons)**  
   Hackish script to add [thumbbar media control buttons](https://raw.githubusercontent.com/qwerty12/mpv-taskbar-buttons/preview/screenshot.png) for mpv on Windows
