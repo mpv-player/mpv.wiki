@@ -1354,7 +1354,7 @@ A guide for how to write user shaders [can be found here](https://libplacebo.org
   Customizable Context Menu for mpv on Windows
 
 * **[mpv-debug-plugin](https://github.com/tsl0922/mpv-debug-plugin)**  
-  A visual debug tool for mpv
+  A visual debug tool for mpv script developers
 
 ## Other
 
