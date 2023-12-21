@@ -1135,6 +1135,9 @@ Use voice synthesis to read subtitles out-loud (Currently uses `say` on MacOS.  
 * **[use-cpu](https://github.com/422658476/MPV-EASY-Player/blob/master/portable-data/scripts/use-cpu.lua)**  
   If the width of the video is greater than 3000 or the height of the video is greater than 2000, it will automatically switch back to using cpu decoding. If you feel inappropriate, you can modify the default values of the video width and height.
 
+* **[user-data-loader](https://github.com/CogentRedTester/mpv-user-data-loader)**  
+Allows the `user-data` property to be set at launch using config files and changed using profiles and script-opts during runtime.
+
 * **[unseen-playlistmaker](https://github.com/donmaiq/unseen-playlistmaker)**  
   Keeps track of watched files locally, and creates playlists of unwatched files.
 
