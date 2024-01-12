@@ -993,6 +993,9 @@ An OSC supplement for OSC replacements. Provides the idle message and script mes
 * **[UndoRedo](https://github.com/Eisa01/mpv-scripts#undoredo)**  
   Undo and Redo feature for mpv. If you seek/jump to a different time in the video, press undo [ctrl]+[z] to linearly undo the seeks/jumps in the video, and press redo [ctrl]+[y] to linearly return to previous undo positions. More details in the link above.
 
+* **[Sofalizer](https://gist.github.com/kevinlekiller/9fd21936411d8dc5998793470c6e3d16#file-sofalizer-lua)  
+  Simulates 7.1 surround sound to your headset
+
 * **[sopcast](https://github.com/Akemi/mpv-sopcast-hook)**  
   Adds support for sop:// urls.
 
