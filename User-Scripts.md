@@ -304,6 +304,9 @@ Scripts are usually placed in:
 * **[confluence](https://github.com/ftk/mpv-confluence)**  
   Open magnet links using [confluence](https://github.com/anacrolix/confluence) HTTP service. Recommended to use [modified script](https://github.com/ftk/mpv-confluence/tree/torrserver) for [TorrServer](https://github.com/YouROK/TorrServer) instead.
 
+* **[console-select](https://github.com/guidocella/mpv-console-select)**  
+  Use the console to select a playlist entry, track, chapter, or subtitle line to seek to by typing part of the desired option and/or by navigating the options with the keyboard.
+
 * **[contact-sheet](https://github.com/occivink/mpv-gallery-view)**  
   Display thumbnails of the current file in the style of a contact sheet
 
@@ -549,6 +552,9 @@ Use Zenity and youtube-dl to search youtube videos.
 
 * **[lua-mpris](https://github.com/dodo/lua-mpris)**  
   Adds mpris support to mpv.
+
+* **[lua-repl](https://github.com/guidocella/mpv-lua-repl)**  
+  A Lua REPL in the console with Tab completion and pretty-printing of returned tables. It lets you test mpv's and Lua's API without writing a script.
 
 * **[main](https://github.com/TinosNitso/mpv-scripts/blob/main/main.lua)**  
   Loads other scripts, displays media-title, hooks in yt-dlp (YouTube DownLoad), loops short files, & sets config options. [Example](https://github.com/TinosNitso/mpv-scripts/releases/tag/mpv-scripts-v1.4) release. Works with up to mpv-v0.37. 
