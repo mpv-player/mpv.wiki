@@ -74,9 +74,6 @@ Scripts are usually placed in:
 * **[takeSsSequence](https://github.com/Arieleg/mpv-takeSsSequence)**  
   Take a sequence of equispaced screenshots.
 
-* **[TypeScript definitions (for developers)](https://www.npmjs.com/package/@types/mpv-script)**  
-  Type definitions for builtin `mp` modules and globals.
-
 * **[toggle-shuffle](https://github.com/NaiveInvestigator/toggle-shuffle)**  
   This simple mpv script allows you to toggle shuffle on/off during playback.
 
@@ -85,6 +82,13 @@ Scripts are usually placed in:
 
 * **[writeedits](https://github.com/paradox460/mpv-scripts/tree/master/writeedits)**  
   Writes a selection of filters (crop, rotate, flip, delogo, start/end loop time) to a file for later batch processing with ffmpeg.
+
+* **npm packages**
+  * **[TypeScript definitions (for developers)](https://www.npmjs.com/package/@types/mpv-script)**  
+    Type definitions for builtin `mp` modules and globals.
+
+  * **[mpv-assdraw](https://www.npmjs.com/package/mpv-assdraw)**  
+    mpv assdraw module for JavaScript
   
 * **VideoPlayerCode scripts** (see Install-Notes below)
 
