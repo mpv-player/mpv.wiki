@@ -83,8 +83,8 @@ Scripts are usually placed in:
 * **[writeedits](https://github.com/paradox460/mpv-scripts/tree/master/writeedits)**  
   Writes a selection of filters (crop, rotate, flip, delogo, start/end loop time) to a file for later batch processing with ffmpeg.
 
-* **npm packages**
-  * **[TypeScript definitions (for developers)](https://www.npmjs.com/package/@types/mpv-script)**  
+* **npm packages (for developers)**
+  * **[TypeScript definitions](https://www.npmjs.com/package/@types/mpv-script)**  
     Type definitions for builtin `mp` modules and globals.
 
   * **[mpv-assdraw](https://www.npmjs.com/package/mpv-assdraw)**  
