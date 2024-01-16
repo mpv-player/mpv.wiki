@@ -60,7 +60,7 @@ Scripts are usually placed in:
   Shows the position and duration when seeking formatted as 01:10:00 / 01:20:00.
 
 * **[btime](https://github.com/butterw/bShaders/blob/master/mpv/settings/scripts/btime.js)**  
-  Shows a shorter time format when seeking: 0:15 / 3:10, 08:20 / 55:00, 0:00:05 / 1:30:14.  
+  Shows a shorter time format when seeking: 0:15 / 3:10, 08:20 / 55:00, 0:00:05 / 1:30:14. Now configurable with format=mpc-hc or youtube.
 
 * **[bstat](https://github.com/butterw/bShaders/blob/master/mpv/settings/scripts/bstat.js)**  
   Calculates new user-data properties (req mpv v0.36) including avg-bitrate, rounded file-size, exact aspect ratio, etc. Output to terminal or OSD. Updates when a new file is loaded or on demand.
