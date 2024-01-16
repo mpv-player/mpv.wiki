@@ -1325,6 +1325,9 @@ A guide for how to write user shaders [can be found here](https://libplacebo.org
 * **[Chroma from Luma Prediction](https://github.com/Artoriuz/glsl-chroma-from-luma-prediction)**  
   Chroma upsamplers based on least-squares linear regression.
 
+* **[ArtCNN](https://github.com/Artoriuz/ArtCNN)**  
+  Luma doublers trained on Manga109.
+
 ## VapourSynth Scripts
 
 * **[mvtools](https://github.com/haasn/gentoo-conf/blob/xor/home/nand/.mpv/filters/mvtools.vpy)**  
