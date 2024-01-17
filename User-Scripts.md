@@ -90,9 +90,12 @@ Scripts are usually placed in:
   * **[TypeScript definitions (mpv.d.ts)](https://www.npmjs.com/package/mpv.d.ts)**  
     Another TypeScript definitions for mpv JavaScript API (incomplete).
 
+  * **[mpv-promise](https://www.npmjs.com/package/mpv-promise)**  
+    Promise polyfill for mpv JavaScript runtime.
+
   * **[mpv-assdraw](https://www.npmjs.com/package/mpv-assdraw)**  
     mpv assdraw module for JavaScript.
-  
+
 * **VideoPlayerCode scripts** (see Install-Notes below)
 
   * **[Blackbox](https://github.com/VideoPlayerCode/mpv-tools/)** - Advanced,
