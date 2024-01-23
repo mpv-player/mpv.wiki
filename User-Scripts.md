@@ -84,11 +84,11 @@ Scripts are usually placed in:
   Writes a selection of filters (crop, rotate, flip, delogo, start/end loop time) to a file for later batch processing with ffmpeg.
 
 * **npm packages (for developers)** **[by tag](https://www.npmjs.com/search?q=keywords:mpv-script)**
-  * **[TypeScript definitions (@types/mpv-script)](https://www.npmjs.com/package/@types/mpv-script)**  
-    Type definitions for builtin `mp` modules and globals.
+  * **[@types/mpv-script](https://www.npmjs.com/package/@types/mpv-script)**  
+    TypeScript definitions for builtin `mp` modules and globals.
 
-  * **[TypeScript definitions (mpv.d.ts)](https://www.npmjs.com/package/mpv.d.ts)**  
-    Another TypeScript definitions for mpv JavaScript API (incomplete).
+  * **[mpv.d.ts](https://www.npmjs.com/package/mpv.d.ts)**  
+    Another TypeScript definitions for mpv JavaScript API.
 
   * **[mpv-promise](https://www.npmjs.com/package/mpv-promise)**  
     Promise polyfill for mpv JavaScript runtime.
