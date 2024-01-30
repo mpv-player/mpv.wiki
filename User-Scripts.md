@@ -133,7 +133,8 @@ Scripts are usually placed in:
         directory ``modules.js`` (with all the files it contains).
       * Inside the ``Blackbox`` dir: rename the file ``Blackbox.js`` to
         ``main.js``, and rename the dir ``modules.js`` to ``modules``.
-
+* **[mpv-easy](https://github.com/mpv-easy/mpv-easy)**  
+  TS and React toolkit for mpv script.
 
 ## Lua Scripts
 
