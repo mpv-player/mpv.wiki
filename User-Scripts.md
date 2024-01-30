@@ -604,6 +604,9 @@ Use Zenity and youtube-dl to search youtube videos.
 * **[ModernX](https://github.com/cyl0/ModernX)**  
   A modern OSC UI replacement for MPV that retains the functionality of the default OSC.
 
+* **[move-file](https://github.com/ayghub/move-file)**  
+  A simple lua script to move your files to the watched folder for example. 
+
 * **[awesome-osc](https://github.com/Qiyue0726/awesome-osc)**  
   An awesome osc UI replacement for MPV player.
 
