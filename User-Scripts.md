@@ -561,6 +561,9 @@ Use Zenity and youtube-dl to search youtube videos.
 * **[local-language](https://github.com/422658476/MPV-EASY-Player/blob/master/portable-data/scripts/local-language.lua)**  
   Let the text displayed by mpv osd become the language you are most familiar with, that is, language localization, such as 【volume: 100%】 becomes 【音量:100%】.
 
+* **[loop-until](https://github.com/ZreXoc/mpv-loop-until)**  
+  Loop the video until a specified amount of time. (e.g. loop a 30s wallpaper video to 30min)
+
 * **[lrc](https://github.com/guidocella/mpv-lrc)**  
   Download synchronized lyrics of the currently playing song.
 
