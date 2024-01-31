@@ -1408,5 +1408,7 @@ A guide for how to write user shaders [can be found here](https://libplacebo.org
 * **[mpvc-tui](https://github.com/gmt4/mpvc)**  
   mpc command-line and tui for mpv.
 
-* **[mpvloop & mpvclip](https://github.com/o770/mpvloop-mpvclip)**  
-  Run MPV with playback options for loops, start and end times set according to a pattern in file names, a playlist or the command line.
+* **[mpvclip / mpvival / mpvloop](https://github.com/o770/mpvclip-mpvival-mpvloop)**  
+  Run MPV with options for loops and playback start and end times set according to a pattern or intervals of the total duration of a file.
+
+
