@@ -1392,10 +1392,10 @@ A guide for how to write user shaders [can be found here](https://libplacebo.org
   Prevent screen blanking on GNOME while content is playing
 
 * **[mpv-menu-plugin](https://github.com/tsl0922/mpv-menu-plugin)**  
-  Customizable Context Menu for mpv on Windows
+  Context menu, file dialog, clipboard support for mpv on Windows
 
 * **[mpv-debug-plugin](https://github.com/tsl0922/mpv-debug-plugin)**  
-  A visual debug tool for mpv script developers
+  A debug tool for mpv script developers, with GUI support for properties and console.
 
 ## Other
 
