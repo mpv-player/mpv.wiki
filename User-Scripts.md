@@ -440,6 +440,9 @@ Allows input.conf commands to be cycled through with keybinds.
 * **[fast-forward](https://github.com/zsugabubus/mpv-fastforward)**  
   Another fast-forward plugin with some added features and a bit more customization options.
 
+* **[ff-silence](https://github.com/mesvam/ff-silence)**  
+  Fast forward through silences and quiet parts of audio.
+
 * **[filenavigator](https://github.com/jonniek/mpv-filenavigator)**  
   Navigate directories and open files from your system.
 
