@@ -441,7 +441,7 @@ Allows input.conf commands to be cycled through with keybinds.
   Another fast-forward plugin with some added features and a bit more customization options.
 
 * **[ff-silence](https://github.com/mesvam/ff-silence)**  
-  Fast forward through silences and quiet parts of audio.
+  Fast forward through silences and quiet parts of audio. This is especially useful on videos where the speaker uses many long pauses.
 
 * **[filenavigator](https://github.com/jonniek/mpv-filenavigator)**  
   Navigate directories and open files from your system.
