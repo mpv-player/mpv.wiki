@@ -1351,7 +1351,7 @@ A guide for how to write user shaders [can be found here](https://libplacebo.org
   Luma doublers trained on Manga109.
 
 * **[CuNNy](https://github.com/cunnyplapper/CuNNy)**  
-  Nice and fast CNN-based upscaler optimized for anime.
+  Cute and funny CNN-based upscaler optimized for anime.
 
 ## VapourSynth Scripts
 
