@@ -1350,6 +1350,9 @@ A guide for how to write user shaders [can be found here](https://libplacebo.org
 * **[ArtCNN](https://github.com/Artoriuz/ArtCNN)**  
   Luma doublers trained on Manga109.
 
+* **[CuNNy](https://github.com/cunnyplapper/CuNNy)**  
+  Nice and fast CNN-based upscaler optimized for anime.
+
 ## VapourSynth Scripts
 
 * **[mvtools](https://github.com/haasn/gentoo-conf/blob/xor/home/nand/.mpv/filters/mvtools.vpy)**  
