@@ -149,6 +149,9 @@ This is not a list of recommendations, just something to give 3rd party projects
 * [mpvc-tui](https://github.com/gmt4/mpvc):  
   mpc command-line interface and TUI for mpv.
 
+* [Tablacus Explorer](https://tablacus.github.io/explorer_en.html):  
+  A file manager with add-on support. It lets you use mpv as a file preview window.
+
 ## See also
 
 * [List of packages requiring mpv](https://aur.archlinux.org/packages/mpv-full/) in AUR
