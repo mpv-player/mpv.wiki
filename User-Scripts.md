@@ -29,7 +29,7 @@ Scripts are usually placed in:
   Download subtitles from [assrt.net](http://assrt.net), with interactive OSD menu.
 
 * **[mpv-chapters](https://github.com/zxhzxhz/mpv-chapters)**  
-  Display chapters and allow you to jump to them with a mouse click. ([Preview](https://camo.githubusercontent.com/08bb8387691d54db07ed4100476bfd801403c26b73df81e49cf23e4ec314eb04/68747470733a2f2f692e696d6775722e636f6d2f663757744b594e2e706e67))
+  Display chapters and allow you to jump to them with a mouse click. ([Preview](https://i.imgur.com/f7WtKYN.png))
 
 * **[mpvDLNA](https://github.com/chachmu/mpvDLNA)**  
   A plugin to allow mpv to browse and watch content hosted on DLNA servers. Also supports sending wake on lan packets by MAC Address.
