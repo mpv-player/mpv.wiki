@@ -7,7 +7,6 @@ Feel invited to contribute your mpv specific knowledge to this service!
 
 * [Online for the latest stable release](https://mpv.io/manual/stable/)
 * [Online for the current git master](https://mpv.io/manual/master/)
-* [Rendered as PDF document for the current git master](http://mpv.srsfckn.biz/manual.pdf)
 
 
 ## Frequently Asked Questions
