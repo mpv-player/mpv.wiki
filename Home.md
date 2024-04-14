@@ -33,6 +33,7 @@ See [mpv.io](https://mpv.io/installation/).
 ## Contributing
 
 * [[Stuff-to-do]]
+* [Want to work on mpv?](https://github.com/mpv-player/mpv/issues/13608)
 * https://github.com/mpv-player/mpv/blob/master/DOCS/contribute.md
 * Visit the devel IRC channel
 
