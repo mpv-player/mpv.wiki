@@ -144,9 +144,6 @@ Scripts are usually placed in:
 * **[adevice-list](https://github.com/dyphire/mpv-scripts/blob/main/adevice-list.lua)**  
   Interractive audio-device list menu.
 
-* **[always-play-on-startup](https://github.com/AN3223/dotfiles/blob/master/.config/mpv/scripts/always-play-on-startup.lua)**  
-  Always play on startup, never start playback in a paused state.
-
 * **[aspeed](https://github.com/TinosNitso/mpv-scripts/blob/main/aspeed.lua)**  
   Adds clock to video & images, & randomizes audio speed to many stereos. Good for 10 hours. Comes with double-mute insta-toggle. Primary channel may be left or right. A filterchain applies to all speakers - each its own mpv. Counts samples from astats & can display all metadata. Works with mpv up to v0.37 ([Example](https://raw.githubusercontent.com/TinosNitso/mpv-scripts/main/SCREENSHOT.JPG) clock).
 
