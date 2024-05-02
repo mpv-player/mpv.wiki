@@ -431,6 +431,9 @@ Allows input.conf commands to be cycled through with keybinds.
 * **[exit-fullscreen](https://github.com/zc62/mpv-scripts/blob/master/exit-fullscreen.lua)**  
   If you use `--keep-open=yes`, this script exits fullscreen mode when the playback reaches the end of file/playlist.
 
+* **[fade-on-exit](https://github.com/logiclrd/MPVFadeOnExit/blob/main/mfoe.lua)**
+  Adds an additional key binding Ctrl-Q that, like Q, exits playback, but gracefully fades to black first instead of just cutting the video.
+
 * **[fastforward](https://github.com/jgreco/mpv-scripts/blob/master/fastforward.lua)**  
   Instead of skipping forward in media files, speed up the playback for a few seconds.  Playback speed decays back to 1x after a few seconds.  Tap rapidly or hold down to go faster.
 
