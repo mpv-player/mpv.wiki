@@ -312,9 +312,6 @@ Scripts are usually placed in:
 * **[confluence](https://github.com/ftk/mpv-confluence)**  
   Open magnet links using [confluence](https://github.com/anacrolix/confluence) HTTP service. Recommended to use [modified script](https://github.com/ftk/mpv-confluence/tree/torrserver) for [TorrServer](https://github.com/YouROK/TorrServer) instead.
 
-* **[console-select](https://github.com/guidocella/mpv-console-select)**  
-  Use the console to select a playlist entry, track, chapter, or subtitle line to seek to by typing part of the desired option and/or by navigating the options with the keyboard.
-
 * **[contact-sheet](https://github.com/occivink/mpv-gallery-view)**  
   Display thumbnails of the current file in the style of a contact sheet
 
