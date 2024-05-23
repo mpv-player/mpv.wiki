@@ -134,7 +134,10 @@ Scripts are usually placed in:
       * Inside the ``Blackbox`` dir: rename the file ``Blackbox.js`` to
         ``main.js``, and rename the dir ``modules.js`` to ``modules``.
 * **[mpv-easy](https://github.com/mpv-easy/mpv-easy)**  
-  TS and React toolkit for mpv script.
+  TS and React toolkit for mpv script. https://github.com/mpv-easy/mpsm-scripts.
+
+* **[mpsm](https://github.com/mpv-easy/mpv-easy/tree/main/mpv-mpsm)**  
+  mpsm is a mpv script manager, you can install scripts provided by [mpsm-scripts](https://github.com/mpv-easy/mpsm-scripts), or install any script with added [meta info](https://github.com/mpv-easy/mpsm-scripts?tab=readme-ov-file#meta-info) via url.
 
 ## Lua Scripts
 
