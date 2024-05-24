@@ -658,6 +658,9 @@ Use Zenity and youtube-dl to search youtube videos.
 * **[mpv-i3-floating-centered](https://github.com/mdnghtman/mpv-i3-floating-centered)**  
   Show mpv window in the center of the display when it is in floating mode (i3wm)
 
+* **[mpv-jellyfin](https://github.com/EmperorPenguin18/mpv-jellyfin)**  
+  Plugin that turns mpv into a Jellyfin client.
+
 * **[mpv_manager](https://github.com/po5/mpv_manager)**  
   User script and shader manager for mpv
 
