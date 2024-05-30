@@ -236,6 +236,9 @@ Scripts are usually placed in:
 * **[boss-key](https://github.com/detuur/mpv-scripts)**  
   Minimise and pause video at the same time. Windows/Linux. Eliminated the time lag in previous versions.
 
+* **[boss-key-waylnad](https://github.com/Man2Dev/mpv-wayland-Boss-key)**
+  Minimise and pause video at the same time in Linux through xdg-portals.
+
 * **[btfs-hook](https://github.com/aitet/mpv-btfs-hook)**  
   Allows streaming torrents using FUSE via btfs. 
 
