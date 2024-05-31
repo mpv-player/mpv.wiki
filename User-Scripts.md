@@ -519,6 +519,9 @@ Use GTK's zenity to add files to playlist, subtitles to playing video or open UR
 * **[mpv-youtube-search](https://github.com/rozari0/mpv-youtube-search)**  
 Use Zenity and youtube-dl to search youtube videos.
 
+* **[mpv-playlist-kdialog](https://gist.github.com/ftk/5e26656a2ec9a6cb0fef46918f741d0a)**  
+Use KDE's KDialog or GTK's zenity to show current playlist or select playlist entry.
+
 * **[image-config](https://github.com/guidocella/mpv-image-config)**  
   A configuration to use mpv as an image viewer.
 
@@ -1429,4 +1432,5 @@ A guide for how to write user shaders [can be found here](https://libplacebo.org
 * **[mpvclip / mpvival / mpvloop](https://github.com/o770/mpvclip-mpvival-mpvloop)**  
   Run MPV with options for loops and playback start and end times set according to a pattern or intervals of the total duration of a file.
 
-
+* **[http-ytproxy](https://gist.github.com/ftk/253347b2c9a53bbd6087f086970106b6)**
+  Simple MitM http proxy to modify Range http headers. Can be used to speed up youtube videos in mpv.
