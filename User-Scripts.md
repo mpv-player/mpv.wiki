@@ -1359,8 +1359,6 @@ A guide for how to write user shaders [can be found here](https://libplacebo.org
 * **[ArtCNN](https://github.com/Artoriuz/ArtCNN)**  
   Luma doublers trained on Manga109.
 
-* **[CuNNy](https://github.com/cunnyplapper/CuNNy)**  
-  Cute and funny CNN-based upscaler optimized for anime.
 
 ## VapourSynth Scripts
 
@@ -1374,11 +1372,6 @@ A guide for how to write user shaders [can be found here](https://libplacebo.org
   Use [flash3kyuu](https://github.com/SAPikachu/flash3kyuu_deband) to deband the video, with reasonable (mildly grainy) default settings. 
 **Obsolete:** mpv now ships with a similar debanding filter as shader.
 
-* **[neo_f3kdb_dither](https://github.com/DonCanjas/mpv-dotfiles/blob/main/vs/neo_f3kdb_dither.py)**  
-  Use [neo_f3kdb](https://github.com/HomeOfAviSynthPlusEvolution/neo_f3kdb) to dither the video, with dynamic grain as the default. 
-
-* **[CCD](https://github.com/DonCanjas/mpv-dotfiles/blob/main/vs/camcorder_color_denoise.py)**  
-  Use [CCD](https://github.com/End-of-Eternity/vs-ccd) (Camcorder Color Denoise) to apply chroma denoise/derainbow to video. 
 
 ## C Plugins
 
