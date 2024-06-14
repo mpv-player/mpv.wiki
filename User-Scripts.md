@@ -53,9 +53,6 @@ Scripts are usually placed in:
 * **[screenshot-to-clipboard](https://github.com/zc62/mpv-scripts/blob/master/screenshot-to-clipboard.js)**  
   Generates a temp screenshot file on desktop then copy to clipboard. (Windows only)
 
-* **[seek-show-position](https://github.com/stax76/mpv.net/blob/master/src/Scripts/JavaScript/seek-show-position.js)**  
-  Shows the position and duration when seeking formatted as 70:00 / 80:00 instead the built in 01:10:00 / 01:20:00.
-
 * **[seek-show-position-v2](https://github.com/someonelike-u/mpv.net/blob/master/src/Scripts/JavaScript/seek-show-position.js)**  
   Shows the position and duration when seeking formatted as 01:10:00 / 01:20:00.
 
@@ -140,6 +137,11 @@ Scripts are usually placed in:
   mpsm is a mpv script manager, you can install scripts provided by [mpsm-scripts](https://github.com/mpv-easy/mpsm-scripts), or install any script with added [meta info](https://github.com/mpv-easy/mpsm-scripts?tab=readme-ov-file#meta-info) via url.
 
 ## Lua Scripts
+
+If you want to write your own Lua scripts, have a look at the [documentation of mpv's Lua interface](https://mpv.io/manual/master/#lua-scripting).
+
+* **[abs-screenshot](https://github.com/Thann/mpv-abs-screenshot/blob/master/abs-screenshot.lua)**  
+  Uses Exiftool to get the "Date/Time Original" and saves a screenshot with the name being the actual time the video was taken.
 
 * **[acompressor](https://github.com/mpv-player/mpv/blob/master/TOOLS/lua/acompressor.lua)**  
   Dynamic range compressor using acompressor ffmpeg filter with controls to dynamically adjust parameters.
@@ -334,13 +336,8 @@ Scripts are usually placed in:
   Copies currently displayed subtitle line to clipboard. Cross-platform (Mac, Windows, Linux)  
   [Video demonstration](https://www.youtube.com/watch?v=b-5XOZpXZMg&t=1h8m16s)
 
-* **[copy-time](https://github.com/linguisticmind/mpv-scripts/tree/master/copy-time)**  
+* **[copy-timestamp](https://github.com/linguisticmind/mpv-scripts/tree/master/copy-timestamp)**  
   Copies current timecode in HH:MM:SS.MS format to clipboard. Cross-platform (Mac, Windows, Linux)  
-  Based on [Arieleg's mpv-copyTime](https://github.com/Arieleg/mpv-copyTime)  
-  [Video demonstration](https://www.youtube.com/watch?v=b-5XOZpXZMg&t=1h9m37s)
-
-* **[copy-time-in-seconds](https://github.com/linguisticmind/mpv-scripts/tree/master/copy-time-in-seconds)**  
-  Copies current playback position in seconds with milliseconds to clipboard. Cross-platform (Mac, Windows, Linux)  
   Based on [Arieleg's mpv-copyTime](https://github.com/Arieleg/mpv-copyTime)  
   [Video demonstration](https://www.youtube.com/watch?v=b-5XOZpXZMg&t=1h9m37s)
 
@@ -839,7 +836,7 @@ to be dynamically disabled without having to restart unlike the previous script.
 * **[osc-style](https://github.com/422658476/MPV-EASY-Player/tree/master/mpv-easy-data/osc-style)**  
   Change the mpv osc to a more beautiful and practical look, which is the osc theme feature, a variety of styles to choose from,this is a [tutorial and a preview](https://github.com/422658476/MPV-EASY-Player#%E7%9C%8B%E5%88%B0%E4%B8%8A%E9%9D%A2%E5%9B%BE%E4%B8%8A%E8%BF%99%E4%BA%9Bosc%E6%A0%B7%E5%BC%8F%E4%BA%86%E5%90%97%E5%AE%83%E4%BB%AC%E4%B8%8D%E4%BB%85%E5%8F%AF%E4%BB%A5%E5%AD%98%E5%9C%A8%E4%BA%8Empv-easy-player%E4%B8%AD%E4%BD%A0%E4%BD%BF%E7%94%A8%E7%9A%84mpv%E7%9A%84osc%E4%B9%9F%E5%8F%AF%E4%BB%A5%E5%8F%98%E6%88%90%E8%BF%99%E6%A0%B7).
 
-* **[osc-show-hide-hotkey](https://github.com/linguisticmind/mpv-scripts/tree/master/osc-show-hide-hotkey)**  
+* **[osc-show-hide](https://github.com/linguisticmind/mpv-scripts/tree/master/osc-show-hide)**  
   Toggles the on-screen controller with a hotkey  
   [Video demonstration](https://www.youtube.com/watch?v=b-5XOZpXZMg&t=1h7m17s)
 
@@ -1260,11 +1257,6 @@ Allows the `user-data` property to be set at launch using config files and chang
 
 * **[zones](https://github.com/wiiaboo/mpv-scripts/blob/master/zones.lua)**  
   Handles commands depending on where the mouse pointer is at, mostly for mouse wheel handling.
-
-* **[abs-screenshot](https://github.com/Thann/mpv-abs-screenshot/blob/master/abs-screenshot.lua)**  
-  Uses Exiftool to get the "Date/Time Original" and saves a screenshot with the name being the actual time the video was taken.
-
-If you want to write your own Lua scripts, have a look at the [documentation of mpv's Lua interface](https://mpv.io/manual/master/#lua-scripting).
 
 
 ## User Shaders
