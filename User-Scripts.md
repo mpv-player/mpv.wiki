@@ -1252,7 +1252,7 @@ Allows the `user-data` property to be set at launch using config files and chang
 * **[youtube-queue](https://github.com/ksyasuda/mpv-youtube-queue)**  
   A script that implements the YouTube 'Add to Queue' functionality for mpv. Allows adding video urls to the queue from the clipboard, and provides a menu for interacting with the queue.
 
-* **[ytdl-preload](https://gist.github.com/bitingsock/17d90e3deeb35b5f75e55adb19098f58)**  
+* **[ytdl-preload](https://github.com/bitingsock/ytdl-preload)**  
   Precache the next entry in your playlist if it is a network source by downloading it to a temp file ahead of time. Updated to download all streams in parallel so you can watch it while it downloads.
 
 * **[zones](https://github.com/wiiaboo/mpv-scripts/blob/master/zones.lua)**  
