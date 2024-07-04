@@ -533,3 +533,13 @@ Cycle through <code>video-rotate</code> values in 90° steps. Example for <code>
 r cycle-values video-rotate 270 180 90 0
 t cycle-values video-rotate 90 180 270 0
 ```
+
+== How do I apply a profile only once with Auto Profiles? ==
+
+Using [https://mpv.io/manual/master/#options-input-commands input commands] and the [https://mpv.io/manual/master/#command-interface-user-data user-data] interface.
+
+```
+[some_profile]
+profile-cond = not p["user-data/some-profile-applied"]
+input-commands = set user-data/some-profile-applied 1
+```
