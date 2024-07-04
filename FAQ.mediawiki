@@ -541,5 +541,5 @@ Using [https://mpv.io/manual/master/#options-input-commands input commands] and 
 ```
 [some_profile]
 profile-cond = not p["user-data/some-profile-applied"]
-input-commands = set user-data/some-profile-applied 1
+input-commands = no-osd set user-data/some-profile-applied 1
 ```
