@@ -408,7 +408,7 @@ Allows input.conf commands to be cycled through with keybinds.
   Dynamically crop the video by using lavfi's cropdetect filter to detect hard-coded black bars for Ultra Wide Screen (21:9) or any screen different from 16:9 (phone/old TV).
 
 * **[dyn_menu](https://github.com/tsl0922/mpv-menu-plugin/blob/main/src/lua/dyn_menu.lua)**
-  Dynamic menu items (tracks/chapters/...) support for mpv-menu-plugin.
+  [Context Menu](https://mpv.io/manual/stable/#context-menu) script for mpv, with support for loading menu from `input.conf`.
 
 * **[easycrop](https://github.com/aidanholm/mpv-easycrop)**  
   Manually crop a video during playback.
