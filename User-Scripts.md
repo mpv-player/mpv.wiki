@@ -278,7 +278,9 @@ If you want to write your own Lua scripts, have a look at the [documentation of 
   and provides the ability to paste the contents of the clipboard into other commands.
 
 * **[command_palette](https://github.com/stax76/mpv-scripts)**  
-  A searchable menu for bindings, commands, properties, the playlist, chapters and audio/subtitle tracks.
+  Searchable menu for bindings, playlist, chapters, profiles, all tracks,
+  audio tracks, video tracks, subtitle tracks, secondary subtitle tracks,
+  subtitle lines, commands, properties, options, audio devices, Blu-ray Titles.
 
 * **[control](https://github.com/oe-d/control)**  
   Various features mainly for controlling playback.
