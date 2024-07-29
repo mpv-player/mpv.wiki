@@ -16,7 +16,7 @@ Any questions left after reading above linked manual pages? Then find or contrib
 
 ## Downloads
 
-See [mpv.io](https://mpv.io/installation/).
+See [Installations](https://github.com/mpv-player/mpv/wiki/Installation).
 
 ## Extensions and Related Software
 
