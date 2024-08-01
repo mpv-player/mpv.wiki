@@ -1356,6 +1356,11 @@ A guide for how to write user shaders [can be found here](https://libplacebo.org
 * **[CuNNy](https://github.com/funnyplanter/CuNNy)**  
   Cute and funny CNN-based upscaler optimized for anime.
 
+* **[AniSD ArtCNN](https://github.com/Sirosky/Upscale-Hub/releases/tag/AniSD-ArtCNN)**  
+  AniSD ArtCNN is for standard definition anime content.
+
+* **[Ani4K v2 ArtCNN](https://github.com/Sirosky/Upscale-Hub/releases/tag/Ani4k-v2-ArtCNN)**  
+  Ani4K v2 targets modern anime, from high quality Bluray to crappy WEB releases, for upscaling to either 2K or 4K.
 
 ## VapourSynth Scripts
 
