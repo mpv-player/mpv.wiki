@@ -280,7 +280,8 @@ If you want to write your own Lua scripts, have a look at the [documentation of 
 * **[command_palette](https://github.com/stax76/mpv-scripts)**  
   Searchable menu for bindings, playlist, chapters, profiles, all tracks,
   audio tracks, video tracks, subtitle tracks, secondary subtitle tracks,
-  subtitle lines, commands, properties, options, audio devices, Blu-ray Titles.
+  subtitle lines, commands, properties, options, audio devices, Blu-ray titles,
+  stream quality, aspect ratio.
 
 * **[control](https://github.com/oe-d/control)**  
   Various features mainly for controlling playback.
