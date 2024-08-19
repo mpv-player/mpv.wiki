@@ -8,6 +8,7 @@ There is currently no support for the libmpv / render API in `vo_gpu_next`.
 
 - https://github.com/mpv-player/mpv/labels/vo%3Agpu-next
 - `--scale-antiring` affects all antiringing, `--cscale/dscale-antiring` currently do nothing
+- `--scale-antiring` is not applied to `--dscale` when using an orthogonal filter
 
 #### Deliberate omissions
 
