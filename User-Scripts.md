@@ -281,7 +281,7 @@ If you want to write your own Lua scripts, have a look at the [documentation of 
   Searchable menu for bindings, playlist, chapters, profiles, all tracks,
   audio tracks, video tracks, subtitle tracks, secondary subtitle tracks,
   subtitle lines, commands, properties, options, audio devices, Blu-ray titles,
-  stream quality, aspect ratio.
+  stream quality, aspect ratio, recent files.
 
 * **[control](https://github.com/oe-d/control)**  
   Various features mainly for controlling playback.
