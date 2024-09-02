@@ -164,6 +164,9 @@ If you want to write your own Lua scripts, have a look at the [documentation of 
 * **[Audio WebDAV & Sub WebDAV](https://github.com/Kibakus/mpv-scripts)**  
   Auto connection of external subtitles and sound, using the "WEBDAV" protocol. The connection is explicit due to explicitly specifying folders on the WebDAV server.
 
+* **[autochapters](https://github.com/po5/mpv-auto-chapters)**  
+  Automatically finds chapters for your anime files.
+
 * **[autocomplex](https://github.com/TinosNitso/mpv-scripts/blob/main/autocomplex.lua)**  
   Animated accurate stereo spectrum overlay, with volume bars. Animates in tandem with [automask.lua](https://github.com/TinosNitso/mpv-scripts/blob/main/automask.lua). [Example](https://raw.githubusercontent.com/TinosNitso/mpv-scripts/main/SCREENSHOT.JPG) spectrum. Has dual-complex (bi-quad design) with many options for showfreqs, showvolume, moving overlays, colormixes, normalizer, interpolation, etc. Works with up to mpv v0.36.
 
