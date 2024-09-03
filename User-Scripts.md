@@ -1194,6 +1194,9 @@ Allows the `user-data` property to be set at launch using config files and chang
 * **[uosc](https://github.com/tomasklaen/uosc)**  
   Feature-rich minimalist proximity-based UI replacement. ([Preview](https://user-images.githubusercontent.com/47283320/195073006-bfa72bcc-89d2-4dc7-b8dc-f3c13273910c.webm))
 
+* **[uosc_danmaku](https://github.com/Tony15246/uosc_danmaku)**
+  Loads DanDanPlay danmaku in MPV player, based on the uosc UI framework and DanDanPlay API.([Preview video](https://github.com/user-attachments/assets/86717e75-9176-4f1a-88cd-71fa94da0c0e))
+
 * **[videoclip](https://github.com/Ajatt-Tools/videoclip)**  
   Create video and audio clips with mpv. Supports `mp4` and `webm` formats.
 
