@@ -55,6 +55,9 @@ This is not a list of recommendations, just something to give 3rd party projects
 * [mpv.net](https://mpv-net.github.io/mpv.net-web-site/):  
   Windows player similar to the original mpv player plus modern GUI.
 
+* [mpvKt](https://github.com/abdallahmehiz/mpvKt):
+  A media player for android, based on mpv-android and built with Jetpack Compose.
+
 * [mpvz](https://github.com/Zren/mpvz):  
   Qt5/QML based GUI for libmpv. Based on the Tethys theme for Bomi.
 
