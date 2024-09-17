@@ -50,7 +50,7 @@ There is currently no support for the libmpv / render API in `vo_gpu_next`.
 #### New functionality
 
 - Support for Dolby Vision content (reshaping only)
-- Support for GPU film grain application (AV1, H.264), see `--vd-lavc-film-grain`
+- Support for GPU film grain application (AV1, H.274), see `--vd-lavc-film-grain`
 - Significantly better dynamic tone mapping, and colorimetrically accurate gamut mapping
 
 #### New options
