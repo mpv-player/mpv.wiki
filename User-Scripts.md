@@ -437,6 +437,9 @@ Allows input.conf commands to be cycled through with keybinds.
 * **[exit-fullscreen](https://github.com/zc62/mpv-scripts/blob/master/exit-fullscreen.lua)**  
   If you use `--keep-open=yes`, this script exits fullscreen mode when the playback reaches the end of file/playlist.
 
+* **[epgtv](https://github.com/blogdron/EPGTV)**  
+  Simple EPG information for IPTV M3U playlist in mpv. 
+
 * **[fade-on-exit](https://github.com/logiclrd/MPVFadeOnExit/blob/main/mfoe.lua)**
   Adds an additional key binding Ctrl-Q that, like Q, exits playback, but gracefully fades to black first instead of just cutting the video.
 
