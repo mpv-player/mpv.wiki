@@ -149,8 +149,8 @@ If you want to write your own Lua scripts, have a look at the [documentation of 
 * **[adevice-list](https://github.com/dyphire/mpv-scripts/blob/main/adevice-list.lua)**  
   Interractive audio-device list menu.
 
-* **[aspeed](https://github.com/TinosNitso/mpv-scripts/blob/main/aspeed.lua)**  
-  Adds clock to video & images, & randomizes audio speed to many stereos. Good for 10 hours. Comes with double-mute insta-toggle. Primary channel may be left or right. A filterchain applies to all speakers - each its own mpv. Counts samples from astats & can display all metadata. Works with mpv up to v0.37 ([Example](https://raw.githubusercontent.com/TinosNitso/mpv-scripts/main/SCREENSHOT.JPG) clock).
+* **[aspeed.lua](https://github.com/TinosNitso/mpv-scripts/blob/main/aspeed.lua)**  
+  Multi-stereo speed randomization & tri-color clocks. Applies arbitrary speed formula & has chipmunk mode for left-channel. Also has double-mute insta-toggle. Primary channel may be left or right. A filterchain applies to all speakers - each its own mpv. Has many script-messages.  For mpv v0.34→v0.38, SMPlayer, Windows, Linux, MacOS, Android, YouTube, mp4, mp3, jpg, etc. But no randomization for Android. ([Example](https://raw.githubusercontent.com/TinosNitso/mpv-scripts/main/SCREENSHOT.webp) clock).
 
 * **[audio-balance](https://github.com/wiiaboo/mpv-scripts/blob/master/audio-balance.lua)**  
   Port of mpv's balance property to FFmpeg lavfi pan filter.
@@ -167,17 +167,14 @@ If you want to write your own Lua scripts, have a look at the [documentation of 
 * **[autochapters](https://github.com/po5/mpv-auto-chapters)**  
   Automatically finds chapters for your anime files.
 
-* **[autocomplex](https://github.com/TinosNitso/mpv-scripts/blob/main/autocomplex.lua)**  
-  Animated accurate stereo spectrum overlay, with volume bars. Animates in tandem with [automask.lua](https://github.com/TinosNitso/mpv-scripts/blob/main/automask.lua). [Example](https://raw.githubusercontent.com/TinosNitso/mpv-scripts/main/SCREENSHOT.JPG) spectrum. Has dual-complex (bi-quad design) with many options for showfreqs, showvolume, moving overlays, colormixes, normalizer, interpolation, etc. Works with up to mpv v0.36.
+* **[autocomplex.lua](https://github.com/TinosNitso/mpv-scripts/blob/main/autocomplex.lua)**  
+  Animated accurate stereo spectrum overlay, with volume bars. Has many options for showfreqs, showvolume, moving overlays, colormixes, normalizers, interpolation, etc. Easy to distinguish stereo from mono.  Has many script-messages. For mpv v0.34→v0.38, SMPlayer, Windows, Linux, MacOS, Android, YouTube, mp4, mp3, etc.  [Example](https://github.com/TinosNitso/mpv-scripts/releases/download/v1.5.5/SCREENSHOT.webp) of dual-complex.
 
 * **[autocrop](https://github.com/mpv-player/mpv/blob/master/TOOLS/lua/autocrop.lua)**  
   Automatically crop the video by using lavfi's cropdetect filter to detect black bars.
 
-* **[autocrop](https://github.com/TinosNitso/mpv-scripts/blob/main/autocrop.lua)**  
-  Crop black bars off videos & images while maintaining center in horizontal & vertical. Double-mute toggles the crop, returning double-black bars for true aspect (using pad). Has tolerance options, & varies limit with media-title. Can display all cropdetect or bbox metadata. Works with up to mpv v0.37.
-
-* **[autocrop-smooth](https://github.com/TinosNitso/mpv-scripts/blob/main/autocrop-smooth.lua)**  
-  Smoothly crop black bars while maintaining center with tolerance options & double-mute toggle. Mechanism uses too much CPU when combined with other scripts. Autocrop should be smooth by default, but that would require FFmpeg newer than v6. Works with up to mpv v0.36.
+* **[autocrop.lua](https://github.com/TinosNitso/mpv-scripts/blob/main/autocrop.lua)**  
+  Variation crops black bars off videos & images while maintaining center in horizontal & vertical. Double-mute toggles the crop & auto_aspect. Has tolerance options, & varies limit (& start/end limits) with media-title. Can display all cropdetect or bbox metadata. Handles transparent input.  Has many script-messages.  For mpv v0.34→v0.38, SMPlayer, Windows, Linux, MacOS, Android, YouTube, mp4, mp3, jpg, etc. [Example](https://raw.githubusercontent.com/TinosNitso/mpv-scripts/main/SCREENSHOT.webp) of auto_aspect btwn 16:9 & 4:3.
 
 * **[autodeint](https://github.com/mpv-player/mpv/blob/master/TOOLS/lua/autodeint.lua)**  
   Automatically deinterlace the video by using lavfi's idet filter to detect interlaced content.
@@ -194,8 +191,8 @@ If you want to write your own Lua scripts, have a look at the [documentation of 
 * **[autoloop](https://github.com/zc62/mpv-scripts/blob/master/autoloop.lua)**  
   Automatically loops files that are under a given duration (default 5 seconds).
 
-* **[automask](https://github.com/TinosNitso/mpv-scripts/blob/main/automask.lua)**  
-  Applies a filterchain to animated masked region with inversion (blinking) & invisibility. Generates the mask live for videos & images, & geq option can draw shapes using formula. Any resolution & can sync with time-offset. Insta-toggles with double-mute. Toggle can also frame-step when paused & display all versions & filtergraphs. Comes with 10 examples, including blinking monacle, binacles, scanning visors etc. Combines with automask2.lua, too! Works with up to mpv-v0.36 ([Example](https://raw.githubusercontent.com/TinosNitso/mpv-scripts/main/SCREENSHOT.JPG))
+* **[automask.lua](https://github.com/TinosNitso/mpv-scripts/blob/main/automask.lua)**  
+  Applies filterchain to animated masked region with inversion (blinking) & invisibility. `geq` uses any formula. Smooth toggle with double-mute. Comes with 14 examples, including blinking monacle, binacles, pentagon, spinning triangle, scanning visors etc. Has many script-messages.  For mpv v0.34→v0.38, SMPlayer, Windows, Linux, MacOS, Android, YouTube, mp4, mp3, jpg, etc. [Example](https://raw.githubusercontent.com/TinosNitso/mpv-scripts/main/SCREENSHOT.webp) mask.
 
 * **[auto-save-state](https://github.com/AN3223/dotfiles/blob/master/.config/mpv/scripts/auto-save-state.lua)**  
   Periodically saves progress with write-watch-later-config, and also cleans up the watch later data after the file is finished playing (so playlists may continue at the correct file).
@@ -588,8 +585,8 @@ Use KDE's KDialog or GTK's zenity to show current playlist or select playlist en
 * **[lua-repl](https://github.com/guidocella/mpv-lua-repl)**  
   A Lua REPL in the console with Tab completion and pretty-printing of returned tables. It lets you test mpv's and Lua's API without writing a script.
 
-* **[main](https://github.com/TinosNitso/mpv-scripts/blob/main/main.lua)**  
-  Loads other scripts, displays media-title, hooks in yt-dlp (YouTube DownLoad), loops short files, & sets config options. [Example](https://github.com/TinosNitso/mpv-scripts/releases/tag/mpv-scripts-v1.4) release. Works with up to mpv-v0.37. 
+* **[main.lua](https://github.com/TinosNitso/mpv-scripts/blob/main/main.lua)**  
+  Loads other scripts, hooks in yt-dlp, displays title, has subtitle override, loops short files, sets options (with delay), & has detailed commentary. Has many script-messages. For mpv v0.34→v0.38, SMPlayer, Windows, Linux, MacOS, Android, YouTube, mp4, mp3, jpg, etc. But no yt-dlp for Android. [Example](https://youtu.be/le2JGgjRJBw) title. 
 
 * **[matroska-crop](https://github.com/sbruder/mpv-matroska-crop)**  
   Automatically crop video using the Matroska PixelCrop properties. Includes optional workaround for hardware decoding.
