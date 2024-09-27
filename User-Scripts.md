@@ -389,6 +389,9 @@ Allows input.conf commands to be cycled through with keybinds.
 * **[dbvol](https://gist.github.com/Artefact2/0a9c87d6d0f0ef6a565e44d830943fff)**  
   Replaces the default volume controls with a decibel (dB) scale instead of arbitrary percentages.
 
+* **[default-input](https://github.com/422658476/MPV-EASY-Player/blob/master/portable-data/scripts/default-input.lua)**  
+  Use lua script to add modified default shortcut keys and modify the function of some shortcut keys. Using this lua can add default shortcut keys without modifying the input.conf file, and can make the show-text in the command have good support for multiple languages.
+
 * **[dessubdb](https://github.com/demanuel/dessubdb/blob/master/mpv.lua)**  
   Download automatically subtitles from the thesubdb.com using [DESSubdb](https://github.com/demanuel/dessubdb).
 
