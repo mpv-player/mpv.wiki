@@ -308,6 +308,9 @@ If you want to write your own Lua scripts, have a look at the [documentation of 
 * **[Tcl/Tk context menu](https://gist.github.com/avih/bee746200b5712220b8bd2f230e535de)**  
   Configurable context-menu based on Tcl/Tk, for *nix/Windows and probably macOS too.
 
+* **[change-gpu-api](https://github.com/422658476/MPV-EASY-Player/blob/master/portable-data/scripts/%2Bchange-gpu-api.lua)**  
+  Switch vo to gpu and gpu-api to opengl
+
 * **[change-screen-by-aspect-ratio](https://gist.github.com/stt/9e55ffa7f5047605b2dd8af417cf36f0)**  
   Change the active fs-screen based on video's aspect ratio (for systems with monitors in landscape and portrait orientations)
 
