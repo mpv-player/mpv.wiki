@@ -1435,7 +1435,7 @@ A guide for how to write user shaders [can be found here](https://libplacebo.org
 * **[mpvclip / mpvival / mpvloop](https://github.com/o770/mpvclip-mpvival-mpvloop)**  
   Run MPV with options for loops and playback start and end times set according to a pattern or intervals of the total duration of a file.
 
-* **[http-ytproxy](https://gist.github.com/ftk/253347b2c9a53bbd6087f086970106b6)**
+* **[http-ytproxy](https://gist.github.com/ftk/253347b2c9a53bbd6087f086970106b6)**  
   Simple MitM http proxy to modify Range http headers. Can be used to speed up youtube videos in mpv.
 
 * **[mpvf](https://gist.github.com/o770/98b00f5c54e4e134310834e67838b1fa)**  
