@@ -1438,5 +1438,5 @@ A guide for how to write user shaders [can be found here](https://libplacebo.org
 * **[http-ytproxy](https://gist.github.com/ftk/253347b2c9a53bbd6087f086970106b6)**
   Simple MitM http proxy to modify Range http headers. Can be used to speed up youtube videos in mpv.
 
-* **[mpvf](https://gist.github.com/o770/98b00f5c54e4e134310834e67838b1fa)**
+* **[mpvf](https://gist.github.com/o770/98b00f5c54e4e134310834e67838b1fa)**  
   Run MPV on files found with GNU Find by including and excluding pathname patterns and setting the depth levels in the directory tree.
