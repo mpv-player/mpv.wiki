@@ -619,6 +619,9 @@ Use KDE's KDialog or GTK's zenity to show current playlist or select playlist en
 * **[ModernX](https://github.com/cyl0/ModernX)**  
   A modern OSC UI replacement for MPV that retains the functionality of the default OSC.
 
+* **[ModernZ](https://github.com/Samillion/ModernZ)**  
+  A fork of ModernX designed to enhance functionality by adding more features, all while preserving the core standards of mpv's OSC.
+
 * **[move-file](https://github.com/ayghub/move-file)**  
   A simple lua script to move your files to the watched folder for example. 
 
