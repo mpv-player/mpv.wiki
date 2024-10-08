@@ -405,7 +405,7 @@ Allows input.conf commands to be cycled through with keybinds.
   Dynamic Audio Normalizer filter with visual feedback.
 
 * **[dualsubs utils](https://github.com/VimWei/mpv-config)**  
-  Scripts to create dual subs ASS with pop movie style from external/embedded source, auto load or reload dual subs, swap primary/secondary subs position with Alt-u.
+  Auto load dual subs; Auto reload dual subs; Swap primary/secondary subs position; Merge dual subs to one ASS sub.
 
 * **[dvd-browser](https://github.com/CogentRedTester/mpv-dvd-browser)**  
   A script to browse and load DVD titles using the lsdvd command-line utility
