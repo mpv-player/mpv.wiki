@@ -404,18 +404,8 @@ Allows input.conf commands to be cycled through with keybinds.
 * **[drcbox](https://gist.github.com/richardpl/0c8011dc23d7ac7b7831b2e6d680114f)**  
   Dynamic Audio Normalizer filter with visual feedback.
 
-* **dualsubs serial from vimwei/mpv-config**
-  * **[dualsubs-init.lua](https://github.com/VimWei/mpv-config)**
-    Automatically load dual subtitles on startup.  
-  
-  * **[dualsubs-swap.lua](https://github.com/VimWei/mpv-config)**
-    Quickly swap positions of primary and secondary subtitles with Alt+u.
-  
-  * **[dualsubs-reload.lua](https://github.com/VimWei/mpv-config)**
-    Automatically reload external subtitle when updated without changing the current subtitle display track.  
-  
-  * **[dualsubs-creat.lua](https://github.com/VimWei/mpv-config)**
-    Create bilingual ASS subtitles with pop movie style using selected primary and secondary subtitles, supporting both external and embedded sources.
+* **[dualsubs utils](https://github.com/VimWei/mpv-config)**  
+  Scripts to create dual subs ASS with pop movie style from external/embedded source, auto load or reload dual subs, swap primary/secondary subs position with Alt-u.
 
 * **[dvd-browser](https://github.com/CogentRedTester/mpv-dvd-browser)**  
   A script to browse and load DVD titles using the lsdvd command-line utility
