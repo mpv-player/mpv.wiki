@@ -404,7 +404,7 @@ Allows input.conf commands to be cycled through with keybinds.
 * **[drcbox](https://gist.github.com/richardpl/0c8011dc23d7ac7b7831b2e6d680114f)**  
   Dynamic Audio Normalizer filter with visual feedback.
 
-* **[dualsubs serial](https://github.com/VimWei/mpv-config)**
+* **dualsubs serial from vimwei/mpv-config**
   * **[dualsubs-init.lua](https://github.com/VimWei/mpv-config)**
     Automatically load dual subtitles on startup.  
   
