@@ -415,9 +415,7 @@ Allows input.conf commands to be cycled through with keybinds.
     Automatically reload external subtitle when updated without changing the current subtitle display track.  
   
   * **[dualsubs-creat.lua](https://github.com/VimWei/mpv-config)**
-    Create bilingual ASS subtitles with pop movie style
-    Uses currently selected primary and secondary subtitles
-    Supports both external and embedded subtitles
+    Create bilingual ASS subtitles with pop movie style using selected primary and secondary subtitles, supporting both external and embedded sources.
 
 * **[dvd-browser](https://github.com/CogentRedTester/mpv-dvd-browser)**  
   A script to browse and load DVD titles using the lsdvd command-line utility
