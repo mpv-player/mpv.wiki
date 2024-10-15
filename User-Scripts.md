@@ -1070,7 +1070,7 @@ An OSC supplement for OSC replacements. Provides the idle message and script mes
 * **[spotify](https://github.com/olivierlemoal/mpv-spotify-script)**  
   Add current playing title to an user defined Spotify playlist.
 
-* **[srt-segment](https://github.com/VimWei/mpv-config/blob/main/scripts/srt-resegment.lua)**  
+* **[srt-resegment](https://github.com/VimWei/mpv-config/blob/main/scripts/srt-resegment.lua)**  
   Resegment srt by synchronize plain text with whisper's word-level timestamps JSON.
 
 * **[submpv](https://github.com/yassin-l/submpv)**  
