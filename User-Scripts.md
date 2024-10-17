@@ -257,7 +257,7 @@ If you want to write your own Lua scripts, have a look at the [documentation of 
   A set of keybindings using a modifier (Shift or Ctrl) and the function keys (F8-F12) to can adjust the mixing level of surround channels on the fly.
 
 * **[chapter-converter](https://github.com/VimWei/mpv-config/blob/main/scripts/chapter-converter.lua)**  
-  Convert format from youtube "00:00 chapter title" to mpv chapter format (ffmpeg metadata).
+  Converts timestamps from YouTube format ("00:00 chapter title") to MPV chapter format (FFmpeg metadata).
 
 * **[chapter-make-read](https://github.com/dyphire/mpv-scripts/blob/main/chapter-make-read.lua)**  
   - Automatically read an load the namesake external chapter file with extension of CHP.
