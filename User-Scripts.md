@@ -256,6 +256,9 @@ If you want to write your own Lua scripts, have a look at the [documentation of 
 * **[channel mixer](https://gist.github.com/bitingsock/1e7ef04a151963b38e347a723d7e3201)**  
   A set of keybindings using a modifier (Shift or Ctrl) and the function keys (F8-F12) to can adjust the mixing level of surround channels on the fly.
 
+* **[chapter-converter](https://github.com/VimWei/mpv-config/blob/main/scripts/chapter-converter.lua)**  
+  Convert format from youtube "00:00 chapter title" to mpv chapter format (ffmpeg metadata).
+
 * **[chapter-make-read](https://github.com/dyphire/mpv-scripts/blob/main/chapter-make-read.lua)**  
   - Automatically read an load the namesake external chapter file with extension of CHP.
   - Temporarily mark the current playback position as a chapter so you can seek to it later. Also allows writing current chapters as CHP or XML. Based on `createchapter`.
@@ -310,9 +313,6 @@ If you want to write your own Lua scripts, have a look at the [documentation of 
 
 * **[change-screen-by-aspect-ratio](https://gist.github.com/stt/9e55ffa7f5047605b2dd8af417cf36f0)**  
   Change the active fs-screen based on video's aspect ratio (for systems with monitors in landscape and portrait orientations)
-
-* **[chapter-converter](https://github.com/VimWei/mpv-config/blob/main/scripts/chapter-converter.lua)**  
-  Convert format from youtube "00:00 chapter title" to mpv chapter format (ffmpeg metadata).
 
 * **[clock](https://gitlab.com/mozbugbox/mpv-script-mozbugbox)**  
   Constantly show current time on the lower left corner of the video screen.
