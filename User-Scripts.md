@@ -867,7 +867,7 @@ to be dynamically disabled without having to restart unlike the previous script.
 * **[pause-indicator](https://gist.github.com/torque/9dbc69543118347d2e5f43239a7e609a)**  
   Displays a momentary icon that flashes in the middle of the screen, similar to YouTube.
 
-* **[pause-indicator-lite](https://github.com/Samillion/ModernZ/blob/main/pause_indicator.lua)**  
+* **[pause-indicator-lite](https://github.com/Samillion/ModernZ/issues/52)**  
   A simple script that displays an indicator on pause, with options to adjust icon, color, height, width, opacity and whether to toggle pause with a keybind or not.
 
 * **[permanent-pause-indicator](https://github.com/oltodosel/mpv-scripts#pause-indicatorlua)**  
