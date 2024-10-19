@@ -1298,7 +1298,7 @@ A guide for how to write user shaders [can be found here](https://libplacebo.org
   A sharpen filter similar to using Unsharp Mask in Photoshop ported from SweetFX shader pack.
 
 * **[SSimDownscaler, SSimSuperRes, Krig, Adaptive Sharpen, etc.](https://gist.github.com/igv)**  
-  * SSimDownscaler: Perceptually based downscaler. More information is [here](https://graphics.ethz.ch/~cengizo/imageDownscaling.htm).
+  * SSimDownscaler: Perceptually based downscaler.
   * SSimSuperRes: The aim of this shader is to make corrections to the image upscaled by mpv built-in scaler (removes ringing artifacts, restores original sharpness, etc).
   * Krig: Chroma scaler that uses luma information for high quality upscaling.
 
