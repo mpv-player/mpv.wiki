@@ -1280,6 +1280,10 @@ Allows the `user-data` property to be set at launch using config files and chang
 * **[ytdl-preload](https://github.com/bitingsock/ytdl-preload)**  
   Precache the next entry in your playlist if it is a network source by downloading it to a temp file ahead of time. Updated to download all streams in parallel so you can watch it while it downloads.
 
+* **[ytsub](https://github.com/Idlusen/mpv-ytsub/)**  
+  Load automatic captions from Youtube, can select language interactively or automatically.
+
+
 * **[zones](https://github.com/wiiaboo/mpv-scripts/blob/master/zones.lua)**  
   Handles commands depending on where the mouse pointer is at, mostly for mouse wheel handling.
 
