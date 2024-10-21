@@ -720,7 +720,7 @@ Use KDE's KDialog or GTK's zenity to show current playlist or select playlist en
   Watch videos from YLE Areena in mpv using yle-dl
 
 * **[mpv-ytdlAutoFormat](https://github.com/Samillion/mpv-ytdlautoformat)**  
-  A simple mpv LUA script to auto change ytdl-format for Youtube and Twitch or the domains you desire, to 480p or the quality you desire.
+  A simple mpv script to automatically change `ytdl-format` (yt-dlp) for specified domains/streams.
 
 * **[mpv2anki](https://github.com/SenneH/mpv2anki)**  
 A simple way to add notes to Anki with Audio, screenshots and/or subtitles, with few dependencies.
