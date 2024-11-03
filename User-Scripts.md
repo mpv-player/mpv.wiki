@@ -489,6 +489,9 @@ Allows input.conf commands to be cycled through with keybinds.
 * **[gallery-dl_hook](https://github.com/jgreco/mpv-scripts/blob/master/gallery-dl_hook.lua)**  
   Load online image galleries (imgur, etc) as playlists using [gallery-dl](https://github.com/mikf/gallery-dl/).
 
+* **[generate-edl](https://gist.github.com/guidocella/5f05794d0a8400b2393fe7a9995ebb43)**  
+  Generate EDL files with a key binding.
+
 * **[gestures](https://github.com/omeryagmurlu/mpv-gestures)**  
   Touchscreen and mouse gestures for mpv.
 
