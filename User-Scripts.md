@@ -737,6 +737,9 @@ Make subs2srs-style Anki cards with automatically generated audio-clips and snap
 * **[mpvSockets](https://github.com/wis/mpvSockets)**  
   creates one IPC sockets per mpv instance, instead of one socket for the last started instance.   _Supports_: Linux, MacOS and Windows.
 
+* **[mpv_socket](https://github.com/Farzat07/mpv_socket)**  
+  Creates one IPC socket per mpv instance. Configurable. Socket name can be modified while playing.
+
 * **[mpv_segment_length](https://github.com/shadax1/mpv_segment_length)**  
   Displays the length of a segment from a designated point to any other point in a video.
 
