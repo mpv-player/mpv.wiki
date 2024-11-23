@@ -52,7 +52,7 @@ This is not a list of recommendations, just something to give 3rd party projects
 * [mpv-upscale-2x_animejanai](https://github.com/the-database/mpv-upscale-2x_animejanai):  
   Real-time anime upscaling to 4k in mpv with Real-ESRGAN compact models.
 
-* [mpv.net](https://mpv-net.github.io/mpv.net-web-site/):  
+* [mpv.net](https://github.com/mpvnet-player/mpv.net):  
   Windows player similar to the original mpv player plus modern GUI.
 
 * [mpvKt](https://github.com/abdallahmehiz/mpvKt):  
