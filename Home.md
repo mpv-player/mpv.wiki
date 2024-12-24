@@ -5,7 +5,7 @@ Feel invited to contribute your mpv specific knowledge to this service!
 
 ## Manual Pages
 
-* [Online for the latest stable release](https://cinefilm.pro/mpv)
+* [Online for the latest stable release](https://mpv.io/manual/stable/)
 * [Online for the current git master](https://mpv.io/manual/master/)
 
 
@@ -16,7 +16,7 @@ Any questions left after reading above linked manual pages? Then find or contrib
 
 ## Downloads
 
-See [mpv.io](https://cinefilm.pro/mpv).
+See [mpv.io](https://mpv.io/installation/).
 
 ## Extensions and Related Software
 
