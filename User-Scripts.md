@@ -628,6 +628,9 @@ Use KDE's KDialog or GTK's zenity to show current playlist or select playlist en
 * **[ModernX](https://github.com/cyl0/ModernX)**  
   A modern OSC UI replacement for MPV that retains the functionality of the default OSC.
 
+* **[ModernX](https://github.com/zydezu/ModernX) (fork by zydezu)**  
+  A fork of ModernX with many additional features and customization.
+
 * **[ModernZ](https://github.com/Samillion/ModernZ)**  
   A fork of ModernX designed to enhance functionality by adding more features, all while preserving the core standards of mpv's OSC.
 
@@ -669,6 +672,9 @@ Use KDE's KDialog or GTK's zenity to show current playlist or select playlist en
 
 * **[mpvcord](https://github.com/yutotakano/mpvcord)**  
   Discord integration for mpv, using the Game SDK instead of Discord RPC. Supports: MacOS and Windows. (Linux is not supported by Game SDK)
+
+* **[mpvcut](https://github.com/zydezu/mpvconfig/blob/main/scripts/mpvcut.lua)**  
+  Easily clip, compress and re-encode selected clips.
 
 * **[mpv_frame_info](https://github.com/Kagami/mpv_frame_info)**  
   Show frame info, similar to ffdshow's OSD.
@@ -980,8 +986,12 @@ to be dynamically disabled without having to restart unlike the previous script.
 
 * **[save-sub-delay](https://github.com/zc62/mpv-scripts/blob/master/save-sub-delay.lua)**  
   This script saves the sub-delay quantity for each file. When next time the file is opened, sub-delay is automatically restored.
+
 * **[save-playlist](https://github.com/NaiveInvestigator/save-playlist)**  
   This script saves your playlist to the working directory of the mpv process.
+
+* **[screenshotfolder](https://github.com/zydezu/mpvconfig/blob/main/scripts/screenshotfolder.lua)**  
+  Place screenshots into folders for each video, along with timestamping them.
 
 * **[seek-to](https://github.com/occivink/mpv-scripts#seek-tolua)**  
   Seek to an absolute timestamp specified via keyboard input.
