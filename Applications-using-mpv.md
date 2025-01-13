@@ -155,6 +155,9 @@ This is not a list of recommendations, just something to give 3rd party projects
 * [Tablacus Explorer](https://tablacus.github.io/explorer_en.html):  
   A Windows file manager with add-on support. It lets you use mpv as a file preview window.
 
+* [PyRadio](https://github.com/coderholic/pyradio)
+  A platform independent terminal (TUI - python curses) internet radio player.
+
 ## See also
 
 * [List of packages requiring mpv](https://aur.archlinux.org/packages/mpv-full/) in AUR
