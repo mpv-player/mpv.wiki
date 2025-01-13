@@ -156,6 +156,7 @@ This is not a list of recommendations, just something to give 3rd party projects
   A Windows file manager with add-on support. It lets you use mpv as a file preview window.
 
 * [PyRadio](https://github.com/coderholic/pyradio):
+
   A platform independent terminal (TUI - python curses) internet radio player.
 
 ## See also
