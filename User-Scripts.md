@@ -1014,7 +1014,7 @@ to be dynamically disabled without having to restart unlike the previous script.
 * **[separator](https://github.com/pvpscript/mpv-separator)**  
   Interactively copy or move the videos you wanna keep from a given playlist.
 
-* **[[show-conf-osd](https://github.com/pierretom/show-conf-osd)**  
+* **[show-conf-osd](https://github.com/pierretom/show-conf-osd)**  
   Display configuration files on the OSD.
 
 * **[show-filename](https://github.com/yuukidach/mpv-scripts)**  
