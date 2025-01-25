@@ -555,6 +555,9 @@ Use KDE's KDialog or GTK's zenity to show current playlist or select playlist en
 * **[interSubs](https://github.com/oltodosel/interSubs)**  
   Interactive subtitles. Instantly translate selected word/sentence. Works on Linux, macOS.
 
+* **[mpv subber](https://framagit.org/Midgard/mpv-subber)**  
+  Write subtitles in mpv.
+
 * **[rikai-mpv](https://github.com/fxmarty/rikai-mpv)**  
   Integrated Japanese dictionary and parser to translate by hovering over words. Works on Linux.
 
