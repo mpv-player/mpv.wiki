@@ -561,8 +561,8 @@ Use KDE's KDialog or GTK's zenity to show current playlist or select playlist en
 * **[rikai-mpv](https://github.com/fxmarty/rikai-mpv)**  
   Integrated Japanese dictionary and parser to translate by hovering over words. Works on Linux.
 
-* **[kodi-url-hook](https://github.com/Eskander/kodi-url-hook)**  
-  mpv script that enables Kodi streaming URLs to work correctly when using mpv as an [External Player](https://kodi.wiki/view/External_players) for Kodi by parsing and extracting protocol options from Kodi's [custom URL format](https://kodi.wiki/view/HTTP).
+* **[kodi-mpv-hook](https://github.com/Eskander/kodi-mpv-hook)**  
+  Allows Kodi streaming add-ons to work correctly when using mpv as an [external player for Kodi](https://kodi.wiki/view/External_players) by parsing and extracting protocol options from Kodi's [custom URL format](https://kodi.wiki/view/HTTP).
 
 * **[lats](https://github.com/AN3223/dotfiles/blob/master/.config/mpv/lats.lua)**  
   The Low ATtention Span mpv script. Plays brief segments from random positions of one or more files, kinda like flipping through TV channels.
