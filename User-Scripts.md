@@ -1240,8 +1240,6 @@ Allows the `user-data` property to be set at launch using config files and chang
 
 * **[videoclip](https://github.com/Ajatt-Tools/videoclip)**  
   Create video and audio clips with mpv. Supports `mp4` and `webm` formats.
-* **[video-recorder-wayland](https://github.com/VortexViking/scripts/blob/main/scripts/recording/wayland-record.sh)**
-    A script that opens yout webcam in mpv, plays music and records your desktop.
 
 * **[visualizer](https://github.com/mfcc64/mpv-scripts/blob/master/visualizer.lua)**  
   Various audio visualization.
