@@ -1123,7 +1123,7 @@ An OSC supplement for OSC replacements. Provides the idle message and script mes
 * **[subselect Tk](https://github.com/zenyd/mpv-scripts)**  
   Download subtitles with a GUI - select the one you want and automatically load them up in mpv. Supports searching for arbitrary names and different subtitle languages. Works on Windows and Linux, possibly macOS.
 
-* **[mpv-sub-assrt](https://github.com/dyphire/mpv-sub-assrt)**  
+* **[sub-assrt](https://github.com/dyphire/mpv-sub-assrt)**  
   Download Chinese subtitles from assrt.
 
 * **[sub-cut](https://github.com/kelciour/mpv-scripts/blob/master/sub-cut.lua)**  
