@@ -969,6 +969,10 @@ to be dynamically disabled without having to restart unlike the previous script.
 
     * [trakt-mpv fork](https://github.com/qwerty12/mpv-config/tree/main/scripts/trakt-mpv) that lets you add episodes to your Trakt watched history instead of checking in
 
+* **[trakt-scrobble](https://github.com/dyphire/trakt-scrobble)**  
+  Connects trakt.tv with mpv and automatically scrobbles movies/shows.
+
+
 * **[recent-menu](https://github.com/natural-harmonia-gropius/recent-menu)**  
   Recently played menu for mpv integrated with uosc.
 
@@ -1119,6 +1123,9 @@ An OSC supplement for OSC replacements. Provides the idle message and script mes
 * **[subselect Tk](https://github.com/zenyd/mpv-scripts)**  
   Download subtitles with a GUI - select the one you want and automatically load them up in mpv. Supports searching for arbitrary names and different subtitle languages. Works on Windows and Linux, possibly macOS.
 
+* **[mpv-sub-assrt](https://github.com/dyphire/mpv-sub-assrt)**  
+  Download Chinese subtitles from assrt.
+
 * **[sub-cut](https://github.com/kelciour/mpv-scripts/blob/master/sub-cut.lua)**  
   Extract a part of the video as audio or video with subtitles.
 
@@ -1131,6 +1138,9 @@ An OSC supplement for OSC replacements. Provides the idle message and script mes
 * **[sub-export](https://github.com/kelciour/mpv-scripts/blob/master/sub-export.lua)** ⚠️ *original, outdated*  
   **[sub_export](https://github.com/dyphire/mpv-scripts/blob/main/sub_export.lua)** *fork, updated*  
   Extract selected subtitles from .mkv file.
+
+* **[sub-fastwhisper](https://github.com/dyphire/mpv-sub-fastwhisper)**  
+  Generate srt subtitles through voice transcription using faster-whisper.
 
 * **[subtitle-lines](https://github.com/christoph-heinrich/mpv-subtitle-lines)**  
   List and search subtitle lines of the selected subtitle track.
