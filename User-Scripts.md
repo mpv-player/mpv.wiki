@@ -599,7 +599,7 @@ Use KDE's KDialog or GTK's zenity to show current playlist or select playlist en
   Adds mpris support to mpv.
 
 * **[lua-repl](https://github.com/guidocella/mpv-lua-repl)**  
-  A Lua REPL in the console with Tab completion and pretty-printing of returned tables. It lets you test mpv's and Lua's API without writing a script.
+  A Lua REPL in the console with autocompletion and pretty-printing of returned tables. It lets you test mpv's and Lua's API without writing a script.
 
 * **[main.lua](https://github.com/TinosNitso/mpv-scripts/blob/main/main.lua)**  
   Loads other scripts, hooks in yt-dlp, displays title, has subtitle override, loops short files, sets options (with delay), & has detailed commentary. Has many script-messages. For mpv v0.34→v0.38, SMPlayer, Windows, Linux, MacOS, Android, YouTube, mp4, mp3, jpg, etc. But no yt-dlp for Android. [Example](https://youtu.be/le2JGgjRJBw) title. 
