@@ -777,6 +777,9 @@ Make subs2srs-style Anki cards with automatically generated audio-clips and snap
 * **[mpv-slash-search](https://codeberg.org/Anakiev/mpv-slash-search)**  
   Simple and lightweight script that allows you to search for a file in the playlist and play the first match.
 
+* **[mpv-sorted-screenshots](https://github.com/BanchouBoo/mpv-sorted-screenshots)**  
+  Script to sort screenshots based on the file they're screenshotted from and nested directories.
+
 * **[mpv-taskbar-buttons](https://github.com/qwerty12/mpv-taskbar-buttons)**  
   Hackish script to add [thumbbar media control buttons](https://raw.githubusercontent.com/qwerty12/mpv-taskbar-buttons/preview/screenshot.png) for mpv on Windows
 
