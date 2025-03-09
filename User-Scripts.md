@@ -149,6 +149,9 @@ If you want to write your own Lua scripts, have a look at the [documentation of 
 * **[adevice-list](https://github.com/dyphire/mpv-scripts/blob/main/adevice-list.lua)**  
   Interractive audio-device list menu.
 
+* **[anilist-updater](https://github.com/AzuredBlue/mpv-anilist-updater)**  
+  Automatically updates your AniList when reaching 80% completion based on the file name. (Requires Python)
+
 * **[aspeed.lua](https://github.com/TinosNitso/mpv-scripts/blob/main/aspeed.lua)**  
   Multi-stereo speed randomization & tri-color clocks. Applies arbitrary speed formula & has chipmunk mode for left-channel. Also has double-mute insta-toggle. Primary channel may be left or right. A filterchain applies to all speakers - each its own mpv. Has many script-messages.  For mpv v0.34→v0.38, SMPlayer, Windows, Linux, MacOS, Android, YouTube, mp4, mp3, jpg, etc. But no randomization for Android. ([Example](https://raw.githubusercontent.com/TinosNitso/mpv-scripts/main/SCREENSHOT.webp) clock).
 
