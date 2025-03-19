@@ -1502,6 +1502,3 @@ A guide for how to write user shaders [can be found here](https://libplacebo.org
 
 * **[mpvf](https://gist.github.com/o770/98b00f5c54e4e134310834e67838b1fa)**  
   Run MPV on files found with GNU Find by including and excluding pathname patterns and setting the depth levels in the directory tree.
-
-* **[make-playlist.fish](https://gist.github.com/FugueSoft/970fa84945abbd24240e4c3a5ba56e63)**
-  Simple fish shell script to add all video files to user named playlist and start viewing.
