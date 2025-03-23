@@ -589,6 +589,9 @@ Use KDE's KDialog or GTK's zenity to show current playlist or select playlist en
 * **[live-filters](https://github.com/hdb/mpv-live-filters)**  
   Add, remove or toggle ffmpeg video filters during mpv playback.
 
+* **[llm-subtrans](https://github.com/sorz/mpv-llm-subtrans/)**  
+  Extract & translate subtitles with OpenAI API. Streaming & contextual.
+
 * **[local-language](https://github.com/422658476/MPV-EASY-Player/blob/master/portable-data/scripts/local-language.lua)**  
   Let the text displayed by mpv osd become the language you are most familiar with, that is, language localization, such as 【volume: 100%】 becomes 【音量:100%】.
 
