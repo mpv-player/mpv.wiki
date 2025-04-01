@@ -1231,6 +1231,8 @@ Automatically apply profiles to certain directories or files.
 * **[trim.lua](https://github.com/aerobounce/trim.lua)**  
 Adds trim mode for mpv — turn mpv into Lossless Audio / Video Editor.
 
+* **[torrserver_hook.lua](https://github.com/eNV25/mpv-torrserver-hook)** Allows for playback of media from the BitTorrent network using [TorrServer](https://github.com/YouROK/TorrServer).
+
 * **[total_playtime](https://github.com/oltodosel/mpv-scripts/blob/master/total_playtime.lua)**  
 Shows total playtime of current playlist.
 
