@@ -40,6 +40,9 @@ Scripts are usually placed in:
 * **[mpv-remote-node](https://github.com/husudosu/mpv-remote-node)**  
   Hosts a Node.js server, which then can be used to control mpv remotely from an [Android app](https://github.com/husudosu/mpv-remote-app).
 
+* **[mpvcontextmenu](https://gitlab.com/carmanaught/mpvcontextmenu)**  
+  Comprehensive context-menu forked from [Tcl/Tk context menu](https://gist.github.com/avih/bee746200b5712220b8bd2f230e535de). Uses other scripts (see Requirements).
+
 * **[mute-on-specifc-subtitle-words](https://github.com/jtaala/mpv-mute-on-specific-subtitle-words)**  
   Mutes & hides subtitles that contain specified words (can be user defined). Restores previous volume and subtitle visibility when the subtitle that contained specified word(s) finishes.  Uses _word boundary_ `regex` matching to minimise false positive matches.
 
@@ -808,9 +811,6 @@ Make subs2srs-style Anki cards with automatically generated audio-clips and snap
 
 * **[mpv-volnorm](https://gitlab.com/derobert/mpv-volnorm)**  
   Client-server setup to provide EBU R.128 volume leveling to MPV, even if files stored on a server and played on multiple machines. (Works on Linux, probably all Unix-like; server in Perl).
-
-* **[mpvcontextmenu](https://gitlab.com/carmanaught/mpvcontextmenu)**  
-  Comprehensive context-menu forked from [Tcl/Tk context menu](https://gist.github.com/avih/bee746200b5712220b8bd2f230e535de). Uses other scripts (see Requirements).
 
 * **[mpvmenu](https://github.com/nezumisama/mpvmenu)**  
   Adds a pop-up menu to mpv, which can be bound to a key or button
