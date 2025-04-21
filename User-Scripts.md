@@ -1507,3 +1507,6 @@ A guide for how to write user shaders [can be found here](https://libplacebo.org
 
 * **[mpvf](https://gist.github.com/o770/98b00f5c54e4e134310834e67838b1fa)**  
   Run MPV on files found with GNU Find by including and excluding pathname patterns and setting the depth levels in the directory tree.
+
+* **[mpvif](https://github.com/layercak3/mpvif)**  
+  A wayland VO patch and C plugin which forwards keyboard and mouse input to a headless compositor for playing 2D games with upscaling mpv user shaders.
