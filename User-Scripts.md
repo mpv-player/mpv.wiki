@@ -43,6 +43,9 @@ Scripts are usually placed in:
 * **[mpvcontextmenu](https://gitlab.com/carmanaught/mpvcontextmenu)**  
   Comprehensive context-menu forked from [Tcl/Tk context menu](https://gist.github.com/avih/bee746200b5712220b8bd2f230e535de). Uses other scripts (see Requirements).
 
+* **[mpvselectmenu](https://gitlab.com/carmanaught/mpvselectmenu)**  
+  Context-menu inspired by `select.lua` utilising mpv's `input` and `console` script functionality. Uses other scripts (see Requirements).
+
 * **[mute-on-specifc-subtitle-words](https://github.com/jtaala/mpv-mute-on-specific-subtitle-words)**  
   Mutes & hides subtitles that contain specified words (can be user defined). Restores previous volume and subtitle visibility when the subtitle that contained specified word(s) finishes.  Uses _word boundary_ `regex` matching to minimise false positive matches.
 
