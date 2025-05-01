@@ -155,6 +155,9 @@ If you want to write your own Lua scripts, have a look at the [documentation of 
 * **[adevice-list](https://github.com/dyphire/mpv-scripts/blob/main/adevice-list.lua)**  
   Interractive audio-device list menu.
 
+* **[afilter](https://github.com/he2a/mpv-scripts)**  
+  Script for easy access to certain audio compressors and HRTF sofalizer in mpv with option to whitelist filters based on type of media. Settings are located in afilter.conf in ./script-opts folder and the SOFA files are located in ./script-opts/sofa folder.
+
 * **[anilist-updater](https://github.com/AzuredBlue/mpv-anilist-updater)**  
   Automatically updates your AniList when reaching 80% completion based on the file name. (Requires Python)
 
@@ -433,6 +436,9 @@ Allows input.conf commands to be cycled through with keybinds.
 
 * **[encode](https://github.com/occivink/mpv-scripts#encodelua)**  
   Re-encode or remux part of the current video. Can also preserve some filters, such as "crop".
+
+* **[equalizer](https://github.com/he2a/mpv-scripts)**  
+  Script for togglable parametric equalizer with EQ configuration similar to EqualizerAPO format present in a csv format. Script can be whitelisted based on whether the content is audio, video or a movie. Settings are located in equalizer.conf in ./script-opts folder and equalizer configuration in ./script-opts/equalizer folder.
 
 * **[equalizer](https://gist.github.com/avih/41acff712abd32e1f436235388c8b523)**  
   5-bands equalizer with colorful display.
@@ -1206,6 +1212,9 @@ An OSC supplement for OSC replacements. Provides the idle message and script mes
 
 * **[streamsave](https://github.com/Sagnac/streamsave)**  
   Save live streams and clip videos without encoding.
+
+* **[sview](https://github.com/he2a/mpv-scripts)**  
+  A lightweight script that displays all loaded shaders in a clean format. It suppresses the default OSD message, allowing the custom list to be viewed by toggling it or when changing shaders.
 
 * **[switch-both-audio](https://github.com/70sh1/mpv-switch-both-audio)**  
   Switch between playing one or two audio tracks simultaneously upon file load or with a hotkey.
