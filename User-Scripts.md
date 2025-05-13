@@ -695,6 +695,9 @@ Use KDE's KDialog or GTK's zenity to show current playlist or select playlist en
 * **[mpv-discord](https://github.com/tnychn/mpv-discord)**  
   A cross-platform Discord Rich Presence integration for mpv with no external dependencies. Consists of a Go binary for updating the presence and a Lua script for launching it.
 
+* **[mpv-lines-meme-generator](https://github.com/WatanabeChika/mpv-lines-meme-generator)**  
+  Allow users to take screenshots in MPV, crop them to keep only the bottom portion, and stitch them together into a long vertical image, just like a meme of lines.
+
 * **[mpvcord](https://github.com/yutotakano/mpvcord)**  
   Discord integration for mpv, using the Game SDK instead of Discord RPC. Supports: MacOS and Windows. (Linux is not supported by Game SDK)
 
