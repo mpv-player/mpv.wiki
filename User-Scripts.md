@@ -545,7 +545,7 @@ Use KDE's KDialog to add files to playlist, subtitles to playing video or open U
 Use GTK's zenity to add files to playlist, subtitles to playing video or open URLs.
 
 * **[mpv-youtube-search](https://github.com/rozari0/mpv-youtube-search)**  
-Use Zenity and youtube-dl to search youtube videos.
+Use Zenity and youtube-dl to search youtube videos. Linux only.
 
 * **[mpv-playlist-kdialog](https://gist.github.com/ftk/5e26656a2ec9a6cb0fef46918f741d0a)**  
 Use KDE's KDialog or GTK's zenity to show current playlist or select playlist entry.
