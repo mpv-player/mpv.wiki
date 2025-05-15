@@ -607,6 +607,9 @@ Use KDE's KDialog or GTK's zenity to show current playlist or select playlist en
 * **[local-language](https://github.com/422658476/MPV-EASY-Player/blob/master/portable-data/scripts/local-language.lua)**  
   Let the text displayed by mpv osd become the language you are most familiar with, that is, language localization, such as 【volume: 100%】 becomes 【音量:100%】.
 
+* **[LoopToFile](https://github.com/NovaFormaLab/LoopToFile)**  
+  Functional script for mpv that allows you to generate playback loops and extract media fragments into new files. L∞p → file.ext
+
 * **[loop-until](https://github.com/ZreXoc/mpv-loop-until)**  
   Loop the video until a specified amount of time. (e.g. loop a 30s wallpaper video to 30min)
 
