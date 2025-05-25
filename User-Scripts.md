@@ -640,6 +640,9 @@ Use KDE's KDialog or GTK's zenity to show current playlist or select playlist en
 * **[mfpbar](https://codeberg.org/NRK/mpv-toolbox/src/branch/master/mfpbar)**  
   A minimalistic progressbar and osc replacement.
 
+* **[mfpbar-drag](https://github.com/layercak3/mfpbar-drag)**  
+  mfpbar with support for dragging the bar.
+
 * **[minesweeper](https://github.com/wiiaboo/mpv-scripts/blob/master/mines.lua)**  
   Minesweeper game.
 
