@@ -522,6 +522,9 @@ Allows input.conf commands to be cycled through with keybinds.
 * **[guess-media-title](https://github.com/zenwarr/mpv-config/blob/master/scripts/guess-media-title.lua)**  
   Uses [guessit](https://github.com/guessit-io/guessit) to detect a media title by filename and set `force-media-title` variable. Useful for getting cleaner screenshot file names.
 
+* **[hdr-mode.lua](https://github.com/dyphire/mpv-scripts/blob/main/hdr-mode.lua)**  
+  Automatically switches the display's SDR and HDR modes for HDR passthrough based on the content of the video being played by the mpv
+
 * **[histogram](https://github.com/detuur/mpv-scripts)**  
   Exposes a configurable way to overlay ffmpeg histograms in mpv. There is a substantial amount of config available.
 
@@ -1505,6 +1508,9 @@ A guide for how to write user shaders [can be found here](https://libplacebo.org
 
 * **[mpv-debug-plugin](https://github.com/tsl0922/mpv-debug-plugin)**  
   A debug tool for mpv script developers, with GUI support for properties and console.
+
+* **[mpv-display-plugin](https://github.com/dyphire/mpv-display-plugin)**  
+  More display properties for mpv, support toggle Windows HDR
 
 ## Other
 
