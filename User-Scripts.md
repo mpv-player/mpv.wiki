@@ -1515,6 +1515,9 @@ A guide for how to write user shaders [can be found here](https://libplacebo.org
 * **[mpv-display-plugin](https://github.com/dyphire/mpv-display-plugin)**  
   More display properties for mpv, support toggle Windows HDR
 
+* **[mpv-notification-osd](https://github.com/layercak3/mpv-notification-osd)**  
+  XDG desktop notification OSD plugin for track changes or media key playback control while the window is unfocused. Supports cover art and video thumbnail of the current time position.
+
 ## Other
 
 * **[play-with](https://github.com/grmat/play-with)**  
