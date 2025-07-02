@@ -677,7 +677,7 @@ Use KDE's KDialog or GTK's zenity to show current playlist or select playlist en
 * **[mpegts-truncate](https://github.com/hoehermann/mpv-mpegts-truncate)**  
   Removes beginning of MPEG TS file up to current position without re-writing the whole file.
 
-* **[mpv360](https://github.com/kasper93/mpv360)**
+* **[mpv360](https://github.com/kasper93/mpv360)**  
   Interactive 360° Video Viewer. With full camera control through mouse and keyboard inputs.
 
 * **[mpv-acestream](https://github.com/Digitalone1/mpv-acestream)**  
