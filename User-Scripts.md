@@ -695,6 +695,9 @@ Use KDE's KDialog or GTK's zenity to show current playlist or select playlist en
 * **[mpv-Change-OSD-Media-Title](https://github.com/nmoorthy1/mpv-Change-OSD-Media-Title)**  
   Displays filename, percentage watched, current chapter, and number of frames dropped in the OSD media title and updates it whenever one of the values has changed.
 
+* **[mpv-clipper](https://github.com/lunagus/mpv-clipper)**  
+  Quickly trim videos using ffmpeg  within mpv.
+
 * **[mpv_crop_script](https://github.com/TheAMM/mpv_crop_script)**  
   Take cropped screenshots directly within mpv, without the need for external dependencies.
 
