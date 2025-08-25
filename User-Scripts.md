@@ -504,6 +504,9 @@ Allows input.conf commands to be cycled through with keybinds.
 * **[gallery-dl_hook](https://github.com/jgreco/mpv-scripts/blob/master/gallery-dl_hook.lua)**  
   Load online image galleries (imgur, etc) as playlists using [gallery-dl](https://github.com/mikf/gallery-dl/).
 
+* **[gallery-screenshots](https://github.com/XeinyX/mpv_gallery-screenshots)**  
+  In‑player tiled screenshot gallery that turns your screenshots into visual bookmarks for fast navigation. Click thumbnails to jump instantly. Export screenshots to contact sheets (PNG), CSV, and Excel table XLSX.
+
 * **[generate-edl](https://gist.github.com/guidocella/5f05794d0a8400b2393fe7a9995ebb43)**  
   Bookmark scenes in EDL files.
 
