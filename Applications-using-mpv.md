@@ -102,8 +102,8 @@ This is not a list of recommendations, just something to give 3rd party projects
 * [Karaoke Mugen](https://karaokes.moe): 
   Karaoke management app aimed at parties and events using mpv for playback (video + .ass files)
 
-* [MPV_lazy](https://github.com/hooke007/MPV_lazy):  
-  Yet another localization(Chinese) project about mpv-related things. (Windows)
+* [mpv_PlayKit](https://github.com/hooke007/mpv_PlayKit):  
+  Yet another localization(Chinese) project about mpv-related things.
 
 * [mpvQC](https://github.com/mpvqc/mpvQC):  
   libmpv based application for quality control of videos
