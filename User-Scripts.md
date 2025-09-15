@@ -251,6 +251,9 @@ If you want to write your own Lua scripts, have a look at the [documentation of 
 * **[bookmark](https://github.com/sorayuki-winter/mpv-plugin-bookmark)**  
   Record and resume last play in current playing folder
 
+* **[bookmarks](https://github.com/texiwustion/bookmarks)**  
+  Support add/delete/prev/next bookmarks, and persistence to sidecar JSON or config directory
+
 * **[boss-key](https://github.com/detuur/mpv-scripts)**  
   Minimise and pause video at the same time. Windows/Linux. Eliminated the time lag in previous versions.
 
