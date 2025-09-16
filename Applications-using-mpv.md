@@ -128,6 +128,9 @@ This is not a list of recommendations, just something to give 3rd party projects
 * [Stremio](https://www.stremio.com/):  
   A media center designed to be the one-stop hub for video content, based on [stremio-shell](https://github.com/stremio/stremio-shell).
 
+* [Stremio Kai](https://github.com/allecsc/Stremio-Kai/):  
+  An all-in-one Stremio build engineered for the ultimate anime viewing experience and optimized for lower end specs, based on [stremio-community-v5](https://github.com/Zaarrg/stremio-community-v5).
+
 * [Syncplay](https://syncplay.pl/):  
   Free cross-platform open source software that synchronises mpv and other media players to allow for people to watch videos together over the Internet. Includes an mpv lua script to allow for chat messages to be input and displayed from within mpv.
 
