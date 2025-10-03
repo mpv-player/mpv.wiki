@@ -596,6 +596,8 @@ Use KDE's KDialog or GTK's zenity to show current playlist or select playlist en
 * **[lats](https://github.com/AN3223/dotfiles/blob/master/.config/mpv/lats.lua)**  
   The Low ATtention Span mpv script. Plays brief segments from random positions of one or more files, kinda like flipping through TV channels.
 
+  * **[random-seek](https://gist.github.com/makoConstruct/a824f3dab8c5657d6ab98cabacce8f6e)** Similar. Play a movie in random order. Has more options (random variation in duration, choice between using keyframes or not, random seed), but doesn't support pausing, and doesn't cover multiple files.
+
 * **[last.fm scrobbler](https://github.com/l29ah/w3crapcli/blob/master/last.fm/mpv-lastfm.lua)**  
   Sends the information about playing tracks to [last.fm](http://last.fm/), see http://www.last.fm/help/faq?category=99 for more info.
 
