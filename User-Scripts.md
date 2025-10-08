@@ -692,6 +692,9 @@ Use KDE's KDialog or GTK's zenity to show current playlist or select playlist en
 * **[mpv360](https://github.com/kasper93/mpv360)**  
   Interactive 360° Video Viewer. With full camera control through mouse and keyboard inputs.
 
+* **[mpv-abstime-osd](https://github.com/whether1/mpv-abstime-osd)**  
+  show absolute time of the playing audio or video(OSD).
+
 * **[mpv-acestream](https://github.com/Digitalone1/mpv-acestream)**  
   Add AceStream protocol handler to mpv. Let the user open streams by dropping Acestream links into mpv GUI or by passing them as command line argument.
 
