@@ -149,6 +149,9 @@ If you want to write your own Lua scripts, have a look at the [documentation of 
 * **[abs-screenshot](https://github.com/Thann/mpv-abs-screenshot/blob/master/abs-screenshot.lua)**  
   Uses Exiftool to get the "Date/Time Original" and saves a screenshot with the name being the actual time the video was taken.
 
+* **[abstime-osd](https://github.com/whether1/mpv-abstime-osd)**  
+  show absolute time of the playing audio or video(OSD).
+
 * **[acompressor](https://github.com/mpv-player/mpv/blob/master/TOOLS/lua/acompressor.lua)**  
   Dynamic range compressor using acompressor ffmpeg filter with controls to dynamically adjust parameters.
 
