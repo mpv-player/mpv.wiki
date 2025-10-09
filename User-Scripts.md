@@ -14,7 +14,8 @@ Scripts are usually placed in:
 * **[Awesome-mpv](https://github.com/stax76/awesome-mpv)**  
   Categorized list, updated 1-2 times per year.
 
-## JavaScript
+<details>
+<summary><h2><strong> JavaScript </strong></h2></summary>
 
 * **[Auto Load Fonts](https://github.com/Hill-98/mpv-config/blob/main/scripts/auto-load-fonts.js)**  
   Auto load the font files in the fonts folder under the play file path.
@@ -142,7 +143,10 @@ Scripts are usually placed in:
 * **[mpsm](https://github.com/mpv-easy/mpv-easy/tree/main/mpv-mpsm)**  
   mpsm is a mpv script manager, you can install scripts provided by [mpsm-scripts](https://github.com/mpv-easy/mpsm-scripts), or install any script with added [meta info](https://github.com/mpv-easy/mpsm-scripts?tab=readme-ov-file#meta-info) via url.
 
-## Lua Scripts
+</details>
+
+<details>
+<summary><h2><strong> Lua Scripts </strong></h2></summary>
 
 If you want to write your own Lua scripts, have a look at the [documentation of mpv's Lua interface](https://mpv.io/manual/master/#lua-scripting).
 
@@ -1380,6 +1384,7 @@ Allows the `user-data` property to be set at launch using config files and chang
 * **[zones](https://github.com/wiiaboo/mpv-scripts/blob/master/zones.lua)**  
   Handles commands depending on where the mouse pointer is at, mostly for mouse wheel handling.
 
+</details>
 
 ## User Shaders
 
