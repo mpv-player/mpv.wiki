@@ -771,6 +771,9 @@ Use KDE's KDialog or GTK's zenity to show current playlist or select playlist en
 * **[mpv-pdf](https://github.com/jgreco/mpv-pdf)**  
   View PDFs in mpv using ImageMagick.   Supports: Linux, MacOS
 
+* **[mpv-PiP](https://github.com/WatanabeChika/mpv-PiP)**  
+  Allow users to switch to borderless and top-level picture-in-picture mode with shortcut keys.
+
 * **[mpv_reduce_stream_cache](https://github.com/divout/mpv_reduce_stream_cache)**  
   Reduces MPV cache for streams by increasing playback speed. Works with Twitch through Streamlink.
 
