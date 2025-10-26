@@ -1488,6 +1488,9 @@ A guide for how to write user shaders [can be found here](https://libplacebo.org
 * **[Snapdragon Game Super Resolution (GSR) v1](https://gist.github.com/agyild/7715b6b1f38427839d58f80884902cab)**  
   Snapdragon Game Super Resolution (GSR) v1 is a single-pass spatial upscaling technique originally developed by Qualcomm for mobile devices. It integrates upscaling and edge sharpening into one GPU shader pass, leveraging a 12-tap Lanczos-like scaling filter and an adaptive sharpening filter.
 
+* **[Fast Catmull-Rom](https://github.com/garamond13/Fast-Catmull-Rom)**  
+  Fast Catmull-Rom approximation using 5 samples by omitting corners.
+
 ## VapourSynth Scripts
 
 * **[mvtools](https://github.com/haasn/gentoo-conf/blob/xor/home/nand/.mpv/filters/mvtools.vpy)**  
