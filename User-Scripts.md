@@ -202,6 +202,7 @@ If you want to write your own Lua scripts, have a look at the [documentation of 
 
 * **[autoload](https://github.com/mpv-player/mpv/blob/master/TOOLS/lua/autoload.lua)**  
   Automatically load playlist entries before and after the currently playing file, by scanning the directory.
+**Obsolete:** mpv now has a native `--autocreate-playlist` option.
 
 * **[autoload-archive-hook](https://gist.github.com/po5/2415cb39c94760ac8c2c7666a30bf02c)**  
   When playing a direct file from within an archive with e.g. `archive://test.rar|/09.png`, mpv doesn't fill the playlist.  
