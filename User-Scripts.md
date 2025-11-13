@@ -1095,6 +1095,9 @@ to be dynamically disabled without having to restart unlike the previous script.
 * **[simple-mpv-webui](https://github.com/open-dynaMIX/simple-mpv-webui)**  
   Web-based remote control.
 
+* **[single-instance](https://github.com/mpv-player/mpv/issues/43#issuecomment-2496083283)**  
+  Reuse the existing mpv window when opening new files rather than spawning a new window.
+
 * **[skipchapters](https://github.com/haasn/gentoo-conf/blob/xor/home/nand/.mpv/scripts/avail/skipchapters.lua)**  
   Automatically skip chapters matching a given list of regular expressions (eg. "OP" or "Opening").
 
