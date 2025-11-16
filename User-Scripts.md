@@ -623,6 +623,9 @@ Use KDE's KDialog or GTK's zenity to show current playlist or select playlist en
 * **[llm-subtrans](https://github.com/sorz/mpv-llm-subtrans/)**  
   Extract & translate subtitles with OpenAI API. Streaming & contextual.
 
+* **[subai](https://github.com/zenwarr/mpv-config?tab=readme-ov-file#subai)**  
+  Translate and explain the currently displayed subtitle line into your preferred language. Helps learning a foreign language.
+
 * **[local-language](https://github.com/422658476/MPV-EASY-Player/blob/master/portable-data/scripts/local-language.lua)**  
   Let the text displayed by mpv osd become the language you are most familiar with, that is, language localization, such as 【volume: 100%】 becomes 【音量:100%】.
 
