@@ -1316,6 +1316,9 @@ Allows the `user-data` property to be set at launch using config files and chang
 
   Loads DanDanPlay danmaku in MPV player, based on the uosc UI framework and DanDanPlay API.([Preview video](https://github.com/user-attachments/assets/86717e75-9176-4f1a-88cd-71fa94da0c0e))
 
+* **[uosc_history_menu](https://github.com/Koopex/uosc_history_menu)**  
+  A history and bookmark management menu integrated with uosc.
+
 * **[videoclip](https://github.com/Ajatt-Tools/videoclip)**  
   Create video and audio clips with mpv. Supports `mp4` and `webm` formats.
 
