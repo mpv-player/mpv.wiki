@@ -9,6 +9,17 @@ Scripts are usually placed in:
 | GNU/Linux or macOS | `~/.config/mpv/scripts/` |
 | Windows | `C:/Users/Username/AppData/Roaming/mpv/scripts/` |
 
+## In this page:
+- [External lists](#Lists-of-mpv-scripts)
+- [Javascript scripts](#JavaScript)
+- [Lua Scripts](#Lua-Scripts)
+- [User Shaders](#User-Shaders)
+- [VapourSynth Scripts](#VapourSynth-Scripts)
+- [C Plugins](#C-Plugins)
+- [Other](#Other)
+
+-------------------------
+
 ## Lists of mpv scripts
 
 * **[Awesome-mpv](https://github.com/stax76/awesome-mpv)**  
