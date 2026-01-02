@@ -1591,3 +1591,6 @@ A guide for how to write user shaders [can be found here](https://libplacebo.org
 
 * **[mpvif](https://github.com/layercak3/mpvif)**  
   A wayland VO patch and C plugin which forwards keyboard and mouse input to a headless compositor for playing 2D games with upscaling mpv user shaders.
+
+* **[remote_mpv](https://github.com/wpdevelopment11/remote_mpv)**  
+  Control mpv using a web browser. [simple-mpv-webui](https://github.com/open-dynaMIX/simple-mpv-webui) alternative written in Python.
