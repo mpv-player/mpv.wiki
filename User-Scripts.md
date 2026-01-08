@@ -752,6 +752,9 @@ Use KDE's KDialog or GTK's zenity to show current playlist or select playlist en
 * **[mpv_frame_info](https://github.com/Kagami/mpv_frame_info)**  
   Show frame info, similar to ffdshow's OSD.
 
+* **[mpv-frame-seek](https://github.com/AndreiVernon/mpv-frame-seek)**  
+  Seek to an exact timestamp or frame number. Can also do relative seeks.
+
 * **[mpv-history](https://gist.github.com/garoto/e0eb539b210ee077c980e01fb2daef4a)**  
   Simple played media logger. Will generate a `mpvhistory.log` in the default mpv config folder (%APPDATA%/mpv/ or $HOME/.config/mpv/) in the format `[$DATE $TIME] $PATH ($?MEDIA-TITLE)`. Only tested on Windows.
 
