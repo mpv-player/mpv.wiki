@@ -93,6 +93,9 @@ This is not a list of recommendations, just something to give 3rd party projects
 * [boram](https://github.com/Kagami/boram):  
   boram is a cross-platform WebM converter which embeds libmpv as Chromium PPAPI plugin in order to preview and interactively cut/crop media file to be encoded.
 
+* [C-Play](https://github.com/c-toolbox/C-Play):  
+  C-Play is an open source cluster media player, useful for video playback and presentations in immersive environments (such as domes, powerwalls etc). Primary platform is Windows 10/11.
+
 * [DLNAmpvRenderer](https://github.com/PCigales/DLNAmpvRenderer):  
   A Python 3 wrapper script to turn mpv into a DLNA/UPnP renderer (Windows).
 
