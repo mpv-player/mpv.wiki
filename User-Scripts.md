@@ -553,6 +553,9 @@ Allows input.conf commands to be cycled through with keybinds.
 * **[hdr-mode](https://github.com/dyphire/mpv-scripts/blob/main/hdr-mode.lua)**  
   Automatically switches the display's SDR and HDR modes for HDR passthrough based on the content of the video being played by the mpv
 
+* **[heuristic-autoload](https://github.com/notuxic/mpv-heuristic-autoload)**  
+  Automatically load files with similar names as the playing file into the playlist.
+
 * **[histogram](https://github.com/detuur/mpv-scripts)**  
   Exposes a configurable way to overlay ffmpeg histograms in mpv. There is a substantial amount of config available.
 
