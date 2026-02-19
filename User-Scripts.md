@@ -1026,7 +1026,7 @@ to be dynamically disabled without having to restart unlike the previous script.
 * **[recent](https://github.com/hacel/recent)**  
   Recently played menu using a history log file in `config` directory, display using a hotkey or automatically when idle.
 
-* **[redshift_toggle](https://git.sr.ht/~q3cpma/dotfiles/tree/master/.config/mpv/scripts/redshift_toggle.lua)**  
+* **[redshift_toggle](https://git.sr.ht/~q3cpma/dotfiles/tree/master/item/home/.config/mpv/scripts/redshift_toggle.lua)**  
   Toggle redshift when loading a video file and when reaching the end of said file. Now also handles pause.
 
 * **[rename-sub](https://github.com/ayghub/rename-sub)**  
