@@ -1035,7 +1035,7 @@ to be dynamically disabled without having to restart unlike the previous script.
 * **[rewindPlaylist](https://gist.github.com/bitingsock/0f22c631295273d5a53e4337c25fe161)**  
   keybind to rewind to the end of the previous playlist entry
 
-* **[toggle-redshift-on-play](https://gist.github.com/CreamyCookie/d036b66af4e17ea527d08e303eb96145)** (**[kill-restart-version](https://gist.github.com/CreamyCookie/079570ad0dd27d322421f6637c828ab8)**)  
+* **[toggle-redshift-on-play](https://gist.github.com/krisu5/a73483de851dfdb240e0c244ef1edb97)** (**[kill-restart-version](https://gist.github.com/krisu5/2beeef55efacb8d35c238b10920ced1a)**)  
   Based on the above one, this one also re-enables redshift when pausing and disables it again when unpausing.
 
   The alternative version achieves the same by killing and restarting redshift (more consistent).
