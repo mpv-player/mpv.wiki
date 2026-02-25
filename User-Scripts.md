@@ -726,7 +726,7 @@ Use KDE's KDialog or GTK's zenity to show current playlist or select playlist en
   Bookmark your favorite time on media files
 
 * **[mpv-BoxToWide](https://github.com/Samillion/mpv-boxtowide)**  
-  A simple mpv script to change 4:3 aspect-ratio of video files/streams to 16:9 automatically.
+  This script automatically adjusts video aspect ratios in mpv. By default, it converts legacy 4:3 content to 16:9, but it can also handle other ratios using configurable range or precise checks.
 
 * **[mpv-Change-OSD-Media-Title](https://github.com/nmoorthy1/mpv-Change-OSD-Media-Title)**  
   Displays filename, percentage watched, current chapter, and number of frames dropped in the OSD media title and updates it whenever one of the values has changed.
