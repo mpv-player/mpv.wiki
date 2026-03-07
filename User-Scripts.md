@@ -156,6 +156,8 @@ Scripts are usually placed in:
 ## Lua Scripts
 
 If you want to write your own Lua scripts, have a look at the [documentation of mpv's Lua interface](https://mpv.io/manual/master/#lua-scripting).
+* **[mpv-statebox](https://github.com/Aimad-LQ/mpv-statebox)**  
+  Statebox is an all-in-one state management and workflow enhancement script for mpv.
 
 * **[abs-screenshot](https://github.com/Thann/mpv-abs-screenshot/blob/master/abs-screenshot.lua)**  
   Uses Exiftool to get the "Date/Time Original" and saves a screenshot with the name being the actual time the video was taken.
