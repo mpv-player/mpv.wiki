@@ -706,6 +706,9 @@ Use KDE's KDialog or GTK's zenity to show current playlist or select playlist en
 * **[move-file](https://github.com/ayghub/move-file)**  
   A simple lua script to move your files to the watched folder for example. 
 
+* **[mpv-seekpeek](https://github.com/soorajsprakash/mpv-seekpeek)**  
+  A YouTube-style thumbnail preview on seekbar hover for mpv.
+
 * **[awesome-osc](https://github.com/Qiyue0726/awesome-osc)**  
   An awesome osc UI replacement for MPV player.
 
