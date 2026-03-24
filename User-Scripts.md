@@ -174,6 +174,9 @@ If you want to write your own Lua scripts, have a look at the [documentation of 
 * **[anilist-updater](https://github.com/AzuredBlue/mpv-anilist-updater)**  
   Automatically updates your AniList when reaching 80% completion based on the file name. (Requires Python)
 
+* **[animeSubs_dl](https://github.com/TnTora/animeSubs_dl)**  
+  Download Japanese subtitles for anime from jimaku or kitsunekko directly from mpv.
+
 * **[aspeed.lua](https://github.com/TinosNitso/mpv-scripts/blob/main/aspeed.lua)**  
   Multi-stereo speed randomization & tri-color clocks. Applies arbitrary speed formula & has chipmunk mode for left-channel. Also has double-mute insta-toggle. Primary channel may be left or right. A filterchain applies to all speakers - each its own mpv. Has many script-messages.  For mpv v0.34→v0.38, SMPlayer, Windows, Linux, MacOS, Android, YouTube, mp4, mp3, jpg, etc. But no randomization for Android. ([Example](https://raw.githubusercontent.com/TinosNitso/mpv-scripts/main/SCREENSHOT.webp) clock).
 
@@ -536,6 +539,9 @@ Allows input.conf commands to be cycled through with keybinds.
 
 * **[gestures](https://github.com/omeryagmurlu/mpv-gestures)**  
   Touchscreen and mouse gestures for mpv.
+
+* **[get_anime_info](https://github.com/TnTora/get_anime_info)**  
+  Retrieve anime info from Anilist API and display them directly in mpv.
 
 * **[gnome-inhibit](https://gist.github.com/crazygolem/a7d3a2d3c0cee5d072c0cbbbdee69286)**
   Prevent the screen from blanking under GNOME+Wayland while a video is playing.
@@ -1283,6 +1289,9 @@ An OSC supplement for OSC replacements. Provides the idle message and script mes
 
 * **[switch-both-audio](https://github.com/70sh1/mpv-switch-both-audio)**  
   Switch between playing one or two audio tracks simultaneously upon file load or with a hotkey.
+
+* **[SyncReaction](https://github.com/TnTora/SyncReaction)**  
+  Sync mpv playback with YouTube or other html5 players.
 
 * **[tethys](https://github.com/Zren/mpv-osc-tethys)**  
   An OSC UI replacement for MPV with icons from the bomi video player. Also contains thumbnail preview and a picture-in-picture button.
