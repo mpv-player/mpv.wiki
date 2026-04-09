@@ -546,6 +546,9 @@ Allows input.conf commands to be cycled through with keybinds.
 * **[gnome-inhibit](https://gist.github.com/crazygolem/a7d3a2d3c0cee5d072c0cbbbdee69286)**
   Prevent the screen from blanking under GNOME+Wayland while a video is playing.
 
+* [**gopro-timecode**](https://github.com/michael-quinlan/mpv-gopro-timecode)
+  Displays the actual embedded GoPro timecode (tmcd track) as an on-screen overlay, showing the real wall-clock time during playback. Toggle with Alt+t.
+
 * **[gpufreq](https://github.com/CounterPillow/mpv-gpufreq)**  
   Show current and maximum GPU frequencies for GPUs using the DRM stack on Linux.
 
