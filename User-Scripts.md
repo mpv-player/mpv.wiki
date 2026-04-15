@@ -580,6 +580,12 @@ Allows input.conf commands to be cycled through with keybinds.
   Create a history file to store the episode we watched last time. And let us easily jump to the video we watched last time.
     * [history-bookmark](https://github.com/dyphire/mpv-scripts/blob/main/history-bookmark.lua): more powerful
 
+* **[hold-to-reverse](https://github.com/iiiGerardoiii/mpv-hold-to-reverse)**  
+  Hold the `,` key to play the video in reverse, and release it to resume forward playback.
+
+* **[hold-to-speedup](https://github.com/iiiGerardoiii/mpv-hold-to-speedup)**  
+  Hold left-click or spacebar to speed up the video, and release to resume normal playback speed.
+
 * **[KDialog-open-files](https://gist.github.com/ntasos/d1d846abd7d25e4e83a78d22ee067a22)**  
 Use KDE's KDialog to add files to playlist, subtitles to playing video or open URLs.
 
