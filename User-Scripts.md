@@ -558,6 +558,9 @@ Allows input.conf commands to be cycled through with keybinds.
 * **[guess-media-title](https://github.com/zenwarr/mpv-config/blob/master/scripts/guess-media-title.lua)**  
   Uses [guessit](https://github.com/guessit-io/guessit) to detect a media title by filename and set `force-media-title` variable. Useful for getting cleaner screenshot file names.
 
+* **[hayase-osc](https://github.com/nekoxuee/hayase-osc)**  
+  A minimal OSC replacement for mpv that mimics the Hayase player interface.
+
 * **[hdr-mode](https://github.com/dyphire/mpv-scripts/blob/main/hdr-mode.lua)**  
   Automatically switches the display's SDR and HDR modes for HDR passthrough based on the content of the video being played by the mpv
 
