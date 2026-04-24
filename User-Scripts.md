@@ -595,6 +595,9 @@ Use KDE's KDialog to add files to playlist, subtitles to playing video or open U
 * **[zenity-open-files](https://github.com/alifarazz/mpv-zenity-open-files)**  
 Use GTK's zenity to add files to playlist, subtitles to playing video or open URLs.
 
+* **[open-file](https://github.com/Samillion/ModernZ/tree/main/extras/open-file)**  
+Allows you to open a file, add a subtitle, or add an audio track, directly from mpv using open file dialog on Windows with a keybind or context-menu.
+
 * **[mpv-youtube-search](https://github.com/rozari0/mpv-youtube-search)**  
 Use Zenity and youtube-dl to search youtube videos. Linux only.
 
