@@ -754,6 +754,9 @@ Use KDE's KDialog or GTK's zenity to show current playlist or select playlist en
 * **[mpv-clipper](https://github.com/lunagus/mpv-clipper)**  
   Quickly trim videos using ffmpeg  within mpv.
 
+* **[mpv-content-throttler-script](https://github.com/masterofobzene/mpv-content-throttler-script)**  
+  Even playback of uneven media folders. For big collections in which one big folder with much content floods the playlist. This script forces mpv to play files from all folders using timeouts on folders played.
+
 * **[mpv_crop_script](https://github.com/TheAMM/mpv_crop_script)**  
   Take cropped screenshots directly within mpv, without the need for external dependencies.
 
