@@ -491,6 +491,9 @@ Allows input.conf commands to be cycled through with keybinds.
 * **[fast-forward](https://github.com/zsugabubus/mpv-fastforward)**  
   Another fast-forward plugin with some added features and a bit more customization options.
 
+* **[jkl-shuttle](https://github.com/rubenxyz/mpv-jkl-shuttle)**
+  JKL-style shuttle/jog controller for mpv, modeled after Avid Media Composer, DaVinci Resolve, and Adobe Premiere. Tap J/K/L to ramp reverse/pause/forward speeds. Double-tap K for frame-by-frame jog mode.
+
 * **[ff-silence](https://github.com/mesvam/ff-silence)**  
   Fast forward through silences and quiet parts of audio. This is especially useful on videos where the speaker uses many long pauses.
 
