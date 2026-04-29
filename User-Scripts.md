@@ -601,6 +601,9 @@ Use GTK's zenity to add files to playlist, subtitles to playing video or open UR
 * **[open-file](https://github.com/Samillion/ModernZ/tree/main/extras/open-file)**  
 Open files, add subtitles, or add audio tracks directly from mpv via the Windows file dialog with a keybind or context-menu.
 
+* **[mpv-smtc](https://github.com/HaHaWTH/mpv-smtc)**
+SMTC (System Media Transport Controls) integration for mpv. Windows only.
+
 * **[mpv-youtube-search](https://github.com/rozari0/mpv-youtube-search)**  
 Use Zenity and youtube-dl to search youtube videos. Linux only.
 
