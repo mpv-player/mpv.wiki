@@ -331,7 +331,7 @@ If you want to write your own Lua scripts, have a look at the [documentation of 
 * **[copyTime](https://github.com/Arieleg/mpv-copyTime)**  
   Get the current time of the video and copy it to the clipboard with the format HH:MM:SS.MS .
 
-* **[copyStuff](https://github.com/rofe33/mpv-copyStuff)**  
+* **[copyStuff](https://codeberg.org/raphaeltannous/mpv-copyStuff)**  
   Copy to clipboard the filename or URL, full filename path, current video time, current displayed subtitle text, video duration/metadata.   
   Based on [Arieleg's mpv-copyTime](https://github.com/Arieleg/mpv-copyTime).  
 
