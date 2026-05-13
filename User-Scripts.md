@@ -217,9 +217,9 @@ If you want to write your own Lua scripts, have a look at the [documentation of 
   Automatically load playlist entries before and after the currently playing file, by scanning the directory.
 **Obsolete:** mpv now has a native `--autocreate-playlist` option.
 
-* **[autoload-archive-hook](https://gist.github.com/po5/2415cb39c94760ac8c2c7666a30bf02c)**  
-  When playing a direct file from within an archive with e.g. `archive://test.rar|/09.png`, mpv doesn't fill the playlist.  
-  This script does so transparently. It also supports nested and remote archives.
+* **[autoload-archives](https://github.com/AndreiVernon/mpv-autoload-archives)**  
+  When playing a direct file from within an archive (e.g. `archive://test.rar|/09.png`), mpv doesn't fill the playlist.  
+  This script does so transparently, properly loading manga files when using [memo](https://github.com/po5/memo) with [mpv-manga-reader](https://github.com/Dudemanguy/mpv-manga-reader).
 
 * **[autoloop](https://github.com/zc62/mpv-scripts/blob/master/autoloop.lua)**  
   Automatically loops files that are under a given duration (default 5 seconds).
