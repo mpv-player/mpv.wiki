@@ -1326,7 +1326,7 @@ An OSC supplement for OSC replacements. Provides the idle message and script mes
 * **[thumbfast](https://github.com/po5/thumbfast)**  
   High-performance on-the-fly thumbnailer for mpv. Can integrate with any UI/custom osc.lua.
 
-* **[thumbyt](https://codeberg.org/NRK/mpv-toolbox/src/branch/master/thumbyt)**
+* **[thumbyt](https://codeberg.org/NRK/mpv-toolbox/src/branch/master/thumbyt)**  
   Uses `youtube-dl`/`yt-dlp` storyboards to provide hover previews without downloading full videos.
 
 * **[time](https://github.com/mustaqimM/mpv-scripts/blob/master/time.lua)**  
