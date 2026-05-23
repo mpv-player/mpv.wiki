@@ -1650,3 +1650,6 @@ A guide for how to write user shaders [can be found here](https://libplacebo.org
 
 * **[remote_mpv](https://github.com/wpdevelopment11/remote_mpv)**  
   Control mpv using a web browser. [simple-mpv-webui](https://github.com/open-dynaMIX/simple-mpv-webui) alternative written in Python.
+
+* **[mpv-fzf-playlist](https://github.com/wpdevelopment11/mpv-fzf-playlist)**  
+  Switch playlist entries using fzf in your terminal. If watching IPTV, provide a link to EPG in XMLTV format to see the current TV programs.
