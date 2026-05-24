@@ -96,6 +96,9 @@ This is not a list of recommendations, just something to give 3rd party projects
 * [C-Play](https://github.com/c-toolbox/C-Play):  
   C-Play is an open source cluster media player, useful for video playback and presentations in immersive environments (such as domes, powerwalls etc). Primary platform is Windows 10/11.
 
+* [Cinema](https://github.com/marm00/cinema)
+  Cinema is a customizable multiviewer for Twitch streams and other media. Define your own layouts and startup behavior, watch many videos at once, and filter media with autocompleted commands.
+
 * [DLNAmpvRenderer](https://github.com/PCigales/DLNAmpvRenderer):  
   A Python 3 wrapper script to turn mpv into a DLNA/UPnP renderer (Windows).
 
