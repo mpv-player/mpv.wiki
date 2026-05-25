@@ -699,6 +699,9 @@ Use KDE's KDialog or GTK's zenity to show current playlist or select playlist en
 * **[mdmenu](https://codeberg.org/NRK/mpv-toolbox/src/branch/master/mdmenu)**  
   A script to use dmenu for selecting audio/subtitle/chapters etc.
 
+* **[mediainfo-overlay](https://github.com/pakhromov/mpv-mediainfo-overlay)**  
+  Displays a scrollable mediainfo overlay for the currently playing file.
+
 * **[memo](https://github.com/po5/memo)**  
   A recent files/history menu for mpv with optional uosc integration.
 
