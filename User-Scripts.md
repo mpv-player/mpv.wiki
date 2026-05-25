@@ -518,8 +518,8 @@ Allows input.conf commands to be cycled through with keybinds.
 * **[fix_sub_timing](https://github.com/wiiaboo/mpv-scripts/blob/master/fix-sub-timing.lua)**  
   Compute the correct speed/delay of subtitles by manually synching two points in time.
 
-* **[flash-pause](https://github.com/pakhromov/mpv-flash-pause)**
-  Animated pause indicator with with rounded corners, transparency and a lot of customozation options.
+* **[flash-pause](https://github.com/pakhromov/mpv-flash-pause)**  
+  Animated pause indicator with with rounded corners, transparency and a lot of customization options.
 
 * **[force-window-profile](https://github.com/AN3223/dotfiles/blob/master/.config/mpv/scripts/force-window-profile.lua)**  
   Applies the force-window profile when force-window is set (i.e. when starting mpv from the .desktop file)
