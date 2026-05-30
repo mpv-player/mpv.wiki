@@ -6,7 +6,7 @@ Most of these scripts are **unofficial 3rd party scripts**. Anyone can add their
 Scripts are usually placed in:
 | OS | Location |
 | --- | --- |
-| GNU/Linux or macOS | `~/.config/mpv/scripts/` |
+| Unix-ish (Linux, BSD, macOS, ...) | `~/.config/mpv/scripts/` |
 | Windows | `C:/Users/Username/AppData/Roaming/mpv/scripts/` |
 
 ## In this page:
