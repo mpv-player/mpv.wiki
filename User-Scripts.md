@@ -999,7 +999,7 @@ to be dynamically disabled without having to restart unlike the previous script.
 * **[osm](https://github.com/stax76/mpv-scripts)**  
   Shows a customizable on screen menu, which is useful to navigate via remote control.
 
-* **[paronama-generator](https://github.com/WatanabeChika/mpv-video-paronama-generator)
+* **[paronama-generator](https://github.com/WatanabeChika/mpv-video-paronama-generator)**
   A powerful mpv Lua script that asynchronously invokes a Nuitka-compiled Python backend to stitch seamless video panorama screenshots from user-defined start and end timestamps without freezing the player.
 
 * **[pause-indicator](https://gist.github.com/torque/9dbc69543118347d2e5f43239a7e609a)**  
