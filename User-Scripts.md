@@ -1344,6 +1344,9 @@ An OSC supplement for OSC replacements. Provides the idle message and script mes
 * **[timer](https://github.com/AdamD2/mpv-timer)**  
   Allows the user to set a starting time and an ending time and see the time elapsed between those points with millisecond precision.
 
+* **[track-picker](https://github.com/pakhromov/mpv-track-picker)**  
+  Interactively select audio and subtitle tracks via an OSD menu.
+
 * **[trackselect](https://github.com/po5/trackselect)**  
   Automatically select your preferred tracks based on title.
 
