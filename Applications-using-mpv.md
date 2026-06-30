@@ -49,6 +49,9 @@ This is not a list of recommendations, just something to give 3rd party projects
 * [MPV-EASY Player](https://github.com/422658476/MPV-EASY-Player):  
   An easy to use, modern video player based on mpv.
 
+* [mpv-omniphony](https://github.com/mgth/Omniphony):
+  An mpv build with an opt-in spatial / object-based audio decoder (`--ad=orender`) that renders object audio through the Omniphony spatial audio engine — to any speaker layout or to binaural headphones — instead of downmixing.
+
 * [mpv-upscale-2x_animejanai](https://github.com/the-database/mpv-upscale-2x_animejanai):  
   Real-time anime upscaling to 4k in mpv with Real-ESRGAN compact models.
 
