@@ -36,6 +36,9 @@ Scripts are usually placed in:
 * **[gallery-dl-view](https://github.com/noctuid/gallery-dl-view)**  
   Load image galleries directly in mpv like gallery-dl_hook but with extra functionality like binding a key to download images, optionally only loading images that are new since the gallery was last opened, and more.
 
+* **[mpv-agent](https://github.com/Jonny-GM/mpv-agent)**  
+  Per-session AI agent (with local/self-hosted model support) for controlling mpv with native IPC control. ([Preview](https://github.com/Jonny-GM/mpv-agent/blob/main/docs/assets/conversation-panel.webp))
+
 * **[mpv-assrt](https://github.com/AssrtOSS/mpv-assrt)**  
   Download subtitles from [assrt.net](http://assrt.net), with interactive OSD menu.
 
