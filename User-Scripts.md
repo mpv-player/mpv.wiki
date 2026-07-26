@@ -94,8 +94,8 @@ Scripts are usually placed in:
 * **[toggle-shuffle](https://github.com/NaiveInvestigator/toggle-shuffle)**  
   This simple mpv script allows you to toggle shuffle on/off during playback.
 
-* **[view_sub_texts](https://gist.github.com/ewt45/b083e42126aaf8e38c2710efc8de9f82)**  
-  View subtitle(.srt, .ass) text contents. Search, seek, copy, save. ffmpeg required.
+* **[view_sub_texts](https://github.com/ewt45/mpv_view_sub_texts)**  
+  Subtitle content text browser base on uosc. Search, seek, copy, save. ffmpeg required.
 
 * **[webtorrent-mpv-hook](https://github.com/mrxdst/webtorrent-mpv-hook)**  
   Adds a hook that allows mpv to stream torrents. It also provides a osd overlay to show info/progress.
