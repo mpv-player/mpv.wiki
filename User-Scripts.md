@@ -823,6 +823,9 @@ Use KDE's KDialog or GTK's zenity to show current playlist or select playlist en
 * **[mpvMatroska](https://github.com/hubblec4/mpvMatroska)**  
   mpvMatroska turns mpv into a Matroska player.
 
+* **[mpv-osc-adw](https://github.com/chuangzhu/mpv-osc-adw)**
+  Adwaita-like touchscreen friendly OSC.
+
 * **[mpv-osc-framework](https://github.com/maoiscat/mpv-osc-framework)**  
   A simple toolbox to help you build your own osc.
 
