@@ -94,8 +94,11 @@ Scripts are usually placed in:
 * **[toggle-shuffle](https://github.com/NaiveInvestigator/toggle-shuffle)**  
   This simple mpv script allows you to toggle shuffle on/off during playback.
 
-* **[view_sub_texts](https://github.com/ewt45/mpv_view_sub_texts)**  
-  Subtitle content text browser base on uosc. Search, seek, copy, save. ffmpeg required.
+* **[view_sub_texts](https://github.com/ewt45/mpv-scripts/tree/main/view_sub_texts)**  
+  Subtitle content text browser based on uosc. Search, seek, copy, save. ffmpeg required.
+
+* **[video_cutter](https://github.com/ewt45/mpv-scripts/tree/main/video_cutter)**
+  Clip videos. Supports scaling, cropping. Export mkv/gif/avif files. ffmpeg required. UI is based on uosc.
 
 * **[webtorrent-mpv-hook](https://github.com/mrxdst/webtorrent-mpv-hook)**  
   Adds a hook that allows mpv to stream torrents. It also provides a osd overlay to show info/progress.
