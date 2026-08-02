@@ -675,8 +675,10 @@ Use KDE's KDialog or GTK's zenity to show current playlist or select playlist en
 * **[live-filters](https://github.com/hdb/mpv-live-filters)**  
   Add, remove or toggle ffmpeg video filters during mpv playback.
 
-* **[llm-subtrans](https://github.com/sorz/mpv-llm-subtrans/)**  
-  Extract & translate subtitles with OpenAI API. Streaming & contextual.
+* **[llm-subtrans](https://github.com/sorz/mpv-llm-subtrans/)**  ⚠️*outdated*  
+  Extract & translate subtitles with OpenAI API. Streaming & contextual.  
+  **[mpv-llm-subtrans](https://github.com/escapezn/mpv-llm-subtrans)**  *fork*  
+  Fixed a critical issue affecting initialization. Improved the flexibility of the translation process.
 
 * **[subai](https://github.com/zenwarr/mpv-config?tab=readme-ov-file#subai)**  
   Translate and explain the currently displayed subtitle line into your preferred language. Helps learning a foreign language.
