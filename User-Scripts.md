@@ -594,9 +594,11 @@ Allows input.conf commands to be cycled through with keybinds.
   position, select (with dmenu(1)) and play item from history.
   Very simple, easy to customize/modify (no options, just edit the code).
 
-* **[history-bookmark](https://github.com/yuukidach/mpv-scripts)**  
-  Create a history file to store the episode we watched last time. And let us easily jump to the video we watched last time.
-    * [history-bookmark](https://github.com/dyphire/mpv-scripts/blob/main/history-bookmark.lua): more powerful
+* **[history-bookmark](https://github.com/yuukidach/mpv-scripts/blob/master/history_bookmark.lua)**  
+  Records the last-played episode for each directory and lets users resume it later.
+
+* **[history-bookmark (dyphire)](https://github.com/dyphire/mpv-scripts/blob/main/history-bookmark.lua)**  
+  A forked version of [yuukidach's history-bookmark](https://github.com/yuukidach/mpv-scripts/blob/master/history_bookmark.lua).
 
 * **[hold-to-reverse](https://github.com/iiiGerardoiii/mpv-hold-to-reverse)**  
   Hold the `,` key to play the video in reverse, and release it to resume forward playback.
@@ -1682,3 +1684,6 @@ A guide for how to write user shaders [can be found here](https://libplacebo.org
 
 * **[mpv-fzf-playlist](https://github.com/wpdevelopment11/mpv-fzf-playlist)**  
   Switch playlist entries using fzf in your terminal. If watching IPTV, provide a link to EPG in XMLTV format to see the current TV programs.
+
+* **[mpx](https://github.com/yuukidach/mpx)**  
+  A fisher-style plugin manager for mpv. Installs plugins directly from GitHub with automatic file-type detection and lockfiles for reproducible installs.
