@@ -855,6 +855,9 @@ Use KDE's KDialog or GTK's zenity to show current playlist or select playlist en
 * **[mpv_reduce_stream_cache](https://github.com/divout/mpv_reduce_stream_cache)**  
   Reduces MPV cache for streams by increasing playback speed. Works with Twitch through Streamlink.
 
+* **[mpv-streamlink-hook](https://github.com/adr1enette/mpv-streamlink-hook)**  
+  Play Twitch and Kick livestreams through Streamlink instead of yt-dlp, with ad-segment filtering.
+
 * **[mpv_irc](https://github.com/po5/mpv_irc)**  
   Display lines from an IRC channel or any text file.
 
