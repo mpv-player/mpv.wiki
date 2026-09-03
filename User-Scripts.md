@@ -651,7 +651,7 @@ Use KDE's KDialog or GTK's zenity to show current playlist or select playlist en
 * **[rikai-mpv](https://github.com/fxmarty/rikai-mpv)**  
   Integrated Japanese dictionary and parser to translate by hovering over words. Works on Linux.
 
-* **[jamak](https://github.com/arrufat/mpv-jamak)**
+* **[jamak](https://github.com/arrufat/mpv-jamak)**  
   Interactive subtitle downloader backed by OpenSubtitles.com. Fuzzy-filterable picker in the console UI, moviehash matching so subs for your exact file rank first, and optional quota-aware auto mode. In plain Lua, `curl` is the only dependency.
 
 * **[kodi-mpv-hook](https://github.com/Eskander/kodi-mpv-hook)**  
