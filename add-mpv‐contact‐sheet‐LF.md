@@ -785,6 +785,9 @@ Use KDE's KDialog or GTK's zenity to show current playlist or select playlist en
 * **[mpv-clipper](https://github.com/lunagus/mpv-clipper)**  
   Quickly trim videos using ffmpeg  within mpv.
 
+* **[mpv-contact-sheet-LF](https://github.com/laetus5319/mpv-contact-sheet-LF)**  
+  A contact sheet screenshot thumbnail generator script for mpv, powered by Lua and FFmpeg.
+
 * **[mpv-content-throttler-script](https://github.com/masterofobzene/mpv-content-throttler-script)**  
   Even playback of uneven media folders. For big collections in which one big folder with much content floods the playlist. This script forces mpv to play files from all folders using timeouts on folders played.
 
