@@ -1357,6 +1357,9 @@ An OSC supplement for OSC replacements. Provides the idle message and script mes
 * **[SyncReaction](https://github.com/TnTora/SyncReaction)**  
   Sync mpv playback with YouTube or other html5 players.
 
+* **[tachytome](https://github.com/nnra6864/tachytome)**
+  Keyboard Driven, AV1/H265/Lossless, MPV Video Cutter.
+
 * **[tethys](https://github.com/Zren/mpv-osc-tethys)**  
   An OSC UI replacement for MPV with icons from the bomi video player. Also contains thumbnail preview and a picture-in-picture button.
 
