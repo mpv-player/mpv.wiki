@@ -1395,6 +1395,9 @@ Adds trim mode for mpv — turn mpv into Lossless Audio / Video Editor.
 
 * **[torrserver_hook.lua](https://github.com/eNV25/mpv-torrserver-hook)** Allows for playback of media from the BitTorrent network using [TorrServer](https://github.com/YouROK/TorrServer).
 
+* **[uosc_torrserver_menu](https://github.com/VimiummuimiV/uosc_torrserver_menu)**
+A uosc menu for mpv that searches, adds, browses, and streams torrents through a local TorrServer instance.
+
 * **[total_playtime](https://github.com/oltodosel/mpv-scripts/blob/master/total_playtime.lua)**  
 Shows total playtime of current playlist.
 
