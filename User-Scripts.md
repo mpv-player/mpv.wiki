@@ -180,6 +180,9 @@ If you want to write your own Lua scripts, have a look at the [documentation of 
 * **[afilter](https://github.com/he2a/mpv-scripts)**  
   Script for easy access to certain audio compressors and HRTF sofalizer in mpv with option to whitelist filters based on type of media. Settings are located in afilter.conf in ./script-opts folder and the SOFA files are located in ./script-opts/sofa folder.
 
+* **[anequalizer.lua](https://github.com/YukiNeeSan/Anequalizer.lua)**  
+  IIR Filter FFmpeg Anequalizer with 60-band ISO 1/2 Octave, reconfigured from VLC audio preset + custom for manual adjustment (Requires ffprobe for skipping HE-AACv1 and HE-AACv2 source)
+
 * **[anilist-updater](https://github.com/AzuredBlue/mpv-anilist-updater)**  
   Automatically updates your AniList when reaching 80% completion based on the file name. (Requires Python)
 
@@ -523,6 +526,9 @@ Allows input.conf commands to be cycled through with keybinds.
 
 * **[firequalizer15](https://github.com/mfcc64/mpv-scripts/blob/master/firequalizer15.lua)**  
   Linear phase 15-bands equalizer.
+
+* **[FIREQUALIZER.lua](https://github.com/YukiNeeSan/Firequalizer.lua)**  
+  FIR Filter FFmpeg Firequalizer with 20-Band and 60-band, reconfigured from VLC audio preset + custom for manual adjustment (Requires ffprobe for skipping HE-AACv1 and HE-AACv2 source)
 
 * **[fix_sub_timing](https://github.com/wiiaboo/mpv-scripts/blob/master/fix-sub-timing.lua)**  
   Compute the correct speed/delay of subtitles by manually synching two points in time.
@@ -1238,6 +1244,9 @@ An OSC supplement for OSC replacements. Provides the idle message and script mes
 
 * **[sopcast](https://github.com/Akemi/mpv-sopcast-hook)**  
   Adds support for sop:// urls.
+
+* **[SOX_RESAMPLE.lua](https://github.com/YukiNeeSan/sox_resample)**  
+  Aautomatically upsamples audio using FFmpeg SoXr & Custom DSP Chain. you can add, remove or changing parameter filter by yourself. (Require ffprobe for skipping HE-AACv1 and HE-AACv2 source)
 
 * **[speed-transition](https://github.com/zenyd/mpv-scripts)**  
   Increases playback speed if a subtitle will not be displayed soon. Resumes normal speed just before the subtitle shows up.
