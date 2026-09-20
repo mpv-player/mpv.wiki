@@ -88,6 +88,9 @@ This is not a list of recommendations, just something to give 3rd party projects
 * [ImPlay](https://github.com/tsl0922/ImPlay):  
   A cross-platform desktop media player, built on top of mpv and [ImGui](https://github.com/ocornut/imgui).
 
+* [Nightmare TV](https://nightmaretv.net):  
+  An IPTV player for Windows, Android TV and macOS, built on libmpv with Flutter. Plays the user's own M3U or Xtream Codes playlist.
+
 ## Other
 
 * [BlitzLoop](https://github.com/marcan/blitzloop):  
