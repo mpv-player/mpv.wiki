@@ -91,6 +91,9 @@ This is not a list of recommendations, just something to give 3rd party projects
 * [Nightmare TV](https://nightmaretv.net):  
   An IPTV player for Windows, Android TV and macOS, built on libmpv with Flutter. Plays the user's own M3U or Xtream Codes playlist.
 
+* [Frame Player](https://frameplayer.app):  
+  Free, open-source video player for Windows and macOS built on libmpv, with torrent streaming, casting to Chromecast and DLNA TVs, and synced watch-together rooms.
+
 ## Other
 
 * [BlitzLoop](https://github.com/marcan/blitzloop):  
