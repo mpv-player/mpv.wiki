@@ -22,8 +22,9 @@ Scripts are usually placed in:
 
 ## Lists of mpv scripts
 
-* **[Awesome-mpv](https://github.com/stax76/awesome-mpv)**  
-  Categorized list, updated 1-2 times per year.
+* **[Awesome-mpv](https://github.com/FurqanHun/awesome-mpv)** ([original](https://github.com/stax76/awesome-mpv))  
+  Categorized list, updated a couple of times per year (continuation of stax76's list).
+
 
 ## JavaScript
 
