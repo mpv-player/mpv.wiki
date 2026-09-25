@@ -176,6 +176,9 @@ This is not a list of recommendations, just something to give 3rd party projects
 * [PyRadio](https://github.com/coderholic/pyradio):
   A platform independent terminal (TUI - python curses) internet radio player.
 
+* [mpv-music](https://github.com/FurqanHun/mpv-music):  
+  Cross-platform CLI/TUI music player and library browser written in Rust that lets you filter and select what you want to play and gets out of your way, with no background daemons.
+
 ## See also
 
 * [List of packages requiring mpv](https://aur.archlinux.org/packages/mpv-full/) in AUR
