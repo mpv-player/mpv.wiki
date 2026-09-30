@@ -94,6 +94,9 @@ This is not a list of recommendations, just something to give 3rd party projects
 * [Frame Player](https://frameplayer.app):  
   Free, open-source video player for Windows and macOS built on libmpv, with torrent streaming, casting to Chromecast and DLNA TVs, and synced watch-together rooms.
 
+* [IsekaiPlayer](https://github.com/onlymash/IsekaiPlayer):  
+  A user-friendly Android media player utilizing a dual-engine core. Supports real-time hot-switching between mpv and ExoPlayer to seamlessly balance local playback power with streaming efficiency.
+
 ## Other
 
 * [BlitzLoop](https://github.com/marcan/blitzloop):  
