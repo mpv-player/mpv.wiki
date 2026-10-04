@@ -97,6 +97,9 @@ This is not a list of recommendations, just something to give 3rd party projects
 * [IsekaiPlayer](https://github.com/onlymash/IsekaiPlayer):  
   A user-friendly Android media player utilizing a dual-engine core. Supports real-time hot-switching between mpv and ExoPlayer to seamlessly balance local playback power with streaming efficiency.
 
+* [Cinebox](https://github.com/dexsper/cinebox):  
+  A native movie and series catalog for Windows and Linux, built with Rust and egui on libmpv. Finds releases through Jackett or Prowlarr and streams them through TorrServer.
+
 ## Other
 
 * [BlitzLoop](https://github.com/marcan/blitzloop):  
