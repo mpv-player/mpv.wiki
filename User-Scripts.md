@@ -589,6 +589,9 @@ Allows input.conf commands to be cycled through with keybinds.
 * **[heuristic-autoload](https://github.com/notuxic/mpv-heuristic-autoload)**  
   Automatically load files with similar names as the playing file into the playlist.
 
+* **[hikari](https://github.com/SCEPTICG/hikari-mpv)**  
+  A theme for uosc: 14 colour palettes picked from a menu, a skip opening/ending button for anime, subtitle styles, speed and Anime4K menus (with an automatic mode), thumbnails via thumbfast, and a one-line installer with backups for Windows, macOS and Linux. On-screen labels in Spanish for now. ([Docs](https://scepticg.github.io/hikari-mpv/))
+
 * **[histogram](https://github.com/detuur/mpv-scripts)**  
   Exposes a configurable way to overlay ffmpeg histograms in mpv. There is a substantial amount of config available.
 
