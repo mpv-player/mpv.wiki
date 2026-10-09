@@ -58,6 +58,9 @@ This is not a list of recommendations, just something to give 3rd party projects
 * [mpv.net](https://github.com/mpvnet-player/mpv.net):  
   Windows player similar to the original mpv player plus modern GUI.
 
+* [HC Player](https://github.com/henzfdev/HC-Player):  
+  Windows media player based on mpv with modern WinUI.
+
 * [mpvKt](https://github.com/abdallahmehiz/mpvKt):  
   A media player for android, based on mpv-android and built with Jetpack Compose.
 
