@@ -42,4 +42,4 @@ See [mpv.io](https://mpv.io/installation/).
 * [[ALSA Surround Sound and Upmixing]]
 * [[Compiling distro releases for macOS]]
 * [[Fixing Simulcasts]]
-* [[Language bindings]]
+* [[Language bindings]] 
