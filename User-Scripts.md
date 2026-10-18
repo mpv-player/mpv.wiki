@@ -886,6 +886,9 @@ Use KDE's KDialog or GTK's zenity to show current playlist or select playlist en
 * **[mpv-webp-generator](https://github.com/DonCanjas/mpv-webp-generator)**  
   Creates high quality animated webp using mpv hotkeys. (For windows only)
 
+* **[mpv_websocket_subs](https://github.com/TnTora/mpv_websocket_subs)**  
+  Send subtitles over a websocket connection.
+
 * **[mpv-win11-oneocr](https://github.com/xyfish/mpv-win11-oneocr)**  
   mpv lua script that uses Windows 11 Snipping Tool OCR via [b1tg/win11-oneocr](https://github.com/b1tg/win11-oneocr)
 
