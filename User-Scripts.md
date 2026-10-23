@@ -441,6 +441,9 @@ Allows input.conf commands to be cycled through with keybinds.
 * **[delete-file](https://github.com/zenyd/mpv-scripts)**  
   Provides the ability to delete files being played through mpv
 
+* **[discord-presence](https://gist.github.com/Artefact2/62324e810af44c03425cf047291f4160)**
+  Discord rich presence when playing music in MPV. No dependencies, no external binaries, works on Windows and Linux.
+
 * **[locate-file](https://github.com/nimatrueway/mpv-locatefile-lua-script)**  
   Locate current media file on your OS file browser 
 
