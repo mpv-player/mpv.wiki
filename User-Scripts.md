@@ -1633,6 +1633,9 @@ A guide for how to write user shaders [can be found here](https://libplacebo.org
 * **[Fast Catmull-Rom](https://github.com/garamond13/Fast-Catmull-Rom)**  
   Fast Catmull-Rom approximation using 5 samples by omitting corners.
 
+* **[mpv-apple-vfr](https://github.com/YOUR_NAME/mpv-apple-vfr)**
+  Automatically dims video flashes using Apple's Video Flashing Reduction algorithm, requires `vo=gpu-next`.
+
 ## VapourSynth Scripts
 
 * **[mvtools](https://github.com/haasn/gentoo-conf/blob/xor/home/nand/.mpv/filters/mvtools.vpy)**  
