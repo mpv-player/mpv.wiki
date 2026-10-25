@@ -103,6 +103,9 @@ This is not a list of recommendations, just something to give 3rd party projects
 * [Cinebox](https://github.com/dexsper/cinebox):  
   A native movie and series catalog for Windows and Linux, built with Rust and egui on libmpv. Finds releases through Jackett or Prowlarr and streams them through TorrServer.
 
+* [Polyreel](https://github.com/alamone/polyreel):  
+  A video wall for Windows that plays many videos at once, arranging videos of any shape like puzzle pieces (masonry layout) and swapping in queued videos as others finish. Built with Python, PySide6 and libmpv.
+
 ## Other
 
 * [BlitzLoop](https://github.com/marcan/blitzloop):  
