@@ -1108,6 +1108,9 @@ to be dynamically disabled without having to restart unlike the previous script.
 * **[quack](https://github.com/CounterPillow/mpv-quack)**  
   Temporarily lower the volume after a seek to save your ears from unpleasant sudden volume changes.
 
+* **[quick_cut](https://github.com/wha4up/quick_cut)**  
+  A visual video cutter for mpv: mark, split, and reorder segments from the current video; drag to crop, and export video, audio, GIF/WebP, image sequences, and subtitles.
+
 * **[quick-scale](https://github.com/VideoPlayerCode/mpv-tools/)**  
   Quickly scale the video player to a target size, with full control over target scale and max scale. Helps you effortlessly resize a video to fit on your desktop, or any other video dimensions you need!
 
