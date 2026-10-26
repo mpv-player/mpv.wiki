@@ -408,6 +408,9 @@ If you want to write your own Lua scripts, have a look at the [documentation of 
 * **[curvesman](https://gitlab.com/mozbugbox/mpv-script-mozbugbox)**  
   Manipulate color curves filter of FFmpeg with hotkeys. Brighten up color, change color temperature/tone, hopefully more. Adjust yellow light tone to white light tone.
 
+* **[CRT-mpv](https://github.com/SeiferLK/CRT-mpv)**
+  A CRT TV look for any video: the picture is placed inside one of 15 TV sets and a GLSL shader adds curvature, scanlines, phosphor mask, NTSC colour bleed, noise and glass reflection at display resolution. Includes a clickable on-screen remote, presets, and power-on/off and degauss animations. Runs from its own config directory; one-click installer on Windows.
+
 * **[cycle-audio-device](https://gist.github.com/bitingsock/ad58ee5da560ecb922fa4a867ac0ecfd)**  
   Cycle through available audio devices with key binds.
 
