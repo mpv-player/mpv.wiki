@@ -106,6 +106,9 @@ This is not a list of recommendations, just something to give 3rd party projects
 * [Polyreel](https://github.com/alamone/polyreel):  
   A video wall for Windows that plays many videos at once, arranging videos of any shape like puzzle pieces (masonry layout) and swapping in queued videos as others finish. Built with Python, PySide6 and libmpv.
 
+* [OmaPlayer](https://github.com/verified-human-42/omaplayer):  
+  A PotPlayer-style video player for Omarchy, built with C++ and Qt Quick on libmpv. Follows the Omarchy theme live and reads legacy-encoded subtitles (CP949, Shift-JIS, GB18030, …) without garbling.
+
 ## Other
 
 * [BlitzLoop](https://github.com/marcan/blitzloop):  
