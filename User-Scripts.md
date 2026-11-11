@@ -622,6 +622,9 @@ Allows input.conf commands to be cycled through with keybinds.
 * **[hold-to-speedup](https://github.com/iiiGerardoiii/mpv-hold-to-speedup)**  
   Hold left-click or spacebar to speed up the video, and release to resume normal playback speed.
 
+* **[http-range-cache](https://github.com/Arsks12/mpv-http-range-cache)**  
+  Persistent HTTP 206 byte-range disk cache & cross-URL `watch_later` sync for mpv. Saves streamed byte intervals in sparse per-file folders, forwards `http-proxy`/`tls-verify`, deduplicates identical files across mirror/expiring URLs via `total_size` + 64 KB SHA-256, and serves cached ranges offline.
+
 * **[KDialog-open-files](https://gist.github.com/ntasos/d1d846abd7d25e4e83a78d22ee067a22)**  
 Use KDE's KDialog to add files to playlist, subtitles to playing video or open URLs.
 
