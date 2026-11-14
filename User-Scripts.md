@@ -190,6 +190,9 @@ If you want to write your own Lua scripts, have a look at the [documentation of 
 * **[animeSubs_dl](https://github.com/TnTora/animeSubs_dl)**  
   Download Japanese subtitles for anime from jimaku or kitsunekko directly from mpv.
 
+* **[anyaudio](https://github.com/joaodutra88/mpv-audio-freedom)**  
+  Play the video of one file with the audio of another, without remuxing. Press one key on the file whose audio you want and another on the file whose picture you want; the audio is added as an external track and selected. Works with local files and streams.
+
 * **[aspeed.lua](https://github.com/TinosNitso/mpv-scripts/blob/main/aspeed.lua)**  
   Multi-stereo speed randomization & tri-color clocks. Applies arbitrary speed formula & has chipmunk mode for left-channel. Also has double-mute insta-toggle. Primary channel may be left or right. A filterchain applies to all speakers - each its own mpv. Has many script-messages.  For mpv v0.34→v0.38, SMPlayer, Windows, Linux, MacOS, Android, YouTube, mp4, mp3, jpg, etc. But no randomization for Android. ([Example](https://raw.githubusercontent.com/TinosNitso/mpv-scripts/main/SCREENSHOT.webp) clock).
 
