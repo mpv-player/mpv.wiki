@@ -190,7 +190,7 @@ If you want to write your own Lua scripts, have a look at the [documentation of 
 * **[animeSubs_dl](https://github.com/TnTora/animeSubs_dl)**  
   Download Japanese subtitles for anime from jimaku or kitsunekko directly from mpv.
 
-* **[anyaudio](https://github.com/joaodutra88/mpv-audio-freedom)**  
+* **[anyaudio](https://github.com/joaodutra88/mpv-anyaudio)**  
   Play the video of one file with the audio of another, without remuxing. Press one key on the file whose audio you want and another on the file whose picture you want; the audio is added as an external track and selected. Works with local files and streams.
 
 * **[aspeed.lua](https://github.com/TinosNitso/mpv-scripts/blob/main/aspeed.lua)**  
