@@ -111,6 +111,9 @@ This is not a list of recommendations, just something to give 3rd party projects
 
 ## Other
 
+* [AnimeHub](https://github.com/Elias8832/AnimeHub):  
+  An anime app for Linux and Windows. It brings your anime files and your AniList or MyAnimeList list together and plays everything in mpv, also online episodes through ani-cli.
+
 * [BlitzLoop](https://github.com/marcan/blitzloop):  
   A karaoke app inspired by Japanese karaoke machines.
 
