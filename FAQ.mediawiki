@@ -362,7 +362,7 @@ mpv before release 0.30.0 had some special code for uncompressed RAR for this pu
 
 == Why is there no DVD/Bluray menu support? And DVD/BD support in general. ==
 
-Set disc-menu=yes then you got it.
+Set <code>--disc-menu=yes</code> then you got it.
 
 == HDR doesn't work on my monitor? ==
 
