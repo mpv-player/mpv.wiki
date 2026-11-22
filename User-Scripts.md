@@ -855,6 +855,9 @@ Use KDE's KDialog or GTK's zenity to show current playlist or select playlist en
 * **[mpv-jellyfin](https://github.com/EmperorPenguin18/mpv-jellyfin)**  
   Plugin that turns mpv into a Jellyfin client.
 
+* **[mpv-kwin-pip](https://github.com/hanami117/mpv-kwin-pip)**
+  Makes `ontop` (the `T` key, OSC pin buttons) work on KDE Plasma Wayland, where mpv cannot keep itself on top. Pinning floats the window above others, shrinks it into a screen corner as picture-in-picture and shows it on all desktops; unpinning restores it. Works with Krohnkite tiling.
+
 * **[mpv_manager](https://github.com/po5/mpv_manager)**  
   User script and shader manager for mpv
 
