@@ -18,6 +18,9 @@ This is not a list of recommendations, just something to give 3rd party projects
 * [Celluloid](https://github.com/celluloid-player/celluloid):  
   A simple GTK+ frontend for libmpv. (formerly GNOME MPV)
 
+* [Coreplay](https://github.com/imCore-ai/coreplay):  
+  A fast, free player for movies and image sequences (EXR, DPX, TIFF), made for film and VFX. Built with C++ and Qt on libmpv, with OpenColorIO colour, A/B compare, live grading and frame-accurate export. Windows, macOS and Linux.
+
 * [Haruna](https://invent.kde.org/multimedia/haruna):   
   A video player built with Qt/QML on top of libmpv.
 * [Harmonoid](https://github.com/harmonoid/harmonoid):    
