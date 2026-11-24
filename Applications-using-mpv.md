@@ -6,6 +6,9 @@ This is not a list of recommendations, just something to give 3rd party projects
 
 ## GUI frontends
 
+* [Alexbed Light Media Player (ALMP)](https://github.com/alexbedca/Alexbed-Light-Media-Player):  
+  A simple, portable, offline media player for Windows built on libmpv (Python/PyQt6), with big clear buttons, very large playlists and a high-contrast theme.
+
 * [Baka MPlayer](https://github.com/u8sand/Baka-MPlayer):  
   A cross-platform media player based on libmpv.
 
