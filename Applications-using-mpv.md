@@ -117,6 +117,9 @@ This is not a list of recommendations, just something to give 3rd party projects
 
 ## Other
 
+* [Tuvora](https://tuvora.co):  
+  A free, open-source IPTV and media player for Android TV, Fire TV, Apple TV, Android, iOS, macOS, Windows and Linux, built with Kotlin Multiplatform on libmpv (with ExoPlayer/AVPlayer as a second engine). Plays the user's own M3U, Xtream Codes or Stalker playlist and Jellyfin/Emby servers, with an EPG guide.
+
 * [AnimeHub](https://github.com/Elias8832/AnimeHub):  
   An anime app for Linux and Windows. It brings your anime files and your AniList or MyAnimeList list together and plays everything in mpv, also online episodes through ani-cli.
 
