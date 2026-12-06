@@ -1711,6 +1711,9 @@ A guide for how to write user shaders [can be found here](https://libplacebo.org
 * **[mpv-notification-osd](https://github.com/layercak3/mpv-notification-osd)**  
   XDG desktop notification OSD plugin for track changes or media key playback control while the window is unfocused. Supports cover art and video thumbnail of the current time position.
 
+* **[Cinema Glow](https://github.com/gamal-sherif/cinema-glow)**  
+  Native plugin that extends video edge colors into empty player margins for ambient lighting. Available for VLC and mpv on Windows and Linux.
+
 ## Other
 
 * **[play-with](https://github.com/grmat/play-with)**  
