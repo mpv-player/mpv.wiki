@@ -708,6 +708,9 @@ Use KDE's KDialog or GTK's zenity to show current playlist or select playlist en
 * **[List chapters](https://github.com/oltodosel/mpv-scripts#show_chapterslua)**  
   Shows chapters and their time at the bottom left corner. [example](https://github.com/oltodosel/mpv-scripts/raw/master/show_chapters.jpeg)
 
+* **[lingua-subs](https://github.com/DanWilProgrammer/lingua-subs)**  
+  AI subtitles in two languages at once for learning languages with word lookup and Anki cards.
+
 * **[live-filters](https://github.com/hdb/mpv-live-filters)**  
   Add, remove or toggle ffmpeg video filters during mpv playback.
 
