@@ -1659,7 +1659,7 @@ A guide for how to write user shaders [can be found here](https://libplacebo.org
 * **[mpv-apple-vfr](https://github.com/HaHaWTH/mpv-apple-vfr)**
   Automatically dims video flashes using Apple's Video Flashing Reduction algorithm, requires `vo=gpu-next`.
 
-* **[Vibe Deblock](https://gist.github.com/rodk92/edd228127b44b3a6f29c643397bf5fbe)**
+* **[Vibe Deblock](https://gist.github.com/rodk92/edd228127b44b3a6f29c643397bf5fbe)**  
   Deblocking shader for old low-bitrate SD sources: removes block seams, DCT ripple, ringing and chroma bleeding. Requires `vo=gpu-next`.
 
 ## VapourSynth Scripts
