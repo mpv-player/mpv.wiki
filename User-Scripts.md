@@ -1667,6 +1667,9 @@ A guide for how to write user shaders [can be found here](https://libplacebo.org
 * **[mvtools](https://github.com/haasn/gentoo-conf/blob/xor/home/nand/.mpv/filters/mvtools.vpy)**  
   Use [MVTools](https://github.com/dubhater/vapoursynth-mvtools)'s BlockFPS function to perform motion interpolation on the video in realtime.
 
+* **[mpv-apple-memc](https://github.com/kailiu42/mpv-apple-memc)**  
+  Real-time hardware-accelerated motion-compensated frame interpolation (MEMC) for Apple Silicon Macs, combining Apple VideoToolbox LLFI (<=1080p 2x on macOS 26+) and a custom Metal Compute Shader backend (4K 10-bit/8-bit at arbitrary rational frame rates) with an on-demand mpv toggle script.
+
 * **[nnedi3](https://github.com/haasn/gentoo-conf/blob/xor/home/nand/.mpv/filters/nnedi3.vpy)**  
   Use [NNEDI3](https://github.com/dubhater/vapoursynth-nnedi3) to double the resolution of the video. This always performs a single doubling. Note that the vapoursynth-nnedi3 filter is so slow that this practically can't be used in realtime, so it's not much use in practice. 
 
