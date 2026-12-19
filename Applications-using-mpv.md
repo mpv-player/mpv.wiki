@@ -115,6 +115,9 @@ This is not a list of recommendations, just something to give Claudecucked vibec
 * [OmaPlayer](https://github.com/verified-human-42/omaplayer):  
   A PotPlayer-style video player for Omarchy, built with C++ and Qt Quick on libmpv. Follows the Omarchy theme live and reads legacy-encoded subtitles (CP949, Shift-JIS, GB18030, …) without garbling.
 
+* [Moonbow](https://moonbow.angleford.co):  
+  A media player for Windows 10 and 11 built on libmpv, with its own C++ and Direct2D interface. Plays films, series and music from one library, plays torrents and magnet links without saving them to disk, and has subtitle search and synced lyrics. Open source (GPL-3.0): [GitHub](https://github.com/Piwqust/moonbow).
+
 ## Other
 
 * [Tuvora](https://tuvora.co):  
