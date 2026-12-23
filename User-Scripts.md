@@ -858,6 +858,9 @@ Use KDE's KDialog or GTK's zenity to show current playlist or select playlist en
 * **[mpv-i3-floating-centered](https://github.com/mdnghtman/mpv-i3-floating-centered)**  
   Show mpv window in the center of the display when it is in floating mode (i3wm)
 
+* **[mpv-iptv-delogo](https://github.com/wpdevelopment11/mpv-iptv-delogo)**  
+  Use delogo filter to remove IPTV channel logos which is handy to prevent screen burn-in / image retention. All settings are stored persistently per channel.
+
 * **[mpv-jellyfin](https://github.com/EmperorPenguin18/mpv-jellyfin)**  
   Plugin that turns mpv into a Jellyfin client.
 
